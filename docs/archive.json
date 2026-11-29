@@ -1,5 +1,38 @@
 [
   {
+    "title": "¿Por qué hay dudas sobre la IA en los mercados?Esto ve un gigante de la gestión de fondos",
+    "summary": "Un informe de Allianz atribuye la reciente corrección de las acciones ligadas a la IA a un cambio en las expectativas y la confianza de los inversionistas. Según el reporte, no se trata de un deterioro generalizado de fundamentos ni del estallido de una burbuja tecnológica.",
+    "link": "https://www.bloomberglinea.com/mercados/por-que-hay-dudas-sobre-la-ia-en-los-mercadosesto-ve-un-gigante-de-la-gestion-de-fondos/",
+    "source": "Bloomberg Línea",
+    "published": "2026-11-29T08:00:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 72,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Reino Unido lanza mayor ensayo mundial de detección del cáncer de mama asistida por IA",
+    "summary": "El NHS británico inició el mayor ensayo mundial de detección de cáncer de mama asistida por IA, con cerca de 700,000 mujeres durante tres años. El programa cuenta con 10 millones de libras y busca detectar tumores antes y reducir la carga de trabajo de los radiólogos.",
+    "link": "https://www.eleconomista.com.mx/arteseideas/reino-unido-lanza-mayor-ensayo-mundial-deteccion-cancer-mama-asistida-ia-20261129-846364.html",
+    "source": "El Economista",
+    "published": "2026-11-29T07:00:00-06:00",
+    "category": "AI & Agents",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Ofertas falsas creadas con inteligencia artificial: ¿cómo reconocerlas antes de comprar?",
+    "summary": "Ciberdelincuentes usan IA para crear anuncios, sitios, reseñas e imágenes falsas que suplantan marcas y engañan a consumidores. La SSPC ya había advertido en agosto de 2026 sobre estos esquemas de fraude; la nota explica cómo reconocerlos antes de comprar.",
+    "link": "https://www.eleconomista.com.mx/tecnologia/ofertas-falsas-creadas-inteligencia-artificial-reconocerlas-comprar-20261129-846021.html",
+    "source": "El Economista",
+    "published": "2026-11-29T06:05:00-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 66,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "AI disruption prompts US law firms to delay private equity deals",
     "summary": "Private equity investors are delaying deals for US law firms over concerns about AI disruption to their business model. Buyers want assurance that firms will adapt, including through new billing practices.",
     "link": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
@@ -5465,38 +5498,5 @@
     "relevance_score": 78,
     "language": "es",
     "light": false
-  },
-  {
-    "title": "Australia to Allow Pension Funds to Offer More Targeted Advice",
-    "summary": "Australia will allow pension funds to offer more targeted advice to members under long-awaited changes to financial advice laws going to parliament next week.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-19/australia-to-allow-pension-funds-to-offer-more-targeted-advice",
-    "source": "Bloomberg",
-    "published": "2026-11-19T06:26:46+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Lores Says AI Commerce Is an Opportunity for PayPal",
-    "summary": "PayPal CEO Enrique Lores called the shift to AI-driven, agentic commerce an 'incredible opportunity', with trust, security and identity becoming more important. He also discussed PayPal's turnaround and expansion into financial services.",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-19/lores-says-ai-commerce-is-an-opportunity-for-paypal-video",
-    "source": "Bloomberg",
-    "published": "2026-11-19T05:31:37+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 84,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "South Korean Watchdog Asks Financial Firms to Report AI Exposure",
-    "summary": "South Korea's financial watchdog asked major domestic financial firms to disclose their exposure to the AI industry, amid growing concern over the investment and debt financing the sector has attracted.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-19/south-korean-watchdog-asks-financial-firms-to-report-ai-exposure",
-    "source": "Bloomberg",
-    "published": "2026-11-19T05:22:45+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 80,
-    "language": "en",
-    "light": true
   }
 ]
