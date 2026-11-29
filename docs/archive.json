@@ -1,5 +1,93 @@
 [
   {
+    "title": "AI disruption prompts US law firms to delay private equity deals",
+    "summary": "Private equity investors are delaying deals for US law firms over concerns about AI disruption to their business model. Buyers want assurance that firms will adapt, including through new billing practices.",
+    "link": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-11-29T05:01:08+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 78,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
+    "summary": "Google DeepMind's Koray Kavukcuoglu told the FT that the recent leap in its models' capabilities comes from self-improvement. He says the success of its latest models has put Google back among frontier AI leaders.",
+    "link": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-11-29T05:00:11+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 76,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Australia’s Home Auction Clearance Rate Drops to Six-Year Low",
+    "summary": "Australia's home auction clearance rate fell to its lowest in more than six years. The slump in the once-booming housing market continues.",
+    "link": "https://www.bloomberg.com/news/articles/2026-11-29/australia-s-home-auction-clearance-rate-drops-to-six-year-low",
+    "source": "Bloomberg",
+    "published": "2026-11-29T04:48:39+00:00",
+    "category": "Mortgage / Housing Finance",
+    "relevance_score": 60,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Binance Widens Stock Trading in Push Into Traditional Finance",
+    "summary": "Binance plans to offer trading in Hong Kong-listed equities and ETFs. The move deepens the crypto exchange's push into traditional finance beyond digital assets.",
+    "link": "https://www.bloomberg.com/news/articles/2026-11-29/binance-widens-stock-trading-in-push-into-traditional-finance",
+    "source": "Bloomberg",
+    "published": "2026-11-29T04:10:17+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Los robots pueden pegar a la ventaja manufacturera de México",
+    "summary": "Enrique Quintana advierte que la robótica podría erosionar la ventaja manufacturera de México, retomando un reportaje de The Economist. Cita el caso de Reflex Robotics, que instalaría una planta en Nuevo León y operaría a distancia robots en fábricas de EU.",
+    "link": "https://www.elfinanciero.com.mx/opinion/enrique-quintana/2026/11/28/los-robots-pueden-pegar-a-la-ventaja-manufacturera-de-mexico/",
+    "source": "El Financiero",
+    "published": "2026-11-29T03:34:40+00:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 66,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "¿No traes ‘morralla’? Hacienda aclara que pagos con efectivo en gasolineras seguirán luego de diciembre",
+    "summary": "Hacienda aclaró que el efectivo no se eliminará como forma de pago en gasolineras y casetas a partir del 18 de diciembre. La transición hacia pagos digitales en esos sectores será gradual, con un plan para 2027.",
+    "link": "https://www.elfinanciero.com.mx/economia/2026/11/28/no-traes-morralla-hacienda-aclara-que-pagos-con-efectivo-en-gasolineras-seguiran-luego-de-diciembre/",
+    "source": "El Financiero",
+    "published": "2026-11-29T02:49:05+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 64,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Brazil’s Police Arrest Banker With Ties to Banco Master Case",
+    "summary": "Brazil's Federal Police arrested a former Banco Master partner as part of its Compliance Zero probe. The arrest extends the investigation into the troubled lender.",
+    "link": "https://www.bloomberg.com/news/articles/2026-11-28/brazil-s-police-arrests-banker-with-ties-to-banco-master-case",
+    "source": "Bloomberg",
+    "published": "2026-11-28T23:40:22+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Private Villa Ten KUMANO / Horibe Associates",
+    "summary": "Horibe Associates designed a mountainside vacation villa in Hannan City, Osaka, built to maximize topography and panoramic views of Osaka Bay. Legally a single-family home, it operates as a short-term rental.",
+    "link": "https://www.archdaily.com/1189087/private-villa-ten-kumano-horibe-associates",
+    "source": "ArchDaily",
+    "published": "2026-11-28T21:00:00+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 62,
+    "language": "en",
+    "light": false
+  },
+  {
     "title": "El ‘problema del pavo’ de Wall Street: ¿Por qué es un riesgo apostar demasiado al auge de la IA?",
     "summary": "Analistas retoman el 'problema del pavo' de Nassim Taleb para advertir del riesgo de confiar en que el auge de la IA siga impulsando a Wall Street. La parábola ilustra cómo una larga racha de evidencia favorable puede ocultar un riesgo de ruptura.",
     "link": "https://www.elfinanciero.com.mx/mercados/2026/11/28/el-problema-del-pavo-de-wall-street-por-que-es-un-riesgo-apostar-demasiado-al-auge-de-la-ia/",
@@ -7,6 +95,17 @@
     "published": "2026-11-28T18:56:07+00:00",
     "category": "Capital Markets & M&A",
     "relevance_score": 68,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Los mayores de cincuenta años quieren seguir trabajando o emprender un negocio: encuesta",
+    "summary": "Dos de cada tres mexicanos de 50 años o más quieren seguir trabajando o emprender, según una encuesta de Soy Más y EasyDataViz. El 41% eligió seguir trabajando, el 26% iniciar un negocio y el 33% descansar.",
+    "link": "https://www.eleconomista.com.mx/el-empresario/mayores-cincuenta-anos-quieren-seguir-trabajando-emprender-negocio-encuesta-20261128-846341.html",
+    "source": "El Economista",
+    "published": "2026-11-28T16:02:46-06:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 62,
     "language": "es",
     "light": false
   },
@@ -33,6 +132,17 @@
     "light": false
   },
   {
+    "title": "Walmart Leans on Value and AI for Holidays",
+    "summary": "Walmart says holiday shoppers remain resilient but value-focused. The retailer is using its Sparky AI assistant to help customers research gifts, plan meals and shop more conveniently.",
+    "link": "https://www.bloomberg.com/news/videos/2026-11-28/walmart-leans-on-value-and-ai-for-holidays-video",
+    "source": "Bloomberg",
+    "published": "2026-11-28T12:53:54+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
     "title": "Musk Says Google Interested in Renting More Compute from SpaceX",
     "summary": "Elon Musk said on social media that Alphabet's Google has expressed interest in renting more computing capacity from SpaceX. He did not elaborate.",
     "link": "https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex",
@@ -50,6 +160,17 @@
     "source": "Bloomberg",
     "published": "2026-11-28T11:56:38+00:00",
     "category": "Capital Markets & M&A",
+    "relevance_score": 60,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Norway’s Wealth Fund Again Votes No to Musk’s Tesla Pay Package",
+    "summary": "Norway's $2.2 trillion sovereign wealth fund will vote against Elon Musk's 2025 pay package at Tesla's annual meeting. It is again opposing the CEO's compensation.",
+    "link": "https://www.bloomberg.com/news/articles/2026-11-28/norway-s-wealth-fund-again-votes-no-to-musk-s-tesla-pay-package",
+    "source": "Bloomberg",
+    "published": "2026-11-28T10:15:53+00:00",
+    "category": "Regulation / Governance / Risk",
     "relevance_score": 60,
     "language": "en",
     "light": true
@@ -77,6 +198,28 @@
     "light": false
   },
   {
+    "title": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks",
+    "summary": "Global fuel markets have swung out of crisis within a few weeks, with prices plunging. The drop brings relief to drivers and to central banks fighting inflation.",
+    "link": "https://www.bloomberg.com/news/articles/2026-11-28/plunging-fuel-prices-bring-relief-for-drivers-and-central-banks",
+    "source": "Bloomberg",
+    "published": "2026-11-28T10:00:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 61,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Borrowed References, Local Languages: Blended Styles on Latin American Façades",
+    "summary": "ArchDaily examines how Latin American façades blend borrowed architectural references — classical columns, modernist ceramics, chalets — into local vernaculars. Styles retain recognizable traits while being reinterpreted on self-built and commercial buildings.",
+    "link": "https://www.archdaily.com/1189051/borrowed-references-local-languages-blended-styles-on-latin-american-facades",
+    "source": "ArchDaily",
+    "published": "2026-11-28T07:30:00+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 63,
+    "language": "en",
+    "light": false
+  },
+  {
     "title": "RBI Steps Up Gold Loan Scrutiny as Bullion Rout Signals Strain",
     "summary": "India's central bank is stepping up scrutiny of the $247 billion gold-loan sector as falling bullion prices erode lenders' collateral. A case study in collateral-value risk for secured lending.",
     "link": "https://www.bloomberg.com/news/articles/2026-11-28/rbi-steps-up-gold-loan-scrutiny-as-bullion-rout-signals-strain",
@@ -97,6 +240,17 @@
     "relevance_score": 78,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Las acciones que desafían el peor noviembre del S&P 500 desde 2008 y por qué suben",
+    "summary": "El S&P 500 cae 3.73% en noviembre y se encamina a su peor noviembre desde 2008, mientras los inversionistas reducen riesgo y reconsideran sus apuestas por la IA. Acciones de publicidad digital, telecomunicaciones, salud y consumo desafían la caída.",
+    "link": "https://www.bloomberglinea.com/mercados/las-acciones-que-desafian-el-peor-noviembre-del-sp-500-desde-2008-y-por-que-suben/",
+    "source": "Bloomberg Línea",
+    "published": "2026-11-28T06:00:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 60,
+    "language": "es",
+    "light": false
   },
   {
     "title": "The mathematicians living through an AI revolution",
@@ -150,6 +304,17 @@
     "published": "2026-11-28T02:34:52+00:00",
     "category": "Regulation / Governance / Risk",
     "relevance_score": 64,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "A los 70 años puedes quedarte sin ahorros en la Afore aunque no los retires: esta es la razón y cómo reclamarlos al IMSS",
+    "summary": "Expansión explica por qué a los 70 años un trabajador podría quedarse sin sus ahorros de la Afore aunque no los haya retirado. Detalla cómo reclamar esos recursos ante el IMSS.",
+    "link": "https://expansion.mx/finanzas-personales/2026/11/27/afore-ahorros-70-anos-como-recuperar-dinero-imss",
+    "source": "Expansión",
+    "published": "2026-11-27T23:05:46+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 60,
     "language": "es",
     "light": false
   },
@@ -5333,170 +5498,5 @@
     "relevance_score": 80,
     "language": "en",
     "light": true
-  },
-  {
-    "title": "Anthropic’s AI advances trigger new safety fears on eve of IPO",
-    "summary": "Anthropic disclosed it had activated part of its 'responsible scaling policy', designed to prevent AI from advancing so fast it creates catastrophic risks. The disclosure comes on the eve of its IPO and has renewed safety concerns.",
-    "link": "https://www.ft.com/content/d8be4655-211c-49a8-bfe4-18a00b8e8619?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-11-19T05:00:17+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 88,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Anthropic retail investors face squeeze in blockbuster IPO",
-    "summary": "The frenzy for AI stocks around Anthropic's blockbuster IPO is testing how far Wall Street will go to accommodate a new wave of individual investors, who face a squeeze on allocations.",
-    "link": "https://www.ft.com/content/38c122d6-b533-4595-9554-3852c52e580f?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-11-19T05:00:17+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 74,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Angry America and its housing market",
-    "summary": "The FT argues the US is failing to build enough homes to let people move to where good jobs are, fuelling frustration with the housing market.",
-    "link": "https://www.ft.com/content/9450175e-3da3-4df3-bd93-050683bbb98a?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-11-19T05:00:17+00:00",
-    "category": "Mortgage / Housing Finance",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Deutsche Bank’s Italian unit hid up to €800mn of mortgage lending losses",
-    "summary": "Deutsche Bank's Italian unit hid up to €800mn of mortgage lending losses, according to the FT. The bank did not publicly disclose the scandal or the findings of an internal probe codenamed Project Aetos.",
-    "link": "https://www.ft.com/content/06be5c7d-b1f2-44e9-9cad-a2dcb5a2f452?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-11-19T05:00:11+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 80,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Anthropic Shares Indicated About 20% Higher on Gray Market",
-    "summary": "Anthropic shares are indicated to open 20%–26% higher in gray-market trading after its upsized $107.3 billion IPO and private placement broke SpaceX's record.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-19/anthropic-shares-indicated-more-than-20-higher-on-gray-markets",
-    "source": "Bloomberg",
-    "published": "2026-11-19T05:00:00+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 82,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Anthropic vence a Elon Musk: Rompe récord de SpaceX con salida a bolsa tras recaudar 107 mil 300 mdd",
-    "summary": "Anthropic recaudó 107 mil 300 millones de dólares en una OPI ampliada y una colocación privada, superando el récord de SpaceX. Es el primer laboratorio de IA de vanguardia en financiarse en los mercados públicos.",
-    "link": "https://www.elfinanciero.com.mx/empresas/2026/11/18/anthropic-vence-a-elon-musk-rompe-record-de-spacex-con-salida-a-bolsa-tras-recaudar-107-mil-300-mdd/",
-    "source": "El Financiero",
-    "published": "2026-11-19T04:09:06+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 85,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Trump Warns Against Regulations That Would ‘Stifle’ AI Industry",
-    "summary": "President Trump warned that 'robust' regulation of AI or superintelligence would stifle development, even as the US tightens restrictions on access to advanced AI technology.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-19/trump-warns-against-regulations-that-would-stifle-ai-industry",
-    "source": "Bloomberg",
-    "published": "2026-11-19T03:52:54+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 76,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "GFTN's Mohanty on Fintech, Anthropic IPO",
-    "summary": "GFTN co-founder Sopendu Mohanty discussed the outlook for fintech in the AI era and investor sentiment around Anthropic's market debut, speaking at the Singapore Fintech Festival.",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-19/gftn-s-mohanty-on-fintech-anthropic-ipo-video",
-    "source": "Bloomberg",
-    "published": "2026-11-19T03:44:53+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 70,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "MAS Warns AI Agents Could Move Money Faster, Raise Finance Risks",
-    "summary": "Singapore's central bank warned that AI agents could move deposits and other funds much faster, creating new liquidity and financial-stability risks for the system.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-19/mas-warns-ai-agents-could-move-money-faster-raise-finance-risks",
-    "source": "Bloomberg",
-    "published": "2026-11-19T02:31:51+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 88,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Anthropic IPO Hands Korean Tycoon’s Firm $3 Billion Windfall",
-    "summary": "Anthropic's IPO delivered a roughly $3 billion windfall to Chey Tae-won's SK Group via an early investment by SK Telecom, South Korea's largest mobile carrier.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-19/anthropic-ipo-hands-sk-hynix-tycoon-s-firm-3-billion-windfall",
-    "source": "Bloomberg",
-    "published": "2026-11-19T01:36:26+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 68,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Nvidia pierde perspectiva positiva en su calificación crediticia tras salida de Huang: Ven incertidumbre",
-    "summary": "Moody's rebajó de positiva a estable la perspectiva de Nvidia por preocupaciones de gobierno corporativo tras la salida de Jensen Huang. Su calificación Aa1 difícilmente mejorará en el corto plazo.",
-    "link": "https://www.elfinanciero.com.mx/mundo/2026/11/18/escandalos-y-affairs-de-jensen-huang-moody-s-cambia-perspectiva-crediticia-de-nvidia/",
-    "source": "El Financiero",
-    "published": "2026-11-19T01:11:52+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "The Biggest Winners in Anthropic’s Landmark Public Offering",
-    "summary": "Anthropic's record-breaking IPO is set to deliver billions in returns to several financial firms that made large bets on the Claude maker.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-19/the-biggest-winners-in-anthropic-s-landmark-public-offering",
-    "source": "Bloomberg",
-    "published": "2026-11-19T00:59:34+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 76,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Blue Owl Plans $513 Million CMBS for Amazon-Leased Data Center",
-    "summary": "Blue Owl Capital is preparing a $513 million CMBS sale to fund the acquisition of a Northern Virginia data center fully leased to Amazon. The deal shows real estate securitization being used to finance AI infrastructure.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-19/blue-owl-plans-513-million-cmbs-for-amazon-leased-data-center",
-    "source": "Bloomberg",
-    "published": "2026-11-19T00:54:52+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 70,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "SCJN, refuerza concursos mercantiles y protege erario e interés fiscal",
-    "summary": "La SCJN validó el artículo 262, fracción V, de la Ley de Concursos Mercantiles y mecanismos de defensa fiscal administrativa. Las resoluciones priorizan la eficacia colectiva y la recuperación de valor en procesos concursales.",
-    "link": "https://www.eleconomista.com.mx/opinion/scjn-refuerza-concursos-mercantiles-protege-erario-e-interes-fiscal-20261119-844720.html",
-    "source": "El Economista",
-    "published": "2026-11-19T00:32:18-06:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "“Incertidumbre comercial y debilidad de la inversión amenazan el crecimiento de México en el 2027”",
-    "summary": "Analistas advierten que México podría quedarse en un crecimiento cercano a 1.5% en 2027 si no despeja la incertidumbre comercial, recupera la inversión privada y atiende rezagos de infraestructura y certeza jurídica.",
-    "link": "https://www.eleconomista.com.mx/economia/incertidumbre-comercial-debilidad-inversion-amenazan-crecimiento-mexico-20261118-844713.html",
-    "source": "El Economista",
-    "published": "2026-11-18T23:58:58-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 70,
-    "language": "es",
-    "light": false
   }
 ]
