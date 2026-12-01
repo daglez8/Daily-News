@@ -1,5 +1,126 @@
 [
   {
+    "title": "Vanguard’s Davis Says Buy Government Bonds as Hedge Against AI",
+    "summary": "Vanguard chief economist Joseph Davis recommends high-quality government bonds as a hedge against artificial-intelligence transition risks. The view frames AI as a macro risk factor for portfolio construction.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-01/vanguard-s-davis-says-buy-government-bonds-as-hedge-against-ai",
+    "source": "Bloomberg",
+    "published": "2026-12-01T18:58:45+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "OpenAI’s Cash Burn to Hit $45 Billion in 2026, Information Says",
+    "summary": "OpenAI is on pace to burn through $45 billion in cash in 2026 as it spends aggressively to keep up with rivals such as Anthropic, according to The Information. The figure underscores the capital intensity of the frontier-model race.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-01/openai-s-cash-burn-to-hit-45-billion-in-2026-information-says",
+    "source": "Bloomberg",
+    "published": "2026-12-01T18:57:08+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 72,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Operación Restitución: Edomex recupera y devuelve cerca de 2 mil inmuebles a sus dueños",
+    "summary": "La Operación Restitución del Edomex ha devuelto 1,954 inmuebles a sus propietarios legítimos y asegurado 3,120 en 92 municipios desde abril de 2025. El programa ataca el despojo de vivienda, un riesgo relevante para la certeza jurídica de garantías hipotecarias.",
+    "link": "https://www.elfinanciero.com.mx/edomex/2026/12/01/operacion-restitucion-edomex-recupera-y-devuelve-cerca-de-2-mil-inmuebles-a-sus-duenos/",
+    "source": "El Financiero",
+    "published": "2026-12-01T18:03:57+00:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "America’s new chip controls will hit China’s AI industry hard",
+    "summary": "America's new chip export controls will hit China's AI industry hard, The Economist argues. But it expects their effect to be temporary.",
+    "link": "https://www.economist.com/business/2026/12/01/americas-new-chip-controls-will-hit-chinas-ai-industry-hard",
+    "source": "The Economist",
+    "published": "2026-12-01T17:56:52+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 60,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "OpenAI’s frontier models take ‘major step’ in cyber capability, UK watchdog says",
+    "summary": "The UK's AI security watchdog says OpenAI's GPT-6 Astra and GPT-6.2 Astra models passed its hardest cyber-security challenge to date. The result highlights how quickly frontier models' offensive cyber capabilities are advancing.",
+    "link": "https://www.ft.com/content/cb0ed23a-d9df-4e8e-af60-bab004c0f4cc?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-01T17:35:29+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 76,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Amazon y OpenAI ofrecen hasta 50,000 dólares a empresas para reforzar su ciberseguridad",
+    "summary": "Amazon y OpenAI ofrecen hasta 50,000 dólares a empresas para reforzar su ciberseguridad. La iniciativa refleja la creciente preocupación por los riesgos cibernéticos asociados a la IA.",
+    "link": "https://expansion.mx/tecnologia/2026/12/01/openai-amazon-aws-alianza-ciberseguridad-creditos-empresas",
+    "source": "Expansión",
+    "published": "2026-12-01T16:30:17+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Apollo’s Grewal Stresses 'No-Walls' Approach to AI Investing",
+    "summary": "Apollo's Akila Grewal discusses financing the AI infrastructure boom as Moody's warns of growing lender risks. Apollo says it avoids equity-like exposure by focusing on sound collateral, investment-grade counterparties and understandable cash flows.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-01/apollo-s-grewal-stresses-no-walls-approach-to-ai-video",
+    "source": "Bloomberg",
+    "published": "2026-12-01T16:10:23+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 66,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount",
+    "summary": "The 10-year Treasury yield climbed back above 5% as markets priced in more Fed rate hikes after stock gains, higher oil prices and a strong labor indicator. Higher US long rates add pressure on global funding costs, including for Mexican mortgage and credit markets.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains",
+    "source": "Bloomberg",
+    "published": "2026-12-01T14:54:01+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 70,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Pimco's Karoui Sees AI Driving IG Credit Divide",
+    "summary": "Pimco's Lotfi Karoui says permitting delays, higher capital costs and mixed signs on AI monetization could slow AI-related capital spending. He sees AI creating a divide within investment-grade credit.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-01/pimco-s-karoui-sees-ai-driving-ig-credit-divide-video",
+    "source": "Bloomberg",
+    "published": "2026-12-01T14:45:38+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 64,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Facebook Co-Founder Says ‘Not an Option’ to Skip AI Regulation",
+    "summary": "Facebook co-founder Chris Hughes says skipping AI regulation is 'not an option,' pointing to the lack of public policy around the technology. He warns AI poses risks to global social and financial systems.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-01/facebook-co-founder-no-ai-regulation-is-not-an-option-video",
+    "source": "Bloomberg",
+    "published": "2026-12-01T13:31:28+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 66,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Ciberataque asistido por IA vulnera datos del gobierno de Canadá",
+    "summary": "El primer ministro de Canadá, Mark Carney, informó que un ciberataque realizado con herramientas de inteligencia artificial vulneró datos del gobierno. Advirtió que este tipo de amenazas probablemente aumentará, un riesgo creciente también para instituciones financieras.",
+    "link": "https://www.eleconomista.com.mx/tecnologia/ciberataque-asistido-ia-vulnera-datos-gobierno-canada-20261201-846742.html",
+    "source": "El Economista",
+    "published": "2026-12-01T12:44:52-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 70,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Ghana Says Cyber Attack on Banking Industry ‘Largely Contained’",
     "summary": "Ghana's central bank said a cyberattack targeting the country's banking industry is largely contained. Several lenders had experienced disruptions to digital services.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-01/ghana-says-cyber-attack-on-banking-industry-largely-contained",
@@ -11,6 +132,28 @@
     "light": true
   },
   {
+    "title": "La economía mexicana muestra un comportamiento dispar: Indicadores IMEF",
+    "summary": "Los indicadores adelantados del IMEF muestran un comportamiento dispar en la economía mexicana: el sector manufacturero fortalece su incipiente mejoría mientras el no manufacturero se comporta de forma distinta. El dato ayuda a calibrar la demanda de crédito hacia cierre de año.",
+    "link": "https://www.eleconomista.com.mx/empresas/economia-mexicana-muestra-comportamiento-dispar-indicadores-imef-20261201-846740.html",
+    "source": "El Economista",
+    "published": "2026-12-01T12:28:57-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 64,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Especialistas elevan por quinto mes al hilo su pronóstico para el PIB de México en 2026",
+    "summary": "La encuesta de Banxico a especialistas del sector privado eleva por quinto mes consecutivo el pronóstico de PIB de México para 2026, ahora en 1.90%, y anticipa 1.96% para 2027. El ajuste parte de un 1.07% proyectado meses atrás.",
+    "link": "https://www.eleconomista.com.mx/economia/especialistas-elevan-quinto-mes-hilo-pronostico-pib-mexico-20261201-846738.html",
+    "source": "El Economista",
+    "published": "2026-12-01T12:11:48-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 72,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Salesforce CEO Marc Benioff Is on a Buying Binge for AI",
     "summary": "Salesforce CEO Marc Benioff is on an AI acquisition spree. He is reusing an M&A-led strategy that has worked for the company in the past.",
     "link": "https://www.bloomberg.com/news/newsletters/2026-12-01/salesforce-ceo-marc-benioff-is-on-a-buying-binge-for-ai",
@@ -20,6 +163,28 @@
     "relevance_score": 74,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "La formación universitaria en México se reinventa frente a la Inteligencia Artificial",
+    "summary": "Universidades mexicanas como el IPN rediseñan planes de estudio y enfoques de aprendizaje ante el uso de la inteligencia artificial, según expusieron en el Huawei Talent Summit México 2026. El cambio apunta a la transformación del talento que llegará a las empresas.",
+    "link": "https://www.eleconomista.com.mx/capital-humano/formacion-universitaria-mexico-reinventa-frente-inteligencia-artificial-20261201-846598.html",
+    "source": "El Economista",
+    "published": "2026-12-01T12:00:00-06:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 63,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Canacintra plantea alza de 6% al salario mínimo 2027 por impacto de la reducción de la jornada laboral",
+    "summary": "Canacintra propuso a la Conasami un aumento nominal de 6% al salario mínimo 2027 en la zona general y 4.5% en la frontera norte. Argumenta el impacto de la reducción de la jornada laboral en los costos de las empresas.",
+    "link": "https://www.eleconomista.com.mx/capital-humano/canacintra-plantea-alza-6-salario-minimo-2027-impacto-reduccion-jornada-laboral-20261201-846736.html",
+    "source": "El Economista",
+    "published": "2026-12-01T11:55:13-06:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 61,
+    "language": "es",
+    "light": false
   },
   {
     "title": "AI Trade Isn’t Over, But Earnings Mean More Now, Says Principal’s Shah",
@@ -44,6 +209,17 @@
     "light": true
   },
   {
+    "title": "Remesas superan los 6,000 millones de dólares en octubre; su mayor flujo mensual desde 2024",
+    "summary": "Las remesas a México sumaron 6,069 millones de dólares en octubre, su mayor flujo mensual desde septiembre de 2024 y un alza anual de 6.3%, según Banxico. Es un dato relevante para la capacidad de pago y el ahorro para vivienda de los hogares receptores.",
+    "link": "https://www.eleconomista.com.mx/sectorfinanciero/remesas-superan-6-000-millones-dolares-octubre-mayor-flujo-mensual-20261201-846731.html",
+    "source": "El Economista",
+    "published": "2026-12-01T11:35:18-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 74,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Why Anthropic CEO Dario Amodei Is Slowing Frontier AI Development",
     "summary": "Bloomberg unpacks Anthropic CEO Dario Amodei's call for an industry-wide slowdown in frontier AI development. The piece examines why the decision is seen as consequential for the AI race.",
     "link": "https://www.bloomberg.com/news/newsletters/2026-12-01/why-anthropic-ceo-dario-amodei-is-slowing-frontier-ai-development",
@@ -53,6 +229,28 @@
     "relevance_score": 90,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Diputados modifican reforma a seguros e incorporan propuestas del gremio; pasa al pleno de San Lázaro",
+    "summary": "La Comisión de Hacienda de Diputados aprobó, con 37 votos a favor, cambios al dictamen de reforma a los seguros de gastos médicos mayores que incorporan propuestas del gremio asegurador. La reforma, que busca frenar abusos de aseguradoras, pasa al pleno de San Lázaro.",
+    "link": "https://www.eleconomista.com.mx/sectorfinanciero/diputados-modifican-reforma-seguros-e-incorporan-propuestas-gremio-pasa-pleno-san-lazaro-20261201-846729.html",
+    "source": "El Economista",
+    "published": "2026-12-01T11:27:25-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 64,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "¿Compraste a MSI o a meses? Un anuncio engañoso puede hacerte pagar más",
+    "summary": "Algunos comercios anuncian compras a meses sin intereses pero cobran un precio mayor según el plazo elegido, lo que puede constituir publicidad engañosa. Especialistas en educación financiera recomiendan revisar el costo total antes de pagar.",
+    "link": "https://www.eleconomista.com.mx/finanzaspersonales/compraste-msi-meses-anuncio-enganoso-hacerte-pagar-20261201-846594.html",
+    "source": "El Economista",
+    "published": "2026-12-01T11:00:00-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 63,
+    "language": "es",
+    "light": false
   },
   {
     "title": "El rey ha muerto, larga vida al rey: NVIDIA y Anthropic",
@@ -84,6 +282,17 @@
     "published": "2026-12-01T10:00:00+00:00",
     "category": "Financial Services Mexico",
     "relevance_score": 80,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Dólar tocó máximos de 2025 en noviembre: las monedas de América Latina que más cayeron y subieron",
+    "summary": "El dólar tocó máximos de 2025 en noviembre y el peso mexicano estuvo entre las monedas latinoamericanas con mayores pérdidas, junto con el peso colombiano y el guaraní. Solo el colón costarricense ganó terreno frente al dólar.",
+    "link": "https://www.bloomberglinea.com/mercados/dolar-toco-maximos-de-2025-en-noviembre-las-monedas-de-america-latina-que-mas-cayeron-y-subieron/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-01T09:00:00+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 61,
     "language": "es",
     "light": false
   },
@@ -535,6 +744,17 @@
     "published": "2026-11-30T17:00:00+00:00",
     "category": "Personal Interest Watchlist",
     "relevance_score": 62,
+    "language": "en",
+    "light": false
+  },
+  {
+    "title": "Invernada House / Roberto Brotero Arquitetura",
+    "summary": "Casa Invernada sits on a nearly 30-degree mountain slope in Cunha, São Paulo, facing north to capture winter sun. A mountain-home reference for siting on steep terrain.",
+    "link": "https://www.archdaily.com/1189426/invernada-house-roberto-brotero-arquitetura",
+    "source": "ArchDaily",
+    "published": "2026-11-30T17:00:00+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 64,
     "language": "en",
     "light": false
   },
@@ -5276,226 +5496,6 @@
     "published": "2026-11-21T11:38:28-06:00",
     "category": "Financial Services Mexico",
     "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "¿Tu aseguradora no quiere pagarte? La indemnización podría calcularse después del juicio",
-    "summary": "Una jurisprudencia de la SCJN establece que la cuantificación definitiva de una indemnización de seguros puede realizarse después del juicio. Esto aplica cuando determinar el monto requiere valoraciones técnicas especializadas.",
-    "link": "https://www.eleconomista.com.mx/finanzaspersonales/aseguradora-quiere-pagarte-indemnizacion-calcularse-juicio-20261121-844840.html",
-    "source": "El Economista",
-    "published": "2026-11-21T11:00:00-06:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "China Plans to Strengthen AI Token Standards in Computing Push",
-    "summary": "China's National Data Administration will improve standards for measuring and billing AI tokens and for quality assessment, as Beijing guides the growing AI industry.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-21/china-plans-to-strengthen-ai-token-standards-in-computing-push",
-    "source": "Bloomberg",
-    "published": "2026-11-21T10:11:29+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 65,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Análisis del Presupuesto de Egresos de la Federación 2027",
-    "summary": "La Cámara de Diputados aprobó un PEF 2027 de 10.64 billones de pesos, 1.3% real más que en 2026. El análisis examina si los ingresos previstos (unos 9.15 billones sin financiamiento) bastarán para cumplir la meta de déficit e impulsar el crecimiento.",
-    "link": "https://www.eleconomista.com.mx/opinion/analisis-presupuesto-egresos-federacion-20261121-845118.html",
-    "source": "El Economista",
-    "published": "2026-11-21T10:00:12-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 70,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "The dead hand of history weighs on Deutsche Bank",
-    "summary": "An FT column on Deutsche Bank argues that bankers' decisions have long-lasting consequences, with the bank's history still weighing on it.",
-    "link": "https://www.ft.com/content/bfa66957-73d4-44f1-bea5-6b141c197920",
-    "source": "Financial Times",
-    "published": "2026-11-21T06:32:26+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "CVC claims accounting manipulation in €3bn Advent pastry ingredients deal",
-    "summary": "CVC alleges Advent manipulated accounts at Italian pastry-ingredients maker Irca before the €3bn sale. Advent denies that Irca's financial performance was overstated.",
-    "link": "https://www.ft.com/content/06999b01-07f1-44a1-8eab-a5d5e7ecd70f?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-11-21T05:00:26+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "The AI cyber threat is already here",
-    "summary": "The FT warns that AI-enabled cyber threats are already a reality, not a future risk. It frames current incidents as only the start of a broader wave.",
-    "link": "https://www.ft.com/content/3cf882c6-0be6-43f5-b01e-b6f765686c8b?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-11-21T05:00:16+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 80,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Reactivar Sinaloa comienza por recuperar a sus MiPyMEs",
-    "summary": "Un vicepresidente de Coparmex argumenta que la recuperación económica de Sinaloa depende de rescatar a sus micro, pequeñas y medianas empresas. Señala el efecto en cadena sobre familias, trabajadores y proveedores cuando cierran.",
-    "link": "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/11/20/reactivar-sinaloa-comienza-por-recuperar-a-sus-mipymes/",
-    "source": "El Financiero",
-    "published": "2026-11-21T04:54:02+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 60,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "La caída del peso… ¿sin efecto inflacionario?",
-    "summary": "El peso se depreció casi 4% entre el 18 y el 20 de noviembre y llegó a 19.16 por dólar, nivel no visto desde junio de 2025. El análisis evalúa si la magnitud del movimiento podría traducirse en traspaso a precios al consumidor.",
-    "link": "https://www.elfinanciero.com.mx/opinion/victor-piz/2026/11/20/la-caida-del-peso-sin-efecto-inflacionario/",
-    "source": "El Financiero",
-    "published": "2026-11-21T04:00:00+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 76,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "FBI investiga un nuevo ataque informático contra Centro Nacional de Información Criminal: CNN",
-    "summary": "El FBI investiga una aparente intrusión informática en su Centro Nacional de Información Criminal (NCIC), según CNN. Es el segundo incidente de seguridad de este tipo que afecta a la agencia en los últimos meses.",
-    "link": "https://www.elfinanciero.com.mx/mundo/2026/11/20/fbi-investiga-un-nuevo-ataque-informatico-contra-centro-nacional-de-informacion-criminal-cnn/",
-    "source": "El Financiero",
-    "published": "2026-11-21T03:54:15+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "¿Tu manera de dirigir funciona en cualquier situación?",
-    "summary": "Basado en Harvard Business Review, el texto propone desarrollar una 'inteligencia del estrés' para adaptar el estilo de liderazgo a cada situación. Las cualidades que llevaron a alguien a dirigir pueden no bastar cuando cambian las circunstancias.",
-    "link": "https://www.elfinanciero.com.mx/opinion/alberto-tovar/2026/11/20/tu-manera-de-dirigir-funciona-en-cualquier-situacion/",
-    "source": "El Financiero",
-    "published": "2026-11-21T03:30:00+00:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Gasolina Magna se queda sin subsidio, Hacienda le cobrará 6.70 pesos de IEPS por litro",
-    "summary": "La gasolina Magna se queda sin subsidio fiscal. Hacienda le cobrará una cuota de IEPS de 6.70 pesos por litro.",
-    "link": "https://expansion.mx/economia/2026/11/20/gasolinas-magna-hacienda-quita-subsidio-sube-ieps-diesel",
-    "source": "Expansión",
-    "published": "2026-11-21T00:25:58+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Anthropic Researcher Claims to Solve Riemann Problem With Claude",
-    "summary": "Following Anthropic's record IPO, a researcher at the company says he used Claude to solve a famous number-theory problem that has stumped mathematicians for over 150 years. The claim highlights frontier models' growing role in advanced research.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-21/anthropic-researcher-claims-to-solve-riemann-problem-with-claude",
-    "source": "Bloomberg",
-    "published": "2026-11-21T00:17:14+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 82,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "El peso mexicano pierde 3,5% en la semana y toca los MXN$19,19, su peor nivel desde junio de 2025",
-    "summary": "El peso cerró la semana con una pérdida de 3.5% y tocó 19.19 por dólar, su peor nivel desde junio de 2025. La presión vino de las expectativas sobre las tasas de Banxico y la Fed.",
-    "link": "https://www.bloomberglinea.com/latinoamerica/mexico/el-peso-mexicano-pierde-35-en-la-semana-y-toca-los-mxn1919-su-peor-nivel-desde-junio-de-2025/",
-    "source": "Bloomberg Línea",
-    "published": "2026-11-20T23:53:51+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 72,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Hindlian Advisory CEO on AI & Anthropic Market Sell-off",
-    "summary": "Former NYSE capital-markets head Amanda Hindlian says Anthropic's IPO should be judged apart from the week's market volatility. The deal priced well with a book estimated at five to seven times oversubscribed and traded strongly on debut.",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-20/hindlian-advisory-ceo-on-ai-anthropic-market-sell-off-video",
-    "source": "Bloomberg",
-    "published": "2026-11-20T22:58:38+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 74,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Scribe CEO Jennifer Smith on AI Usage in the Workplace",
-    "summary": "Scribe CEO Jennifer Smith cites research putting AI use for workplace tasks below 4%. She contrasts that with the heavy chatbot use seen in tech circles, pointing to a large adoption gap.",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-20/scribe-ceo-jennifer-smith-on-ai-usage-in-the-workplace-video",
-    "source": "Bloomberg",
-    "published": "2026-11-20T22:38:25+00:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Adjusting for Credit Risk: Masters In Business with David Eichhorn",
-    "summary": "NISA CEO David Eichhorn discusses the risks and benefits of private credit on Masters in Business. He warns about the dangers of private credit flowing into pension funds and 401(k)s.",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-20/masters-in-business-with-david-eichhorn-video",
-    "source": "Bloomberg",
-    "published": "2026-11-20T22:14:53+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Nvidia faces US regulator’s probe into its accounting",
-    "summary": "The SEC has opened an investigation into Nvidia's accounting. The probe adds to the chipmaker's difficulties following Jensen Huang's resignation.",
-    "link": "https://www.ft.com/content/9b28ed72-aac4-4291-9734-bf60b66645ab?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-11-20T21:58:08+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "US tech stocks plunge into bear market in worst week since Covid-19 crisis",
-    "summary": "US tech stocks fell into a bear market in their worst week since the Covid-19 crisis. Anthropic and Nvidia shares tumbled as fears over the AI spending boom gripped Wall Street.",
-    "link": "https://www.ft.com/content/9f3c6ed6-c08f-4710-9683-ee2f5eb25841?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-11-20T21:52:25+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 78,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "CrowdStrike Is in Talks to Buy Cybersecurity Firm Zscaler",
-    "summary": "CrowdStrike is in talks to acquire Zscaler, according to people familiar with the matter, in what would be among the largest deals ever in the cybersecurity sector.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-20/crowdstrike-is-in-talks-to-buy-cybersecurity-firm-zscaler",
-    "source": "Bloomberg",
-    "published": "2026-11-20T21:05:11+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 76,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "México oficializa control a inversiones extranjeras y abre incertidumbre por adquisiciones",
-    "summary": "México oficializó un mecanismo de control sobre inversiones extranjeras, lo que abre incertidumbre para futuras adquisiciones. La medida podría afectar la estructuración y aprobación de operaciones de M&A en el país.",
-    "link": "https://expansion.mx/economia/2026/11/20/mexico-filtro-seguridad-nacional-inversiones-extranjeras",
-    "source": "Expansión",
-    "published": "2026-11-20T21:00:19+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 80,
     "language": "es",
     "light": false
   }
