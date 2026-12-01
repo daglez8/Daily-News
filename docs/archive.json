@@ -1,5 +1,115 @@
 [
   {
+    "title": "Ghana Says Cyber Attack on Banking Industry ‘Largely Contained’",
+    "summary": "Ghana's central bank said a cyberattack targeting the country's banking industry is largely contained. Several lenders had experienced disruptions to digital services.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-01/ghana-says-cyber-attack-on-banking-industry-largely-contained",
+    "source": "Bloomberg",
+    "published": "2026-12-01T12:43:52+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 72,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Salesforce CEO Marc Benioff Is on a Buying Binge for AI",
+    "summary": "Salesforce CEO Marc Benioff is on an AI acquisition spree. He is reusing an M&A-led strategy that has worked for the company in the past.",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-01/salesforce-ceo-marc-benioff-is-on-a-buying-binge-for-ai",
+    "source": "Bloomberg",
+    "published": "2026-12-01T12:02:01+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 74,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "AI Trade Isn’t Over, But Earnings Mean More Now, Says Principal’s Shah",
+    "summary": "Principal's Seema Shah says the AI trade isn't over, but proof of productivity gains and returns on AI investment will be the key investor themes for 2027.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-01/ai-trade-isn-t-over-but-earnings-mean-more-now-shah-video",
+    "source": "Bloomberg",
+    "published": "2026-12-01T11:46:44+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 64,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Abu Dhabi’s Lunate Targets at Least $23 Billion in New Fundraise",
+    "summary": "Abu Dhabi's Lunate aims to raise at least $23 billion for its flagship funds. It reflects the emirate's push to build a homegrown asset-management industry with third-party capital.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-01/abu-dhabi-s-lunate-targets-at-least-23-billion-in-new-fundraise",
+    "source": "Bloomberg",
+    "published": "2026-12-01T11:37:18+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 61,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Why Anthropic CEO Dario Amodei Is Slowing Frontier AI Development",
+    "summary": "Bloomberg unpacks Anthropic CEO Dario Amodei's call for an industry-wide slowdown in frontier AI development. The piece examines why the decision is seen as consequential for the AI race.",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-01/why-anthropic-ceo-dario-amodei-is-slowing-frontier-ai-development",
+    "source": "Bloomberg",
+    "published": "2026-12-01T11:28:01+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 90,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "El rey ha muerto, larga vida al rey: NVIDIA y Anthropic",
+    "summary": "Columna sobre el giro en el liderazgo de la IA: mientras NVIDIA se tambalea por el escándalo de su CEO Jensen Huang, Anthropic sale a bolsa como nueva empresa insignia. El autor repasa dos semanas turbulentas en la industria.",
+    "link": "https://www.elfinanciero.com.mx/opinion/leon-palafox1/2026/12/01/el-rey-ha-muerto-larga-vida-al-rey-nvidia-y-anthropic/",
+    "source": "El Financiero",
+    "published": "2026-12-01T11:00:00+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 80,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Market Is Overpricing Fed Tightening, HSBC Says",
+    "summary": "HSBC global chief economist Janet Henry says markets are pricing in too much Federal Reserve tightening. She discusses growth prospects in the US and Europe.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-01/market-is-overpricing-fed-tightening-hsbc-says-video",
+    "source": "Bloomberg",
+    "published": "2026-12-01T10:27:54+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 61,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Inclusión financiera digital sí, pero, ¿a qué costo?",
+    "summary": "Columna que cuestiona el costo de la inclusión financiera digital en México. Reconoce sus beneficios —acceso a crédito, ahorro, menores costos y disponibilidad 24/7— pero plantea sus riesgos y costos para los usuarios.",
+    "link": "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/01/inclusion-financiera-digital-si-pero-a-que-costo/",
+    "source": "El Financiero",
+    "published": "2026-12-01T10:00:00+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 80,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Apollo to Lead £6.55 Billion Debt Package in Thames Water Rescue",
+    "summary": "Apollo Global Management is set to lead a £6.55 billion debt package for Thames Water as part of a rescue plan proposed by the utility's senior creditors.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-01/thames-water-creditors-submit-new-plan-with-40-debt-writedown",
+    "source": "Bloomberg",
+    "published": "2026-12-01T07:25:31+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 61,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Nomura CEO Says AI Will Make His Job Harder, Increase Decisions",
+    "summary": "Nomura CEO Kentaro Okuda said AI is poised to transform financial firms profoundly. He expects it to make his own job harder by increasing the number of decisions leaders must make.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-01/nomura-ceo-says-ai-will-make-his-job-harder-increase-decisions",
+    "source": "Bloomberg",
+    "published": "2026-12-01T07:12:09+00:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 80,
+    "language": "en",
+    "light": true
+  },
+  {
     "title": "General Catalyst Invests $500 Million in Software Rollup Aries Global",
     "summary": "Aries Global, which acquires enterprise software firms and enhances them with AI, raised $500 million in growth financing from General Catalyst. The deal highlights PE-style AI rollup strategies drawing large capital commitments.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-01/general-catalyst-invests-500-million-in-software-rollup-aries-global",
@@ -9,6 +119,39 @@
     "relevance_score": 74,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "UK’s ClearScore to Roll Out AI Agents to Help Users Tap Credit",
+    "summary": "UK credit-score fintech ClearScore is testing AI agents that let customers ask about, find and apply for credit products. It is a direct example of agentic AI moving into consumer credit distribution.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-01/uk-s-clearscore-to-roll-out-ai-agents-to-help-users-tap-credit",
+    "source": "Bloomberg",
+    "published": "2026-12-01T07:00:00+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 88,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Rakuten Credit Concerns Spill Over to Card Arm as Spreads Soar",
+    "summary": "Rakuten Group's credit concerns are spilling over to its credit-card arm, with the spread on one of its institutional bonds widening to a record. A read on funding risk for consumer-credit lenders tied to weaker parents.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-01/rakuten-credit-concerns-spill-over-to-card-arm-as-spreads-soar",
+    "source": "Bloomberg",
+    "published": "2026-12-01T06:51:44+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 64,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "La alarma por la seguridad de internet decae, pero surgen nuevos temores sobre la capacidad de la IA",
+    "summary": "Tras días de rumores, incluso de Elon Musk, sobre si la IA había descifrado el cifrado RSA que protege gran parte de internet, la brecha temida no se ha materializado por ahora. Sin embargo, el episodio abre nuevos temores sobre la capacidad de la IA para vulnerar la seguridad digital.",
+    "link": "https://www.eleconomista.com.mx/tecnologia/alarma-seguridad-internet-decae-surgen-nuevos-temores-sobre-capacidad-ia-20261201-846692.html",
+    "source": "El Economista",
+    "published": "2026-12-01T06:38:04-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 80,
+    "language": "es",
+    "light": false
   },
   {
     "title": "Top UK Fund Goes Defensive on AI Risks After Beating Peers",
@@ -110,6 +253,17 @@
     "light": true
   },
   {
+    "title": "Impuesto predial: valor catastral vs. comercial",
+    "summary": "México recauda apenas 0.25% del PIB por impuesto predial, frente a ~0.95% en la OCDE. El texto discute el debate entre valor catastral y valor comercial como base del impuesto y su potencial recaudatorio.",
+    "link": "https://www.eleconomista.com.mx/opinion/impuesto-predial-valor-catastral-vs-comercial-20261201-846678.html",
+    "source": "El Economista",
+    "published": "2026-12-01T01:31:21-06:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 70,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "AI hacking is pushing up costs for companies, warns Bain Capital boss",
     "summary": "Bain Capital managing partner David Gross warns AI-enabled hacking is pushing up costs for companies. He also says the technology has expanded the pool of potential buyout targets for private equity firms.",
     "link": "https://www.ft.com/content/b7d51eaa-f297-4199-a68c-03ac1b1d112e?syn-25a6b1a6=1",
@@ -119,6 +273,17 @@
     "relevance_score": 78,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Ingresos de México se contraen a octubre golpeados por caída en petróleo e ISR",
+    "summary": "Los ingresos presupuestarios de México se contrajeron entre enero y octubre de 2026, a MXN$6.9 billones, por menores ingresos petroleros y menor recaudación de ISR. El deterioro presiona las finanzas públicas a dos meses del cierre del año.",
+    "link": "https://www.bloomberglinea.com/latinoamerica/mexico/ingresos-de-mexico-se-contraen-a-octubre-golpeados-por-caida-en-petroleo-e-isr/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-01T01:04:40+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 64,
+    "language": "es",
+    "light": false
   },
   {
     "title": "Exportaciones de computadoras rebasan ya a las automotrices",
@@ -231,6 +396,17 @@
     "light": false
   },
   {
+    "title": "Wall Street rebota con Anthropic y Nvidia, pero cierra noviembre en rojo",
+    "summary": "Wall Street repuntó el último día de noviembre impulsado por Anthropic y Nvidia, aunque el mes cerró en terreno negativo.",
+    "link": "https://expansion.mx/mercados/2026/11/30/wall-street-rebota-con-anthropic-y-nvidia-pero-cierra-noviembre-en-rojo",
+    "source": "Expansión",
+    "published": "2026-11-30T23:13:22+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 66,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Australia Delays Review of Anthropic Data Hub That Drew Flak",
     "summary": "Queensland has extended its review of a planned data center with Anthropic as its main tenant. Officials want to study the facility's impact on electricity, water resources and the local community.",
     "link": "https://www.bloomberg.com/news/articles/2026-11-30/queensland-pauses-review-of-anthropic-data-center-to-study-impact",
@@ -271,6 +447,17 @@
     "published": "2026-11-30T21:09:25+00:00",
     "category": "Capital Markets & M&A",
     "relevance_score": 64,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Las Afores cobrarán menos comisión en 2027, confirma Consar",
+    "summary": "La Consar confirmó que las Afores cobrarán una menor comisión en 2027. El ajuste impacta a los ahorradores del sistema de retiro.",
+    "link": "https://expansion.mx/economia/2026/11/30/las-afores-cobraran-menos-comision-en-2027-confirma-consar",
+    "source": "Expansión",
+    "published": "2026-11-30T20:12:17+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 70,
     "language": "es",
     "light": false
   },
@@ -449,6 +636,17 @@
     "relevance_score": 86,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Ciprés de Agua House / Joaquín Soffia Vega Arquitectura / Joaquín Soffia Vega Arquitectura",
+    "summary": "Ciprés de Agua is a single-family home in Pichilemu, Chile, set on a forested site of steep slopes and gullies. The structure is elevated through careful ground prep to capture Pacific Ocean views.",
+    "link": "https://www.archdaily.com/1189469/cipres-de-agua-house-joaquin-soffia-vega-arquitectura-joaquin-soffia-vega-arquitectura",
+    "source": "ArchDaily",
+    "published": "2026-11-30T15:00:00+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 62,
+    "language": "en",
+    "light": false
   },
   {
     "title": "Bartleby newsletter: Your best manager",
@@ -5300,203 +5498,5 @@
     "relevance_score": 80,
     "language": "es",
     "light": false
-  },
-  {
-    "title": "JPMorgan Gets Lowballed Below 80 Cents for Qualtrics Hung Debt",
-    "summary": "JPMorgan is fielding offers below 80 cents on the dollar as it weighs selling hung debt tied to a Qualtrics acquisition. The lowball bids reflect tightening appetite for risky buyout financing.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-20/jpmorgan-gets-lowballed-below-80-cents-for-qualtrics-hung-debt",
-    "source": "Bloomberg",
-    "published": "2026-11-20T20:51:21+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Cognition in Talks for $75 Billion Value With New Funding",
-    "summary": "AI coding startup Cognition is in funding talks at a $75 billion valuation, just two months after its last round. The talks signal continued investor appetite for agentic coding tools despite the market selloff.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-20/cognition-in-talks-for-75-billion-value-with-new-funding",
-    "source": "Bloomberg",
-    "published": "2026-11-20T20:47:55+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 74,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Donald Trump threatens ‘tremendous’ tax on data centres built outside US",
-    "summary": "President Trump threatened a 'tremendous' tax on data centres built outside the US. He framed it as a fight to keep Beijing from taking the lead in AI development.",
-    "link": "https://www.ft.com/content/ae564e09-eb0d-42c6-b61f-50a4e61d0240?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-11-20T20:17:29+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Odd Lots: Minerva Co-Founder on the Risks of “Abliterated” Models",
-    "summary": "On Odd Lots, Minerva co-founder Daniel Saedi explains how his firm mixes and matches AI models for specific use cases. He also discusses the risks posed by 'abliterated' models whose safety guardrails have been removed.",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-20/minerva-co-founder-on-the-risks-of-abliterated-models-video",
-    "source": "Bloomberg",
-    "published": "2026-11-20T19:15:10+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Altruist’s Wenk on AI and the Next Era of Financial Advice",
-    "summary": "Altruist CEO Jason Wenk discusses joining Vanguard, making financial advice more accessible, and how AI could reshape the economics of wealth management. He also covers the future of the RIA custody market and Altruist's product expansion.",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-20/altruist-s-wenk-on-ai-next-era-of-financial-advice-video",
-    "source": "Bloomberg",
-    "published": "2026-11-20T18:41:17+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 82,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Anthropic Investor Sees Huge Runway Beyond Coding",
-    "summary": "T. Rowe Price's Emma Norchet, one of Anthropic's largest private investors, says post-IPO volatility doesn't change the long-term outlook. She highlights improving compute economics and growth beyond coding into knowledge work, cybersecurity and biology.",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-20/anthropic-investor-sees-huge-runway-beyond-coding-video",
-    "source": "Bloomberg",
-    "published": "2026-11-20T18:36:26+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 85,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Fed’s Cook Sees Growing Urgency to Tackle Inflation",
-    "summary": "Fed Governor Lisa Cook sees an urgent need to raise rates, warning that inflation has been above target for more than five and a half years and expectations risk drifting higher.",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-20/fed-s-cook-sees-growing-urgency-to-tackle-inflation-video",
-    "source": "Bloomberg",
-    "published": "2026-11-20T18:25:07+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Las claves económicas de la semana (16 al 20 de noviembre): De minutas de la Fed y Banxico",
-    "summary": "Resumen de la semana económica: datos de manufactura, previsiones de actividad y consumo en México. También se publicaron las minutas de las decisiones de política monetaria de Banxico y la Fed.",
-    "link": "https://www.eleconomista.com.mx/economia/claves-economicas-semana-16-20-noviembre-minutas-fed-banxico-20261120-845092.html",
-    "source": "El Economista",
-    "published": "2026-11-20T18:22:51-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 72,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Microsoft to Pay Top Cloud Workers More, Crack Down on Others",
-    "summary": "Microsoft is making pay more performance-based in its cloud division, rewarding top workers and cracking down on others. It's the latest tech-industry push to get employees to work harder.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-20/microsoft-to-pay-top-cloud-workers-more-crack-down-on-others",
-    "source": "Bloomberg",
-    "published": "2026-11-20T18:05:46+00:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Sector obrero exige alza de 15% al salario mínimo para 2027 y pide eliminar el MIR",
-    "summary": "El sector obrero en la Conasami propuso un aumento de 15% al salario mínimo para 2027 y pidió eliminar el Monto Independiente de Recuperación (MIR).",
-    "link": "https://www.eleconomista.com.mx/capital-humano/sector-obrero-exige-alza-15-salario-minimo-2027-pide-eliminar-mir-20261120-845091.html",
-    "source": "El Economista",
-    "published": "2026-11-20T18:02:47-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Globant amplía programa de recompra de acciones: la carta de Migoya a accionistas",
-    "summary": "El negocio de IA de Globant duplicó en un trimestre su ritmo anualizado de facturación, a 106.6 millones de dólares. La empresa ampliará su programa de recompra de acciones a 250 millones, el mayor de su historia, según la carta de Martín Migoya a accionistas.",
-    "link": "https://www.bloomberglinea.com/latinoamerica/argentina/globant-amplia-programa-de-recompra-de-acciones-la-carta-de-migoya-a-accionistas/",
-    "source": "Bloomberg Línea",
-    "published": "2026-11-20T17:57:16+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 72,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Apple Working on Own AI Agent to Rival OpenAI and Anthropic",
-    "summary": "Apple is developing its own autonomous AI agent that can complete tasks on users' behalf, according to job listings. It would enter a fast-growing market already pursued by OpenAI, Anthropic, Meta and others.",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-20/apple-working-on-own-ai-agent-to-rival-anthropic-video",
-    "source": "Bloomberg",
-    "published": "2026-11-20T17:55:06+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 82,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "JPMorgan, Visa Warn of Cyberattack That Hit Outside Vendor",
-    "summary": "JPMorgan, Visa and Mastercard said some customer information was accessed in a cyberattack on an outside vendor. The incident highlights third-party and vendor cyber risk in financial services.",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-20/jpmorgan-visa-warn-of-cyberattack-on-outside-vendor-video",
-    "source": "Bloomberg",
-    "published": "2026-11-20T17:53:01+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 82,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Dólar ‘responde’ al peso: Tipo de cambio regresa a las 19 unidades este viernes",
-    "summary": "Tras cerrar en su peor nivel desde junio de 2025, el peso abrió con ganancias moderadas y el tipo de cambio se ubica alrededor de 19.05 unidades. La apreciación es de apenas 0.18%, en medio de la aversión al riesgo global.",
-    "link": "https://www.elfinanciero.com.mx/mercados/2026/11/20/peso-dolar-tipo-de-cambio-precio-hoy-20-de-noviembre-de-2026/",
-    "source": "El Financiero",
-    "published": "2026-11-20T17:45:40+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 70,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Europe Retail Traders Bid Seven Times Anthropic’s IPO Allocation",
-    "summary": "Retail investors in continental Europe placed orders for about seven times more Anthropic stock than they were allocated in its IPO, according to people familiar with the matter.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-20/europe-retail-traders-bid-seven-times-anthropic-s-ipo-allocation",
-    "source": "Bloomberg",
-    "published": "2026-11-20T17:44:12+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "KKR in Talks to Buy EdgeCore at Valuation of at Least $8 Billion",
-    "summary": "KKR's Helix Digital Infrastructure, launched this year to invest in data centers and AI-related businesses, is negotiating to buy a majority stake in EdgeCore Digital Infrastructure at a valuation of at least $8 billion.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-20/kkr-in-talks-to-buy-edgecore-at-valuation-of-at-least-8-billion",
-    "source": "Bloomberg",
-    "published": "2026-11-20T17:19:31+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 70,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "S&P 500 entra en corrección tras caída de Anthropic y dudas por la IA, mientras el oro se hunde",
-    "summary": "El S&P 500 entró en corrección, con una caída de 10% desde su máximo, tras el desplome de Anthropic y crecientes dudas sobre la rentabilidad de las inversiones en IA. El oro también se hunde en medio de la ola de ventas.",
-    "link": "https://www.bloomberglinea.com/mercados/sp-500-y-nasdaq-caen-tras-retroceso-de-anthropic-y-temor-a-nuevas-alzas-de-tasas-de-la-fed/",
-    "source": "Bloomberg Línea",
-    "published": "2026-11-20T17:08:42+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 78,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Goldman Sees Inflation Cooling by the end of 2027",
-    "summary": "Goldman Sachs expects US inflation to cool to 2.4% by end-2027 as tariff, energy and AI pressures fade. Still, chief economist David Mericle says the Fed may hike in December and March.",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-20/goldman-sees-inflation-cooling-by-the-end-of-2027-video",
-    "source": "Bloomberg",
-    "published": "2026-11-20T16:57:45+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
   }
 ]
