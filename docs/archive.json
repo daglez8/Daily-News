@@ -1,5 +1,137 @@
 [
   {
+    "title": "Pentagon's Emil Michael on Nvidia, Anthropic and AI in Warfare",
+    "summary": "Emil Michael, subsecretario de Defensa de EU para investigación e ingeniería, habla sobre la creciente importancia de Nvidia para la seguridad nacional en medio del escrutinio por exportaciones de chips a China. También aborda la disputa del Pentágono con Anthropic, por qué el personal militar prefiere modelos de IA competidores, y sus opiniones sobre seguridad de IA y ciberseguridad.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-02/pentagon-s-emil-michael-on-nvidia-and-ai-in-warfare-video",
+    "source": "Bloomberg",
+    "published": "2026-12-02T18:46:34+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 72,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Acuerdo comercial entre México y EU ‘casi’ está cerrado: ¿Cuándo lo firmaría Trump y Sheinbaum?",
+    "summary": "Funcionarios comerciales de EU y México, encabezados por Jamieson Greer y Marcelo Ebrard, se reunieron para cerrar un acuerdo comercial provisional que esperan anunciar en la cumbre del G20 en Florida. México ha hecho concesiones importantes en sus políticas comerciales en los últimos meses.",
+    "link": "https://www.elfinanciero.com.mx/nacional/2026/12/02/acuerdo-comercial-entre-mexico-y-eu-casi-esta-cerrado-cuando-lo-firmaria-trump-y-sheinbaum/",
+    "source": "El Financiero",
+    "published": "2026-12-02T18:15:31+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 64,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Peso mexicano ‘se luce’ ante el dólar: Es la moneda que más gana en el mundo este miércoles",
+    "summary": "El peso mexicano fue la divisa más apreciada frente al dólar entre los principales cruces este miércoles, con un avance de 0.41%. Se beneficia de la cautela previa a datos laborales clave en EU y del alza en rendimientos del Tesoro.",
+    "link": "https://www.elfinanciero.com.mx/mercados/2026/12/02/peso-dolar-tipo-de-cambio-precio-hoy-2-de-diciembre-de-2026/",
+    "source": "El Financiero",
+    "published": "2026-12-02T17:37:24+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Nasdaq CEO Sees Busy 2027 After IPO Breather",
+    "summary": "Nasdaq CEO Adena Friedman expects a busy IPO calendar in 2027 after a breather. The interview comes amid IPO-market momentum following the blockbuster public debuts of Anthropic and SpaceX.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-02/nasdaq-ceo-sees-busy-2027-after-ipo-breather-video",
+    "source": "Bloomberg",
+    "published": "2026-12-02T17:10:17+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 72,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "De Nubank al real brasileño: por qué Warren Buffett no invirtió más en América Latina",
+    "summary": "Warren Buffett encontró oportunidades en América Latina en divisas, banca digital y telecomunicaciones, incluida su apuesta por Nubank. Sin embargo, las incursiones de Berkshire Hathaway en la región fueron limitadas frente a sus inversiones en EU.",
+    "link": "https://www.bloomberglinea.com/mercados/de-nubank-al-real-brasileno-por-que-warren-buffett-no-invirtio-mas-en-america-latina/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-02T16:57:52+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "CoreWeave Speeds $4.3 Billion Loan Sale as Orders Top $8 Billion",
+    "summary": "CoreWeave accelerated the deadline for its $4.3 billion loan sale after orders topped $8 billion. The demand shows the junk-rated firm can keep funding its AI buildout despite investor worries about its debt load.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-02/coreweave-speeds-4-3-billion-loan-sale-as-orders-top-8-billion",
+    "source": "Bloomberg",
+    "published": "2026-12-02T16:57:11+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "¿Freno a reforma de seguros de gastos médicos mayores? Sheinbaum pide reunión con aseguradoras",
+    "summary": "Sheinbaum informó que el secretario de Hacienda, Édgar Amador, y la consejera jurídica Luisa María Alcalde se reunirán con las aseguradoras para escuchar sus inquietudes sobre la reforma de seguros de gastos médicos mayores. La presidenta respalda la reforma, mientras el sector privado advierte consecuencias si el Senado la aprueba por vía rápida.",
+    "link": "https://www.elfinanciero.com.mx/nacional/2026/12/02/freno-a-reforma-de-seguros-de-gastos-medicos-mayores-sheinbaum-pide-reunion-con-aseguradoras/",
+    "source": "El Financiero",
+    "published": "2026-12-02T16:29:37+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 68,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Air Canada adelanta salida de Aeropuerto de Tulum por caída en viajes: ¿Cuándo dejará de volar?",
+    "summary": "Air Canada adelantará tres meses su salida del aeropuerto de Tulum ante la caída en viajes, dejando de operar sus vuelos desde Montreal y Toronto. Era una de las pocas aerolíneas con operaciones internacionales en la terminal, una señal de debilidad para el mercado turístico de la Riviera Maya.",
+    "link": "https://www.elfinanciero.com.mx/empresas/2026/12/02/air-canada-adelanta-salida-de-aeropuerto-de-tulum-cual-fue-el-motivo/",
+    "source": "El Financiero",
+    "published": "2026-12-02T15:41:46+00:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 64,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Ex-Google AI Scientist Jeff Dean Raises $1.2 Billion for Startup",
+    "summary": "Jeff Dean, Google's former chief scientist, said his new startup Discovery Loop has raised $1.2 billion. It ranks among the largest seed rounds ever, underscoring investor appetite for frontier AI ventures.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-02/former-google-ai-scientist-dean-raises-1-2-billion-ft-says",
+    "source": "Bloomberg",
+    "published": "2026-12-02T15:24:36+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 70,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Mercado Pago podrá operar como banco en Argentina: qué cambia y qué servicios podrá ofrecer",
+    "summary": "Mercado Pago obtuvo la aprobación del BCRA para operar como banco digital en Argentina, lo que le permitirá ampliar sus servicios financieros, incluido el pago de salarios y jubilaciones. La autorización no implica cambios inmediatos para los usuarios, pero refuerza la expansión bancaria de MercadoLibre en la región.",
+    "link": "https://www.bloomberglinea.com/latinoamerica/argentina/mercado-pago-podra-operar-como-banco-en-argentina-que-cambia-y-que-servicios-podra-ofrecer/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-02T15:09:26+00:00",
+    "category": "HIR / Creditaria Competitive Intel",
+    "relevance_score": 74,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Lawmakers Press Nvidia’s Top Lawyer Over Chip Curbs Compliance",
+    "summary": "Nvidia General Counsel Tim Teter faced a closed-door briefing with House lawmakers demanding answers on export-control compliance. It came a day after CEO Jensen Huang acknowledged some of its chips had been diverted to China.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-02/nvidia-s-top-lawyer-heads-into-lawmakers-grilling-on-compliance",
+    "source": "Bloomberg",
+    "published": "2026-12-02T13:47:59+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 63,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Revolut backer Glade Brook raises fresh funds to capitalise on AI ‘shake-out’",
+    "summary": "Glade Brook, an early Revolut backer, has raised fresh funds to invest through an expected AI 'shake-out'. The firm expects rising infrastructure spending combined with higher interest rates to create opportunities.",
+    "link": "https://www.ft.com/content/0a5bd700-31c4-43a3-9dbb-b2a6ee0dfcfb?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-02T13:00:08+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 68,
+    "language": "en",
+    "light": true
+  },
+  {
     "title": "Revolut Backer Balderton Seeks to Raise $1.5 Billion for Funds",
     "summary": "Balderton, the UK venture firm that was an early investor in Revolut, is in talks to raise $1.5 billion across two funds. The raise signals continued appetite for funds with European fintech exposure.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-02/revolut-backer-balderton-seeks-to-raise-1-5-billion-for-funds",
@@ -9,6 +141,17 @@
     "relevance_score": 68,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Meta penalizará a creadores que no etiqueten contenidos realistas generados con IA en Instagram y Facebook",
+    "summary": "Meta empezará a reducir la visibilidad de cuentas de Facebook e Instagram que no etiqueten contenido realista generado con IA. La actualización de políticas también refuerza las advertencias sobre este tipo de contenido.",
+    "link": "https://www.eleconomista.com.mx/tecnologia/meta-penalizara-creadores-etiqueten-contenidos-realistas-generados-ia-instagram-facebook-20261202-846946.html",
+    "source": "El Economista",
+    "published": "2026-12-02T12:48:36-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 66,
+    "language": "es",
+    "light": false
   },
   {
     "title": "México 2027: crecer más allá del ciclo",
@@ -42,6 +185,17 @@
     "relevance_score": 62,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "EU no cree que avances en IA supongan una \"amenaza inmediata\" para la encriptación",
+    "summary": "Funcionarios de EU afirmaron que los avances recientes en inteligencia artificial no representan una \"amenaza inmediata y generalizada\" para la información encriptada. La aclaración llega tras días de especulación sobre posibles vulnerabilidades graves en algoritmos criptográficos de uso común detectadas con IA, en un debate en el que figura Anthropic.",
+    "link": "https://www.eleconomista.com.mx/tecnologia/eu-cree-avances-ia-supongan-amenaza-inmediata-encriptacion-20261202-846938.html",
+    "source": "El Economista",
+    "published": "2026-12-02T11:53:29-06:00",
+    "category": "AI & Agents",
+    "relevance_score": 82,
+    "language": "es",
+    "light": false
   },
   {
     "title": "México discute aumento del salario mínimo 2027 con pronósticos de empleo a la baja",
@@ -99,6 +253,17 @@
     "light": false
   },
   {
+    "title": "Fraganter Youth Hut / Imgang Architekten",
+    "summary": "Imgang Architekten renovated and extended the Austrian Alpine Club's Fraganter self-catering hut at around 1,800 meters in the Goldberg group. The single-storey addition supports courses for children and teenagers in a remote mountain setting.",
+    "link": "https://www.archdaily.com/1013370/fraganter-youth-hut-imgang-architekten",
+    "source": "ArchDaily",
+    "published": "2026-12-02T11:00:00+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 61,
+    "language": "en",
+    "light": false
+  },
+  {
     "title": "UK Homebuilder Slump Deepens as Bad News Piles Up for Sector",
     "summary": "UK homebuilder shares are headed for one of their worst years in decades after a punishing few days. The slump reflects a weakening British housing market.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-02/uk-homebuilder-slump-sends-sector-toward-worst-year-in-decades",
@@ -139,6 +304,17 @@
     "published": "2026-12-02T07:58:33+00:00",
     "category": "Regulation / Governance / Risk",
     "relevance_score": 66,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "The six deals that shaped Buffett’s career",
+    "summary": "The FT reviews the six deals that defined Warren Buffett's career. It traces how his dealmaking built Berkshire Hathaway into an empire.",
+    "link": "https://www.ft.com/content/cc037ac6-3cc3-43bd-b759-a81a58722028?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-02T07:33:28+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 65,
     "language": "en",
     "light": true
   },
@@ -184,6 +360,17 @@
     "category": "Leadership & Future of Work",
     "relevance_score": 76,
     "language": "es",
+    "light": false
+  },
+  {
+    "title": "Technology That Extends the Human Hand: Inside the Work of MANUFACTURA",
+    "summary": "MANUFACTURA, estudio de investigación y producción de Ciudad de México fundado en 2022 por Dinorah Martínez Schulte y Edurne Morales Zúñiga, ganó los ArchDaily Next Practices Awards 2026. Su trabajo replantea los procesos de manufactura combinando innovación y tradición, por ejemplo transformando residuos orgánicos en materiales.",
+    "link": "https://www.archdaily.com/1189030/technology-that-extends-the-human-hand-inside-the-work-of-manufactura",
+    "source": "ArchDaily",
+    "published": "2026-12-02T04:00:00+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 64,
+    "language": "en",
     "light": false
   },
   {
@@ -260,6 +447,17 @@
     "published": "2026-12-02T00:39:43+00:00",
     "category": "Regulation / Governance / Risk",
     "relevance_score": 74,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Blackstone Plans $720 Million CMBS for Amazon-Leased Data Center",
+    "summary": "Blackstone's Digital Infrastructure Trust plans to raise about $720 million through the CMBS market. Proceeds will help finance its acquisition of a majority stake in a portfolio of data centers leased to Amazon.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-02/blackstone-plans-720-million-cmbs-for-amazon-leased-data-center",
+    "source": "Bloomberg",
+    "published": "2026-12-02T00:39:37+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 70,
     "language": "en",
     "light": true
   },
@@ -5300,203 +5498,5 @@
     "relevance_score": 68,
     "language": "en",
     "light": true
-  },
-  {
-    "title": "Shoprite Buys DNI Stake to Grow Fintech, Mobile Through Partnership With Investec",
-    "summary": "Shoprite is buying a stake in DN Invest, a technology, hardware and financing firm, as it and Investec deepen bets on fintech and mobile services in Africa.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-23/shoprite-investec-deepen-retail-banking-mobile-bets-with-dni",
-    "source": "Bloomberg",
-    "published": "2026-11-23T07:00:33+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Indicadores 23 al 27 de noviembre: PIB de México y de EU, inflación, empleo y balanza comercial",
-    "summary": "La semana estará marcada por el PIB del tercer trimestre de México y EU, además de inflación, empleo, construcción, actividad económica mensual y balanza comercial. Son referencias clave para tasas de interés y el entorno de crédito.",
-    "link": "https://www.eleconomista.com.mx/mercados/indicadores-23-27-noviembre-pib-mexico-eu-inflacion-empleo-balanza-comercial-20261123-845200.html",
-    "source": "El Economista",
-    "published": "2026-11-23T07:00:00-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "¿Tu negocio está preparado para enfrentar un ciberataque? 5 preguntas para saberlo",
-    "summary": "Según GoDaddy, aunque 92% de los emprendedores usa al menos un servicio digital, muchos no sabrían identificar ni responder a un ciberataque. La nota plantea cinco preguntas para evaluar la preparación de un negocio.",
-    "link": "https://www.eleconomista.com.mx/el-empresario/negocio-preparado-enfrentar-ciberataque-5-preguntas-saberlo-20261123-845085.html",
-    "source": "El Economista",
-    "published": "2026-11-23T07:00:00-06:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 60,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Julius Baer Inflows Slow as Client Risk Cleanup Continues",
-    "summary": "Julius Baer's client inflows slowed in the first ten months of the year. The Swiss wealth manager continues cleaning up its client book following a regulator probe.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-23/julius-baer-inflows-slow-client-risk-cleanup-continues-finma",
-    "source": "Bloomberg",
-    "published": "2026-11-23T06:36:00+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Investigador de OpenAI aboga por los límites y uso de la \"perplejidad\" como estándar en la IA",
-    "summary": "El científico jefe de OpenAI, Jakub Pachocki, propuso con respaldo de Sam Altman que los desarrolladores adopten límites comunes para los modelos más potentes. También sugirió usar la 'perplejidad' como métrica estándar para medir el progreso de la IA en la industria.",
-    "link": "https://www.eleconomista.com.mx/tecnologia/investigador-openai-aboga-limites-perplejidad-estandar-ia-20261123-845293.html",
-    "source": "El Economista",
-    "published": "2026-11-23T06:15:51-06:00",
-    "category": "AI & Agents",
-    "relevance_score": 72,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Asian regulators rush to support sagging markets as AI trade falters",
-    "summary": "Asian regulators are rushing to support sagging markets as the AI trade falters. Chipmakers and hardware suppliers are especially vulnerable to the turn in sentiment.",
-    "link": "https://www.ft.com/content/69459363-8299-4555-a39c-8980ee6c3590?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-11-23T06:07:01+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Swiss Bourse Owner SIX Steps Up Effort to Attract Growth Stocks",
-    "summary": "SIX Group, owner of the Swiss stock exchange, is stepping up efforts to attract growth companies to its listing venues. It aims to fend off competition from private capital and US exchanges.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-23/swiss-bourse-six-group-attract-growth-stocks-aquis-stock-exchange",
-    "source": "Bloomberg",
-    "published": "2026-11-23T06:00:00+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 60,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Earnings Could Signal When to Buy the AI Dip: JPMorgan",
-    "summary": "JPMorgan's James Sullivan says earnings revisions may signal when to buy back into AI stocks. Nvidia sank 14% on Friday, Anthropic fell 8.5% on its second day of trading and a chipmaker gauge dropped 11%.",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-23/earnings-could-signal-when-to-buy-the-ai-dip-video",
-    "source": "Bloomberg",
-    "published": "2026-11-23T05:31:29+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 70,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Busca Xochitepec transformación y consolidación con nuevas inversiones",
-    "summary": "Xochitepec, Morelos, nombrado Pueblo Mágico, busca atraer inversiones con más servicios, infraestructura y desarrollos residenciales. Proyectos como Almanta (con clústeres como Alaya) apuntan a compradores de segunda residencia o que quieran vivir de forma permanente en el municipio.",
-    "link": "https://www.elfinanciero.com.mx/estados/2026/11/22/busca-xochitepec-transformacion-y-consolidacion-con-nuevas-inversiones/",
-    "source": "El Financiero",
-    "published": "2026-11-23T05:04:38+00:00",
-    "category": "Real Estate & Foreign Buyers",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Novartis rejects AI industry hopes to cure cancer in five to 10 years",
-    "summary": "Novartis's CEO rejected AI industry hopes of curing cancer within five to ten years, responding to claims from Anthropic's chief and DeepMind's founder.",
-    "link": "https://www.ft.com/content/1e5a9d70-221d-461d-ae03-dc235b1db340?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-11-23T05:00:22+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 60,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "The problem with the circular AI economy",
-    "summary": "FT examines the risks of the circular AI economy built on Nvidia's vendor financing. The piece asks what happens if that 'Jenga tower' collapses.",
-    "link": "https://www.ft.com/content/e49add11-3cc8-4edd-8daa-db8daaf994dd?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-11-23T05:00:13+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "World Building of The Year and Interior of The Year Revealed at World Architecture Festival 2026",
-    "summary": "Sanjay Puri Architects' Prestige University in Indore, India, was named World Building of the Year at the 2026 World Architecture Festival. The festival also announced its World Interior and Future Project of the Year awards.",
-    "link": "https://www.archdaily.com/1189039/world-building-of-the-year-and-interior-of-the-year-revealed-at-world-architecture-festival-2026",
-    "source": "ArchDaily",
-    "published": "2026-11-23T04:30:00+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 60,
-    "language": "en",
-    "light": false
-  },
-  {
-    "title": "Emerging-Market Stocks Set to Erase 2026 Gains on AI Selloff",
-    "summary": "Emerging-market stocks are on track to erase their 2026 gains. Mounting doubts about the sustainability of the AI trade are fueling a global selloff stretching from the US to Asia.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-23/emerging-market-stocks-set-to-erase-2026-gains-on-ai-selloff",
-    "source": "Bloomberg",
-    "published": "2026-11-23T01:02:47+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 68,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "AI Investment Adding to Inflation: Jain",
-    "summary": "Westpac economist Illiana Jain expects further Fed rate hikes to tame inflation, with AI investment adding to price pressures. She says the AI boom also masks weakness in broader investment outside the sector.",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-23/ai-investment-adding-to-inflation-jain-video",
-    "source": "Bloomberg",
-    "published": "2026-11-23T00:41:00+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Más mexicanos, menos viviendas y muchos obstáculos para construirlas",
-    "summary": "México requiere más vivienda económica, pero se construye mucho menos: según Infonavit, de enero a julio de 2025 se edificaron apenas 20,000 viviendas económicas y populares, frente a 140,100 en el mismo periodo de 2015 (-85.7%). En contraste, la vivienda media y residencial creció de 10,600 a 17,200 unidades, y la Sedatu estima 8.33 millones de viviendas en rezago habitacional.",
-    "link": "https://www.eleconomista.com.mx/opinion/mexicanos-viviendas-obstaculos-construirlas-20261122-845281.html",
-    "source": "El Economista",
-    "published": "2026-11-22T23:52:27-06:00",
-    "category": "Mortgage / Housing Finance",
-    "relevance_score": 88,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Casonas de Puebla, patrimonio que busca inversiones para su recuperación",
-    "summary": "Las casonas del Centro Histórico de Puebla son una oportunidad de inversión inmobiliaria, turística y comercial para hoteles boutique, restaurantes, oficinas o vivienda. Sin embargo, enfrentan abandono, deterioro estructural y altos costos de rehabilitación, además de las restricciones de conservación patrimonial.",
-    "link": "https://www.eleconomista.com.mx/estados/casonas-puebla-patrimonio-busca-inversiones-recuperacion-20261122-845272.html",
-    "source": "El Economista",
-    "published": "2026-11-22T23:30:41-06:00",
-    "category": "Real Estate & Foreign Buyers",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Sector obrero propone alza de 15% al salario mínimo; piden eliminar el MIR",
-    "summary": "El sector obrero propuso en la Conasami un alza de 15% al salario mínimo para 2027 y pidió eliminar el Monto Independiente de Recuperación (MIR). El Consejo de Representantes entrará en sesión permanente el 26 de noviembre y los sectores tienen hasta el 30 para presentar propuestas.",
-    "link": "https://www.eleconomista.com.mx/empresas/sector-obrero-propone-alza-15-salario-minimo-piden-eliminar-mir-20261122-845271.html",
-    "source": "El Economista",
-    "published": "2026-11-22T23:26:51-06:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 61,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Seis claves para proteger a tu empresa del fraude financiero",
-    "summary": "Los fraudes financieros contra empresas se sofistican: una llamada, un correo o un WhatsApp pueden comprometer recursos e información confidencial. La IA multiplica las posibilidades de engaño, aunque muchas vulnerabilidades siguen originándose en prácticas administrativas cotidianas y en la falta de controles básicos.",
-    "link": "https://www.eleconomista.com.mx/opinion/seis-claves-proteger-empresa-fraude-financiero-20261122-845269.html",
-    "source": "El Economista",
-    "published": "2026-11-22T23:21:41-06:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 72,
-    "language": "es",
-    "light": false
   }
 ]
