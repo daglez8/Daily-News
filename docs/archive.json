@@ -1,5 +1,159 @@
 [
   {
+    "title": "Revolut Backer Balderton Seeks to Raise $1.5 Billion for Funds",
+    "summary": "Balderton, the UK venture firm that was an early investor in Revolut, is in talks to raise $1.5 billion across two funds. The raise signals continued appetite for funds with European fintech exposure.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-02/revolut-backer-balderton-seeks-to-raise-1-5-billion-for-funds",
+    "source": "Bloomberg",
+    "published": "2026-12-02T12:54:17+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 68,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "México 2027: crecer más allá del ciclo",
+    "summary": "El Financiero estima que el PIB de México pasará de crecer 1.7% en 2026 a 2.2% en 2027, impulsado principalmente por exportaciones e integración con Norteamérica. La mejora es real pero modesta, y la pregunta es si puede convertirse en crecimiento duradero tras años de inversión débil.",
+    "link": "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/02/mexico-2027-crecer-mas-alla-del-ciclo/",
+    "source": "El Financiero",
+    "published": "2026-12-02T12:37:21+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 70,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Por qué los altos rendimientos de la deuda no amenazan a las bolsas",
+    "summary": "La columna sostiene que el alza en los rendimientos de los bonos no representa una amenaza estructural para las bolsas, ni siquiera en México, donde los bonos M a diez años pagan tasas de dos dígitos. Rebate la idea de que la deuda sea más atractiva que las acciones para la próxima década.",
+    "link": "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/02/por-que-los-altos-rendimientos-de-la-deuda-no-amenazan-a-las-bolsas/",
+    "source": "El Financiero",
+    "published": "2026-12-02T12:28:53+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 63,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Boata: Penciled Three Fed Hikes Before 2027 End",
+    "summary": "Allianz Trade's Ana Boata has penciled in three Fed hikes before the end of 2027, describing a K-shaped economy. She warns that any strong correction in the AI trade would push the Fed to cut instead.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-02/boata-penciled-three-fed-hikes-before-2027-end-video",
+    "source": "Bloomberg",
+    "published": "2026-12-02T12:13:47+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "México discute aumento del salario mínimo 2027 con pronósticos de empleo a la baja",
+    "summary": "México discute el aumento al salario mínimo de 2027 mientras los pronósticos de empleo formal se deterioran y el año podría cerrar con la menor generación de puestos en dos décadas. El gobierno de Sheinbaum sostiene que los incrementos de doble dígito no han tenido efectos negativos significativos sobre el empleo.",
+    "link": "https://www.bloomberglinea.com/latinoamerica/mexico/mexico-discute-aumento-del-salario-minimo-2027-con-pronosticos-de-empleo-a-la-baja/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-02T11:52:45+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 72,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Goldman’s Kaplan Says Credit Spreads Widening Is Healthy Sign",
+    "summary": "Goldman Sachs' Rob Kaplan says widening credit spreads, especially in junk debt, are a healthy sign. Investors are repricing risks from AI disruption and rising leverage.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-02/goldman-s-kaplan-says-credit-spreads-widening-is-healthy-sign",
+    "source": "Bloomberg",
+    "published": "2026-12-02T11:42:11+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 66,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Warren Buffett, ‘Oracle’ of Omaha, Dies at 96",
+    "summary": "Warren Buffett has died at 96, Berkshire Hathaway said. His disciplined approach and eye for underappreciated companies made him a billionaire many times over and a folk hero to stock pickers.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffett-oracle-of-omaha-dies-at-96-video",
+    "source": "Bloomberg",
+    "published": "2026-12-02T11:38:17+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 72,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "AI Shows More Signs of Upending Banks’ Back Offices in Places Like India",
+    "summary": "Eager to validate their AI investments, banks are cutting support-staff costs in places like India. It's another sign AI is beginning to reshape bank back-office operations.",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-02/ai-shows-more-signs-of-upending-banks-back-offices-in-places-like-india",
+    "source": "Bloomberg",
+    "published": "2026-12-02T11:30:01+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 85,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Los agentes inteligentes que pueden ayudarnos a ponernos de acuerdo",
+    "summary": "La columna describe cómo en 2026 los sistemas agénticos pasaron de demos a plataformas productivas, con agentes operando en entornos aislados y con permisos acotados. Detalla la propuesta de NVIDIA (OpenShell, NemoClaw y OpenClaw) para runtime seguro, custodia de credenciales y orquestación de agentes.",
+    "link": "https://www.elfinanciero.com.mx/opinion/alberto-munoz/2026/12/02/los-agentes-inteligentes-que-pueden-ayudarnos-a-ponernos-de-acuerdo/",
+    "source": "El Financiero",
+    "published": "2026-12-02T11:00:00+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 78,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "UK Homebuilder Slump Deepens as Bad News Piles Up for Sector",
+    "summary": "UK homebuilder shares are headed for one of their worst years in decades after a punishing few days. The slump reflects a weakening British housing market.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-02/uk-homebuilder-slump-sends-sector-toward-worst-year-in-decades",
+    "source": "Bloomberg",
+    "published": "2026-12-02T09:42:12+00:00",
+    "category": "Mortgage / Housing Finance",
+    "relevance_score": 64,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Sin sueño de la casa propia: calculan que Argentina perdió un millón de propietarios entre 2010 y 2022",
+    "summary": "Un informe privado estima que Argentina perdió un millón de propietarios de vivienda entre 2010 y 2022. La falta de crédito hipotecario por la inflación de tres dígitos y la escasez de fondeo de largo plazo empujó a muchos hogares al alquiler.",
+    "link": "https://www.bloomberglinea.com/latinoamerica/argentina/sin-sueno-de-la-casa-propia-calculan-que-argentina-perdio-un-millon-de-propietarios-entre-2010-y-2022/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-02T08:30:00+00:00",
+    "category": "Mortgage / Housing Finance",
+    "relevance_score": 74,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "KKR-Backed Data Center Firm’s $2.4 Billion Loan Sale Faces Delay",
+    "summary": "Syndication of a $2.4 billion loan for KKR-backed Singapore data center operator STT GDC is taking longer than expected. Banks are scrutinizing AI-related financing deals more closely.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-02/kkr-backed-data-center-firm-s-2-4-billion-loan-sale-faces-delay",
+    "source": "Bloomberg",
+    "published": "2026-12-02T08:19:48+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 65,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Five Takeaways From Huang’s 11-Hour Questioning in Washington",
+    "summary": "Nvidia CEO Jensen Huang faced 11 hours of questioning from US lawmakers over an alleged Chinese spy and the diversion of AI chips to China. The controversy has raised geopolitical concerns and roiled global markets.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-02/five-takeaways-from-huang-s-11-hour-questioning-in-washington",
+    "source": "Bloomberg",
+    "published": "2026-12-02T07:58:33+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 66,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Pine Labs Shifts Hiring to Younger Staff as AI Reshapes Arena",
+    "summary": "Indian fintech Pine Labs is shifting hiring toward younger engineers as AI reshapes software development. It is betting they can deliver more with the technology than senior colleagues.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-02/pine-labs-shifts-hiring-to-younger-staff-as-ai-reshapes-arena",
+    "source": "Bloomberg",
+    "published": "2026-12-02T07:16:02+00:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 74,
+    "language": "en",
+    "light": true
+  },
+  {
     "title": "XP ve acciones de MercadoLibre subiendo hasta 30% en Wall Street",
     "summary": "XP Investimentos mantuvo su recomendación de compra para MercadoLibre con un precio objetivo de US$2.000 por acción para finales de 2027, un potencial de alrededor de 30%. Lo hizo pese a recortar sus proyecciones de rentabilidad tras los resultados del tercer trimestre.",
     "link": "https://www.bloomberglinea.com/latinoamerica/argentina/xp-ve-acciones-de-mercadolibre-subiendo-hasta-30-en-wall-street/",
@@ -20,6 +174,17 @@
     "relevance_score": 66,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Santander prevé recortar 2,308 empleos en su unidad tecnológica en España",
+    "summary": "Santander presentó a sindicatos un plan para recortar hasta 2,308 empleos en su filial tecnológica en España. La medida llega mientras los bancos europeos se preparan para que la IA optimice operaciones y reduzca necesidades de personal.",
+    "link": "https://www.eleconomista.com.mx/sectorfinanciero/santander-preve-recortar-2-308-empleos-unidad-tecnologica-espana-20261202-846895.html",
+    "source": "El Economista",
+    "published": "2026-12-02T06:25:27-06:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 76,
+    "language": "es",
+    "light": false
   },
   {
     "title": "Jensen Huang Says Nvidia AI Chips Were Diverted to China",
@@ -55,6 +220,17 @@
     "light": false
   },
   {
+    "title": "Exportaciones y remesas, a pesar de Trump",
+    "summary": "Las remesas superaron los 6,000 millones de dólares en octubre y suman 53,255 millones en los primeros diez meses de 2026, mientras las exportaciones mexicanas rompen récords. La columna analiza cuál de las dos hazañas tiene más mérito bajo la segunda presidencia de Trump.",
+    "link": "https://www.eleconomista.com.mx/opinion/exportaciones-remesas-pesar-trump-20261202-846884.html",
+    "source": "El Economista",
+    "published": "2026-12-02T02:08:15-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 68,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Riesgos de alza en primas: AMIS",
     "summary": "La Cámara de Diputados aprobó por unanimidad la reforma de seguros de gastos médicos mayores, que pasa al Senado. Según la AMIS, la buena noticia es que no incluyó el tope a las primas, aunque persisten riesgos de alza en primas.",
     "link": "https://www.eleconomista.com.mx/opinion/riesgos-alza-primas-amis-20261202-846870.html",
@@ -62,6 +238,17 @@
     "published": "2026-12-02T00:59:13-06:00",
     "category": "Regulation / Governance / Risk",
     "relevance_score": 64,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Coparmex pide dos años más para cumplir la meta de salario mínimo de Sheinbaum",
+    "summary": "Coparmex pidió extender dos años el plazo para cumplir la meta de salario mínimo planteada por la presidenta Sheinbaum. La petición se da en medio de la negociación del aumento para 2027.",
+    "link": "https://expansion.mx/economia/2026/12/01/coparmex-salario-minimo-aplazar-meta-sheinbaum",
+    "source": "Expansión",
+    "published": "2026-12-02T00:48:00+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 62,
     "language": "es",
     "light": false
   },
@@ -172,6 +359,28 @@
     "published": "2026-12-01T22:06:28+00:00",
     "category": "Capital Markets & M&A",
     "relevance_score": 68,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Fernando Chico Pardo nombra a sus hijos vicepresidentes del Consejo Administración de Banamex",
+    "summary": "Fernando Chico Pardo nombró a sus hijos vicepresidentes del Consejo de Administración de Banamex. El movimiento marca la configuración del gobierno corporativo del banco bajo su nuevo accionista de control.",
+    "link": "https://expansion.mx/economia/2026/12/01/fernando-chico-pardo-nombra-a-sus-hijos-vicepresidentes-del-consejo-administracion-de-banamex",
+    "source": "Expansión",
+    "published": "2026-12-01T21:46:09+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 80,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Traders Place Big Options Bet on Fed Cuts as Soon as 2027",
+    "summary": "A massive options position is building that would pay off if the Fed pivots to rate cuts within a year. This comes even as traders lock in expectations for hikes in the coming months.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-01/traders-place-big-options-bet-on-fed-cuts-as-soon-as-late-2027",
+    "source": "Bloomberg",
+    "published": "2026-12-01T21:45:25+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 61,
     "language": "en",
     "light": true
   },
@@ -316,6 +525,17 @@
     "category": "Regulation / Governance / Risk",
     "relevance_score": 66,
     "language": "en",
+    "light": true
+  },
+  {
+    "title": "Aprietan a seguros; advierten aumentos",
+    "summary": "La Cámara de Diputados aprobó por unanimidad una reforma que busca controlar las primas que cobran las aseguradoras en cobertura médica. Las aseguradoras advierten posibles aumentos.",
+    "link": "https://www.reforma.com/aprietan-a-seguros-advierten-aumentos/ar3325098",
+    "source": "Reforma",
+    "published": "2026-12-01T13:01:14-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 70,
+    "language": "es",
     "light": true
   },
   {
@@ -5278,225 +5498,5 @@
     "relevance_score": 72,
     "language": "es",
     "light": false
-  },
-  {
-    "title": "Trump's AI Chip Crackdown on China After Nvidia Crisis Squeezes Southeast Asia",
-    "summary": "Washington's new AI chip export rulebook threatens a multibillion-dollar cloud business powering Southeast Asia's data center boom. Data centers in Singapore, Malaysia, Thailand and Indonesia fall under the rules.",
-    "link": "https://www.bloomberg.com/news/features/2026-11-22/trump-s-ai-chip-crackdown-on-china-after-nvidia-crisis-squeezes-southeast-asia",
-    "source": "Bloomberg",
-    "published": "2026-11-22T22:00:13+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Inteligencia artificial y finanzas: cómo la usan los adolescentes argentinos para consultar sobre inversiones",
-    "summary": "Más de la mitad de los adolescentes argentinos (52%) ya usó herramientas de inteligencia artificial para consultas sobre dinero, ahorro e inversión, según un informe de BBVA, Junior Achievement y la Universidad Torcuato Di Tella. El estudio, con 4,144 jóvenes, muestra a la IA como nueva fuente de educación financiera.",
-    "link": "https://www.bloomberglinea.com/latinoamerica/argentina/inteligencia-artificial-y-finanzas-como-la-usan-los-adolescentes-argentinos-para-consultar-sobre-inversiones/",
-    "source": "Bloomberg Línea",
-    "published": "2026-11-22T21:27:38+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 70,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "How much more air can come out of the AI trade?",
-    "summary": "The Economist asks how much further the AI trade can deflate. Markets are troubled, it argues, for good reason.",
-    "link": "https://www.economist.com/finance-and-economics/2026/11/22/how-much-more-air-can-come-out-of-the-ai-trade",
-    "source": "The Economist",
-    "published": "2026-11-22T19:44:21+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 65,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "OpenAI Chief Scientist Urges Industry Limits on AI Development",
-    "summary": "OpenAI's chief scientist proposed that AI companies agree to limits on developing increasingly powerful models. The pause would hold until researchers have better ways to understand and monitor model behavior.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-22/openai-chief-scientist-urges-industry-limits-on-ai-development",
-    "source": "Bloomberg",
-    "published": "2026-11-22T19:40:54+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 78,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "FTSE 100 catering giant Compass plans to move main listing to New York",
-    "summary": "FTSE 100 catering group Compass, valued at £43bn, is set to announce its intention to move its main listing to New York as soon as Tuesday.",
-    "link": "https://www.ft.com/content/7b48ea5e-6372-4bb7-ae5c-8b7ddd020883?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-11-22T18:28:00+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 60,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Compass Plans to Move Main Listing to New York, FT Says",
-    "summary": "The UK's Compass Group plans to move its primary listing from London to New York, according to the FT. The move marks another setback for the UK stock market.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-22/compass-plans-to-move-primary-listing-from-london-to-ny-ft-says",
-    "source": "Bloomberg",
-    "published": "2026-11-22T17:08:04+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "How AI is Accelerating Cyberattacks",
-    "summary": "Cyberattacks spiked in 2020 and have stayed elevated since, threatening businesses and critical infrastructure. Experts say AI is accelerating both attacks and defenses, but currently gives criminals the upper hand.",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-22/how-ai-is-accelerating-cyberattacks-video",
-    "source": "Bloomberg",
-    "published": "2026-11-22T15:03:37+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 68,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Apple’s AI Agent War, Early 2027 Product Plans and iPhone Duo Face Unlock Review",
-    "summary": "Bloomberg's Mark Gurman covers Apple's push into AI agents and the competitive 'agent war' among big tech. Apple is also preparing a slew of new iPhones, iPads and Macs for early 2027.",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-11-22/apple-s-ai-agent-war-early-2027-product-plans-and-iphone-duo-face-unlock-review",
-    "source": "Bloomberg",
-    "published": "2026-11-22T15:00:01+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "¿Cuáles fueron las 10 OPI con mayores alzas en su debut? Anthropic y SpaceX, fuera del listado",
-    "summary": "Anthropic y SpaceX protagonizaron en 2026 las dos mayores OPI de la historia, con Anthropic superando el récord de recaudación. Sin embargo, ninguna figura entre las diez con mayores alzas en su debut, ranking de XTB dominado por empresas de la burbuja puntocom.",
-    "link": "https://www.bloomberglinea.com/mercados/cuales-fueron-las-10-opi-con-mayores-alzas-en-su-debut-anthropic-y-spacex-fuera-del-listado/",
-    "source": "Bloomberg Línea",
-    "published": "2026-11-22T15:00:00+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Rosaleda Terrace / RH-EL",
-    "summary": "Rosaleda Terrace by RH-EL is a garden terrace project hidden behind a residence in Villahermosa, Tabasco. The property sits on the Laguna de las Ilusiones, with views of local fauna such as Morelet's crocodiles, manatees and birds.",
-    "link": "https://www.archdaily.com/1025369/rosaleda-terrace-rh-el",
-    "source": "ArchDaily",
-    "published": "2026-11-22T15:00:00+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 62,
-    "language": "en",
-    "light": false
-  },
-  {
-    "title": "Fed’s Inflation Fight May Require More Hikes",
-    "summary": "Renaissance Macro's Neil Dutta says the Fed erred by holding rates in October and may need multiple hikes as inflation stays above 2%. He argues the recent market selloff does not yet signal broader economic trouble.",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-22/fed-s-inflation-fight-may-require-more-hikes-video",
-    "source": "Bloomberg",
-    "published": "2026-11-22T14:19:26+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Nvidia Board Faces a Governance Reckoning",
-    "summary": "Bloomberg columnist Gautam Mukunda argues Jensen Huang's departure from Nvidia exposed broader corporate governance problems. The board faces outside pressure to bring him back while investigations and potential shareholder litigation loom.",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-22/nvidia-board-faces-a-governance-reckoning-video",
-    "source": "Bloomberg",
-    "published": "2026-11-22T14:11:25+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 68,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Governors Push States to Lead on AI",
-    "summary": "Governors Moore, Cox, Stein and Braun said states should take a larger role in AI and data center policy amid concerns over electricity costs, water use, jobs and consumer protection. The bipartisan group says data centers should largely pay for their own energy needs.",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-22/governors-push-states-to-lead-on-ai-video",
-    "source": "Bloomberg",
-    "published": "2026-11-22T13:32:30+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Governors Call for Federal AI Rules Without Sidelining States",
-    "summary": "A bipartisan group of US governors is urging Washington to set rules for the most powerful AI systems. They want federal standards that still allow states to protect consumers, workers and children from the technology's risks.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-22/governors-call-for-federal-ai-rules-without-sidelining-states",
-    "source": "Bloomberg",
-    "published": "2026-11-22T13:00:00+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Prevén mejora del crecimiento económico en la mayoría de los estados para 2027",
-    "summary": "BBVA Research proyecta mayor crecimiento económico en la mayoría de los estados en 2027, tras un PIB nacional de 1.4% en 2026. Quintana Roo (2.8%), Coahuila (2.7%), CDMX (2.3%) y Querétaro (2.2%) liderarán, mientras Tabasco se contraerá por restricciones petroleras.",
-    "link": "https://www.eleconomista.com.mx/estados/preven-mejora-crecimiento-economico-mayoria-estados-20261122-845174.html",
-    "source": "El Economista",
-    "published": "2026-11-22T12:25:55-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "US ports face cyber attack onslaught as hackers target vital trade routes",
-    "summary": "US ports face an onslaught of cyber attacks, with the biggest crude oil export hub reporting thousands of attempted hacks daily. Shipping companies are battling breaches targeting vital trade routes.",
-    "link": "https://www.ft.com/content/c269cf3e-2275-4244-9a86-f412c8521b4f?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-11-22T12:00:06+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 60,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Google cambiará la privacidad de Gemini; usuarios podrán evitar que sus conversaciones se usen para entrenar IA",
-    "summary": "Google cambiará la configuración de privacidad de Gemini para que los usuarios decidan por separado si conservan sus conversaciones y si permiten que se usen para entrenar modelos generativos. La actualización se desplegará en las próximas semanas y sustituirá la opción Keep Activity.",
-    "link": "https://www.eleconomista.com.mx/tecnologia/google-cambiara-privacidad-gemini-usuarios-podran-evitar-conversaciones-usen-entrenar-ia-20261122-845159.html",
-    "source": "El Economista",
-    "published": "2026-11-22T12:00:00-06:00",
-    "category": "AI & Agents",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "¿La renta se sale de tu presupuesto? Estas colonias pueden ser alternativa",
-    "summary": "El encarecimiento de las rentas en los corredores más cotizados de la CDMX está llevando a inquilinos a buscar colonias más baratas con buena conectividad. Un análisis de Homie.mx identifica siete colonias que podrían concentrar mayor demanda.",
-    "link": "https://www.eleconomista.com.mx/econohabitat/renta-sale-presupuesto-colonias-alternativa-20261122-845169.html",
-    "source": "El Economista",
-    "published": "2026-11-22T11:57:10-06:00",
-    "category": "Real Estate & Foreign Buyers",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Nscale slows hiring and curtails spending ahead of planned $35bn IPO",
-    "summary": "UK data centre operator Nscale is pausing hiring for all but critical roles and curtailing spending ahead of its planned $35bn IPO.",
-    "link": "https://www.ft.com/content/98f5aa90-5581-45ed-8e9b-d72217c56df8",
-    "source": "Financial Times",
-    "published": "2026-11-22T11:32:52+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "The American dream of home ownership recedes as mortgage rates surge",
-    "summary": "US home ownership is slipping further out of reach as mortgage rates climb. Despite Donald Trump's pledge to bring borrowing costs down to 3%, the benchmark rate has surged above 7%.",
-    "link": "https://www.ft.com/content/168a7d3f-6e70-44da-9860-623bcf4fc023?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-11-22T11:00:06+00:00",
-    "category": "Mortgage / Housing Finance",
-    "relevance_score": 80,
-    "language": "en",
-    "light": true
   }
 ]
