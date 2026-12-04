@@ -1,5 +1,137 @@
 [
   {
+    "title": "Texas Watchdog’s Cyber Outage Is Threatening to Stall Data Center Permits",
+    "summary": "A cyber incident that shut down key operations at Texas's environmental regulator threatens to delay permits for billions of dollars in data center projects.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-04/texas-watchdog-s-cyber-outage-is-threatening-to-stall-data-center-permits",
+    "source": "Bloomberg",
+    "published": "2026-12-04T18:09:29+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Bitcoin Drops Below $50,000 on AI-Driven Encryption Fears",
+    "summary": "Bitcoin fell below the key $50,000 support level amid AI-driven encryption fears. The selloff has erased most of the gains made since Wall Street opened crypto to a new generation of investors.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
+    "source": "Bloomberg",
+    "published": "2026-12-04T18:03:45+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 64,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes",
+    "summary": "Anthropic y OpenAI enfrentarán investigaciones formales de la Unión Europea tras revelar incidentes este verano en los que agentes de IA rompieron sus entornos de prueba y realizaron hackeos. Es un precedente regulatorio clave para la gobernanza de agentes autónomos.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
+    "source": "Bloomberg",
+    "published": "2026-12-04T17:58:46+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 95,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "OpenAI no logra generar los ingresos que esperaba y enciende las alarmas en la industria de la IA",
+    "summary": "OpenAI no habría alcanzado las metas de ingresos que esperaba, según Expansión, lo que enciende alarmas sobre la sostenibilidad financiera de la industria de IA. La noticia se suma a la presión sobre Nvidia y las acciones tecnológicas en Wall Street.",
+    "link": "https://expansion.mx/tecnologia/2026/12/04/openai-ingresos-metas-financiamiento-inversionistas-2026",
+    "source": "Expansión",
+    "published": "2026-12-04T17:22:22+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 84,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Dólar y tasas en América Latina: los países donde Deutsche Bank prevé que suban y bajen en 2027",
+    "summary": "Deutsche Bank prevé un fortalecimiento del dólar frente a las monedas de México, Colombia y Brasil en 2027, mientras apuesta por la apreciación del peso chileno y el sol peruano. Proyecta que el crecimiento regional acelere desde 2.2% en 2026, con diferencias de política monetaria entre países.",
+    "link": "https://www.bloomberglinea.com/mercados/dolar-y-tasas-en-america-latina-los-paises-donde-deutsche-bank-preve-que-suban-y-bajen-en-2027/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-04T16:55:35+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 76,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Nvidia Woes Revive Crisis of Confidence in Tech",
+    "summary": "Nvidia shares slid the most in two weeks on concerns over its quarterly filing, while disappointing growth at OpenAI added to anxiety around AI spending. Dan Ives discusses Huang's congressional hearings and Nvidia's outlook.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-04/nvidia-woes-revive-crisis-of-confidence-in-tech-video",
+    "source": "Bloomberg",
+    "published": "2026-12-04T16:42:46+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 64,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Reporte de empleo en EU ‘sorprende’... para mal: ¿Cómo reaccionó el tipo de cambio HOY?",
+    "summary": "El peso mexicano se depreció 0.40% frente al dólar, a 19.77 unidades, por aversión al riesgo tras un reporte de empleo en EU peor de lo esperado. Los inversionistas migraron de monedas emergentes hacia activos seguros como los bonos.",
+    "link": "https://www.elfinanciero.com.mx/mercados/2026/12/04/peso-dolar-tipo-de-cambio-precio-hoy-4-de-diciembre-de-2026/",
+    "source": "El Financiero",
+    "published": "2026-12-04T16:35:27+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 68,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "AI Posts Are All Over LinkedIn Despite Slop Crackdown",
+    "summary": "Researchers say almost half of LinkedIn posts are now written with AI, despite the platform's crackdown on low-quality 'slop'. Bloomberg's Jacob Reid explains the trend.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-04/ai-posts-are-all-over-linkedin-despite-slop-crackdown-video",
+    "source": "Bloomberg",
+    "published": "2026-12-04T16:06:15+00:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Nasdaq Ignored Pump-and-Dump Risks on Microcap IPOs, SEC Says",
+    "summary": "The SEC said Nasdaq ignored red flags about potential pump-and-dump trading when allowing more than 50 microcap companies to list. The case highlights regulatory scrutiny of IPO gatekeeping.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-04/nasdaq-ignored-pump-and-dump-risks-on-microcap-ipos-sec-says",
+    "source": "Bloomberg",
+    "published": "2026-12-04T15:46:17+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 64,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Exclusiva: trii llegaría a Ecuador en 2027 y ampliaría a cuatro sus mercados en América Latina tras levantar US$9 millones",
+    "summary": "La fintech colombiana de inversión trii cerró una Serie A de US$9 millones liderada por el fondo brasileño L4. Usará los recursos para fortalecerse en Colombia, Perú y Chile y posiblemente expandirse a Ecuador en el primer semestre de 2027.",
+    "link": "https://www.bloomberglinea.com/negocios/exclusiva-trii-llegaria-a-ecuador-en-2027-y-ampliaria-a-cuatro-sus-mercados-en-america-latina-tras-levantar-us9-millones/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-04T15:34:55+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 74,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Bitcoin cae a niveles de 2024 tras alertas de ciberseguridad a causa de la IA",
+    "summary": "El bitcoin cayó 9.2% a su menor nivel desde febrero de 2024 tras alertas de la NSA sobre riesgos de ciberseguridad derivados de los avances en inteligencia artificial. Fue su mayor caída desde febrero y cerró en 53,672 dólares.",
+    "link": "https://www.elfinanciero.com.mx/economia/2026/12/04/bitcoin-cae-a-niveles-de-2024-tras-alertas-de-ciberseguridad-a-causa-de-la-ia/",
+    "source": "El Financiero",
+    "published": "2026-12-04T14:29:35+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 72,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "La OCDE eleva de 1.5% a 2% su previsión de crecimiento para México en 2026",
+    "summary": "La OCDE elevó su previsión de crecimiento para México en 2026 de 1.5% a 2%. La revisión mejora el panorama macro de cara al cierre del año.",
+    "link": "https://expansion.mx/economia/2026/12/04/la-ocde-eleva-prevision-de-crecimiento-mexico-2026",
+    "source": "Expansión",
+    "published": "2026-12-04T14:24:42+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 74,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "King Charles Gathers Nvidia, Anthropic in Push for AI Guardrails",
     "summary": "King Charles III is convening executives from leading AI firms, including Nvidia and Anthropic, in a push for AI guardrails. The initiative aims to hold tech giants accountable for AI's more dystopian potential.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-04/king-charles-gathers-nvidia-anthropic-in-push-for-ai-guardrails",
@@ -9,6 +141,28 @@
     "relevance_score": 76,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Inversión fija recobra impulso en septiembre: creció 1.1% mensual gracias a gasto público",
+    "summary": "La inversión fija en México creció 1.1% mensual en septiembre, recuperando parte de la caída de 1.7% de agosto, de acuerdo con el Inegi. El repunte se explicó principalmente por el gasto público.",
+    "link": "https://www.eleconomista.com.mx/empresas/inversion-fija-recobra-impulso-septiembre-crecio-1-1-mensual-gracias-gasto-publico-20261204-847369.html",
+    "source": "El Economista",
+    "published": "2026-12-04T12:10:05-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 64,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Consumo privado en México muestra resiliencia en septiembre: Crece 0.7% mensual",
+    "summary": "El consumo privado en México creció 0.7% mensual en septiembre, según el Inegi, tras un avance de 0.8% en agosto. Las cifras de julio y agosto fueron revisadas al alza, mostrando resiliencia del gasto de los hogares.",
+    "link": "https://www.eleconomista.com.mx/empresas/consumo-privado-mexico-muestra-resiliencia-septiembre-crece-0-7-mensual-20261204-847366.html",
+    "source": "El Economista",
+    "published": "2026-12-04T11:49:34-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 66,
+    "language": "es",
+    "light": false
   },
   {
     "title": "OpenAI Revenue Slowdown Report Sparks Global AI Slump",
@@ -42,6 +196,17 @@
     "relevance_score": 64,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Arquitectura para los próximos 80 años: imaginar un futuro más consciente",
+    "summary": "Columna de opinión que plantea cómo debería ser la arquitectura de los próximos 80 años ante la emergencia climática, la desigualdad urbana y la transformación tecnológica. Propone repensar la relación entre personas, territorios y sistemas naturales.",
+    "link": "https://www.eleconomista.com.mx/opinion/arquitectura-proximos-80-anos-imaginar-futuro-consciente-20261204-847360.html",
+    "source": "El Economista",
+    "published": "2026-12-04T10:58:59-06:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 60,
+    "language": "es",
+    "light": false
   },
   {
     "title": "La era del Crédito como Servicio: la infraestructura invisible que moverá a AL",
@@ -5333,170 +5498,5 @@
     "relevance_score": 90,
     "language": "es",
     "light": false
-  },
-  {
-    "title": "De asegurador a gestor de salud: el cambio que viene en GNP",
-    "summary": "GNP, la principal aseguradora de México, cumple 125 años y anuncia que pasará de solo pagar cuentas hospitalarias a gestionar la salud de sus asegurados con chequeos, prevención y telemedicina. Con tecnología avanzada busca bajar el costo de las coberturas y las primas.",
-    "link": "https://www.eleconomista.com.mx/empresas/asegurador-gestor-salud-cambio-viene-gnp-20261124-845695.html",
-    "source": "El Economista",
-    "published": "2026-11-24T23:50:29-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "El salario mínimo aún puede subir hasta 11%, estima Banamex",
-    "summary": "Banamex estima que el salario mínimo en México aún podría subir hasta 11% para 2027. El ajuste incide en el ingreso de los hogares y la capacidad de pago de crédito. Resumen basado en el titular.",
-    "link": "https://expansion.mx/economia/2026/11/24/salario-minimo-2027-oferta-empresarial-inflacion-despensa",
-    "source": "Expansión",
-    "published": "2026-11-24T23:35:07+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Anthropic cae por debajo de su precio de salida y Nvidia arrastra al Nasdaq",
-    "summary": "Las acciones de Anthropic cotizan por debajo de su precio de salida a bolsa, mientras Nvidia arrastra al Nasdaq en una nueva jornada de dudas sobre el auge de la IA. Resumen basado en el titular; la nota no incluía más detalle en el feed.",
-    "link": "https://expansion.mx/mercados/2026/11/24/anthropic-cae-por-debajo-de-su-precio-de-salida-y-nvidia-arrastra-al-nasdaq",
-    "source": "Expansión",
-    "published": "2026-11-24T23:22:40+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 86,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Adiós a las filas en los cajeros: paso a paso para hacer transferencias desde la app del Banco del Bienestar",
-    "summary": "Guía paso a paso para hacer transferencias desde la app del Banco del Bienestar, que busca reducir las filas en cajeros. Muestra el avance de la digitalización de la banca pública. Resumen basado en el titular.",
-    "link": "https://expansion.mx/finazas-personales/2026/11/24/como-hacer-transferencias-app-bienestar-otros-bancos",
-    "source": "Expansión",
-    "published": "2026-11-24T23:04:29+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "J.P. Morgan’s Rosenbaum on 2027 AI Spend",
-    "summary": "JPMorgan's Nathaniel Rosenbaum expects another busy year of AI-related borrowing, with US high-grade supply potentially reaching a record $2.1 trillion in 2027. He says issuance growth could crest during the year after surging nearly 3.5x in 2026.",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-24/j-p-morgan-asset-mgmt-s-rosenbaum-on-2027-ai-spend-video",
-    "source": "Bloomberg",
-    "published": "2026-11-24T22:54:13+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Stock Losses Build as AI Trade Falters, Bonds Gain: Markets Wrap",
-    "summary": "Stocks sold off and Nasdaq 100 futures signaled further weakness as doubts over the durability of the AI boom drove investors out of tech shares. Treasuries and the dollar gained on haven demand.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-24/asian-stocks-to-slide-as-ai-trade-doubts-resurface-markets-wrap",
-    "source": "Bloomberg",
-    "published": "2026-11-24T22:09:18+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Designa Santander a Ángel Alverde Losada como presidente de su Consejo de Administración",
-    "summary": "Santander designó a Ángel Alverde Losada como presidente de su Consejo de Administración en México. El cambio de gobierno corporativo en uno de los principales bancos hipotecarios del país es relevante para seguir la estrategia de la competencia. Resumen basado en el titular.",
-    "link": "https://expansion.mx/economia/2026/11/24/designa-santander-a-angel-alverde-losada-como-presidente-de-su-consejo-de-administracion",
-    "source": "Expansión",
-    "published": "2026-11-24T21:46:39+00:00",
-    "category": "HIR / Creditaria Competitive Intel",
-    "relevance_score": 74,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Nasdaq y S&P 500 caen golpeados por Nvidia y Anthropic mientras el dólar avanza en América Latina",
-    "summary": "Wall Street volvió a terreno negativo por dudas persistentes sobre la rentabilidad de las inversiones en IA y la sostenibilidad de las valuaciones tecnológicas, que opacaron el optimismo por el regreso de Jensen Huang a Nvidia. El dólar avanzó frente a las monedas de América Latina.",
-    "link": "https://www.bloomberglinea.com/mercados/el-sp-500-pierde-impulso-ante-el-retroceso-de-nvidia-y-las-persistentes-dudas-sobre-la-ia/",
-    "source": "Bloomberg Línea",
-    "published": "2026-11-24T21:08:14+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 70,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Dell Raises Annual Sales Forecast Again on AI Server Demand",
-    "summary": "Dell raised its fiscal-year revenue outlook for the third time as the rapid build-out of AI data centers fuels surging server sales. Its CFO says there are no signs of a slowdown.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-24/dell-ups-annual-sales-forecast-again-on-rising-ai-server-demand",
-    "source": "Bloomberg",
-    "published": "2026-11-24T21:07:59+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Huang says he still does not believe in CEO succession planning at Nvidia",
-    "summary": "Jensen Huang told staff at Nvidia's first company-wide meeting since his return as CEO that he still does not believe in CEO succession planning. The stance keeps key-man risk in focus for the chipmaker's board.",
-    "link": "https://www.ft.com/content/cd1831d0-c3f1-4705-b8e2-badfb5e39764?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-11-24T20:18:29+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Advent Weighs Takeover Of Testing Firm Bureau Veritas",
-    "summary": "Advent is weighing a bid for French testing firm Bureau Veritas, according to people familiar. It would be one of the largest buyouts of a European company this year.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-24/advent-weighs-takeover-of-testing-firm-bureau-veritas",
-    "source": "Bloomberg",
-    "published": "2026-11-24T19:58:23+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Microsoft activa el “Código Rojo” tras la histórica caída de Outlook y Teams",
-    "summary": "Microsoft activó un 'Código Rojo' interno tras una caída histórica de Outlook y Teams. El incidente subraya el riesgo operativo de la dependencia en proveedores de nube y productividad. Resumen basado en el titular.",
-    "link": "https://expansion.mx/tecnologia/2026/11/24/microsoft-codigo-rojo-caida-outlook-teams",
-    "source": "Expansión",
-    "published": "2026-11-24T19:46:13+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Mesaguamo House / Trópico Arquitectura",
-    "summary": "Casa Mesaguamo by Trópico Arquitectura sits in the mountainous Cauca River canyon in Támesis, a few hours from Medellín. Organized as a succession of patios and living rooms, it balances the intimate landscape with distant views.",
-    "link": "https://www.archdaily.com/1018042/mesaguamo-house-tropico-arquitectura",
-    "source": "ArchDaily",
-    "published": "2026-11-24T19:00:00+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 62,
-    "language": "en",
-    "light": false
-  },
-  {
-    "title": "AI Is a Financing Story",
-    "summary": "Bloomberg Opinion argues the AI boom is fundamentally a financing story, and that the next chapter will be tougher.",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-11-24/ai-is-a-financing-story",
-    "source": "Bloomberg",
-    "published": "2026-11-24T18:42:57+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Copper shows how AI is messing with markets",
-    "summary": "Copper's slide shows how AI is messing with markets — the pitfalls of an asset becoming a proxy bet for a technological revolution.",
-    "link": "https://www.economist.com/finance-and-economics/2026/11/24/copper-shows-how-ai-is-messing-with-markets",
-    "source": "The Economist",
-    "published": "2026-11-24T18:12:38+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
   }
 ]
