@@ -1,5 +1,93 @@
 [
   {
+    "title": "King Charles Gathers Nvidia, Anthropic in Push for AI Guardrails",
+    "summary": "King Charles III is convening executives from leading AI firms, including Nvidia and Anthropic, in a push for AI guardrails. The initiative aims to hold tech giants accountable for AI's more dystopian potential.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-04/king-charles-gathers-nvidia-anthropic-in-push-for-ai-guardrails",
+    "source": "Bloomberg",
+    "published": "2026-12-04T12:31:40+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 76,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "OpenAI Revenue Slowdown Report Sparks Global AI Slump",
+    "summary": "OpenAI's growth has stalled since the end of Q3 and it is trailing its Q4 revenue goal, according to a WSJ report. The news fueled a global selloff in AI stocks, with SoftBank among the biggest fallers.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-04/openai-revenue-slowdown-report-sparks-global-ai-slump-video",
+    "source": "Bloomberg",
+    "published": "2026-12-04T11:43:16+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 80,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Apple, Google, DeepSeek Warn of Encryption Risks From AI Discoveries",
+    "summary": "Apple, Google and DeepSeek warned that AI discoveries could expose weaknesses in encryption. The concern is that AI models may poke holes in methods protecting communications and sensitive financial information.",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-04/apple-google-deepseek-warn-of-encryption-risks-from-ai-discoveries",
+    "source": "Bloomberg",
+    "published": "2026-12-04T11:31:46+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 80,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "The humbling of Jensen Huang",
+    "summary": "Three gruelling days of testimony in Washington left Nvidia CEO Jensen Huang struggling to retain credibility with lawmakers and industry peers. Bipartisan frustration focused on the company's security practices and chip smuggling.",
+    "link": "https://www.ft.com/content/85e78bb6-9e5e-4acf-a0c2-1290c81d1c46?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-04T11:00:31+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 64,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "La era del Crédito como Servicio: la infraestructura invisible que moverá a AL",
+    "summary": "Con más de 3 mil fintech operando en América Latina y un crecimiento superior al 340%, el autor plantea que el 'Crédito como Servicio' será la infraestructura clave para llevar financiamiento embebido a la región. Subraya que más de 90 millones de adultos siguen sin acceso pleno al sistema financiero.",
+    "link": "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/04/la-era-del-credito-como-servicio-la-infraestructura-invisible-que-movera-a-al/",
+    "source": "El Financiero",
+    "published": "2026-12-04T10:19:21+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 80,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "AI-led attacks pose ‘significant’ threat to economies, OECD warns",
+    "summary": "The OECD warned that AI-led cyberattacks pose a significant threat to economies. It said AI can cause real-world harm even as it drives global economic growth.",
+    "link": "https://www.ft.com/content/e679c206-424e-4ccb-a84d-33278344b0ab?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-04T10:00:04+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 80,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "ATI inaugura planta aeroespacial con inversión de 80 millones de dólares en Chihuahua",
+    "summary": "ATI Forged Products inauguró una planta aeroespacial en la ciudad de Chihuahua con una inversión de 80 millones de dólares. El proyecto se suma a la demanda industrial ligada al nearshoring en el norte del país.",
+    "link": "https://www.eleconomista.com.mx/estados/ati-inaugura-planta-aeroespacial-inversion-80-millones-dolares-chihuahua-20261204-847241.html",
+    "source": "El Economista",
+    "published": "2026-12-04T07:00:00-06:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Emerging-Market Assets Slide on AI Doubts Before US Jobs Data",
+    "summary": "Developing-nation stocks and currencies fell as fresh doubts about the AI trade weighed on risk sentiment. Investors awaited US jobs data for clues on the Fed's rate path.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-04/emerging-market-stocks-slide-as-ai-doubts-grow-ahead-of-us-data",
+    "source": "Bloomberg",
+    "published": "2026-12-04T06:10:12+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
     "title": "EU Revamps Merger Guidelines to Allow More Big Deals to Rival US, China",
     "summary": "The EU is set to open the door to big mergers it might once have vetoed, revamping its guidelines to forge regional champions able to compete with US and Chinese rivals. The shift could reshape deal-making, including in financial services.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-04/eu-revamps-merger-guidelines-to-allow-more-big-deals-to-rival-us-china",
@@ -20,6 +108,17 @@
     "relevance_score": 68,
     "language": "es",
     "light": false
+  },
+  {
+    "title": "Pegará alza salarial a meta de inflación",
+    "summary": "Los aumentos de doble dígito al salario mínimo, previstos hasta 2030, complicarán la meta de inflación de 3% de Banxico. Esto podría limitar el margen para recortes de tasas.",
+    "link": "https://www.reforma.com/pegara-alza-salarial-a-meta-de-inflacion/ar3326978",
+    "source": "Reforma",
+    "published": "2026-12-04T05:00:59-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 72,
+    "language": "es",
+    "light": true
   },
   {
     "title": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat",
@@ -66,6 +165,17 @@
     "light": true
   },
   {
+    "title": "El reto del sistema financiero en México: Apostar por la innovación y la creatividad",
+    "summary": "Un estudio de la OMPI sobre México analiza el potencial del financiamiento respaldado por propiedad intelectual y activos intangibles. El autor plantea que el sistema financiero mexicano debe innovar para financiar a empresas cuyo valor está en esos activos.",
+    "link": "https://www.eleconomista.com.mx/opinion/reto-sistema-financiero-mexico-apostar-innovacion-creatividad-20261204-847311.html",
+    "source": "El Economista",
+    "published": "2026-12-04T01:23:38-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 66,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Anthropic to Join Nasdaq 100, Paving Way for Passive Fund Buying",
     "summary": "Anthropic is set to join the Nasdaq 100, cementing AI's grip on global equity markets. The inclusion sets the stage for billions of dollars in buying from funds tracking the benchmark.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review",
@@ -110,6 +220,17 @@
     "light": false
   },
   {
+    "title": "Bancolombia adquiere cinco edificios logísticos en Bogotá por US$152,6 millones",
+    "summary": "Logistic Properties of the Americas vendió cinco edificios del Parque Logístico Calle 80 en Bogotá a Bancolombia por 152.6 millones de dólares. LPA usó los recursos para liquidar una hipoteca de alto costo y tasa variable.",
+    "link": "https://www.bloomberglinea.com/latinoamerica/colombia/bancolombia-adquiere-cinco-edificios-logisticos-en-bogota-por-us1526-millones/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-04T00:19:24+00:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 65,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "DoorDash Says AI Used to Hack Customers in US, Canada, Australia",
     "summary": "DoorDash said unauthorized actors used AI tools to access addresses and contact information of users in the US, Canada, Australia and New Zealand. The breach underscores growing cybersecurity risks from increasingly capable AI.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-04/doordash-says-ai-used-to-hack-customers-in-us-canada-australia",
@@ -130,6 +251,17 @@
     "relevance_score": 80,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Shein llega al SIC: cómo comprar su acción desde México y qué debes saber",
+    "summary": "Las acciones de Shein ya cotizan en el Sistema Internacional de Cotizaciones (SIC) de la BMV. Expansión explica cómo pueden comprarlas los inversionistas desde México.",
+    "link": "https://expansion.mx/mercados/2026/12/03/shein-llega-al-sic-como-comprar-su-accion-desde-mexico-y-que-debes-saber",
+    "source": "Expansión",
+    "published": "2026-12-04T00:00:43+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
   },
   {
     "title": "Nombra Banamex a Jessica Roldán como nueva economista en jefe",
@@ -5364,138 +5496,6 @@
     "published": "2026-11-24T18:12:38+00:00",
     "category": "Capital Markets & M&A",
     "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Anthropic falls below IPO price as tech rally fades",
-    "summary": "Anthropic shares fell below their IPO price as the tech rally faded. Investor relief over Jensen Huang's reinstatement as Nvidia CEO subsided, dragging AI names lower.",
-    "link": "https://www.ft.com/content/c0cb932a-076e-4471-8009-91749fde5f47?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-11-24T17:52:14+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 88,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "El problema de los ‘pilotos’ que salen bien",
-    "summary": "Columna sobre la adopción de IA: casi todos los ejecutivos están corriendo pilotos de inteligencia artificial, pero el autor advierte que el riesgo real no está en los pilotos que fracasan, sino en los que salen bien. Los exitosos pueden generar falsas expectativas al escalar a toda la organización.",
-    "link": "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/11/24/el-problema-de-los-pilotos-que-salen-bien/",
-    "source": "El Financiero",
-    "published": "2026-11-24T17:28:58+00:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 78,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Anthropic Dips Below IPO Price in Sharp Tech Reversal",
-    "summary": "Anthropic PBC shares sank 8% below their $83 IPO price, wiping out gains for investors who bought into the AI lab's record-setting debut last week. The reversal comes amid a broader tech selloff.",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-24/anthropic-dips-below-ipo-price-in-sharp-tech-reversal-video",
-    "source": "Bloomberg",
-    "published": "2026-11-24T17:28:36+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 85,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Récord de billetes y mandato digital: la paradoja de los pagos en México",
-    "summary": "Análisis de la tensión jurídica entre la Ley Monetaria —que da poder liberatorio ilimitado a los billetes de Banxico— y la nueva ley de pagos digitales, que permitirá exigir pago electrónico. La autonomía contractual queda en medio, con implicaciones para cobranza y liquidación de deudas.",
-    "link": "https://www.elfinanciero.com.mx/opinion/juan-carlos-machorro/2026/11/24/record-de-billetes-y-mandato-digital-la-paradoja-de-los-pagos-en-mexico/",
-    "source": "El Financiero",
-    "published": "2026-11-24T17:23:49+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 82,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Del efectivo a la economía digital: la transición que puede hacer crecer al país",
-    "summary": "El Congreso aprobó la Ley de Economía Digital para Pagos Digitales y Electrónicos; al publicarse en el DOF se definirán los sectores donde el pago electrónico será obligatorio, con reglas y plazos de transición. El autor argumenta que, bien ejecutada, la transición formalizaría actividad y elevaría el crecimiento.",
-    "link": "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/11/24/del-efectivo-a-la-economia-digital-la-transicion-que-puede-hacer-crecer-al-pais/",
-    "source": "El Financiero",
-    "published": "2026-11-24T17:20:28+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 80,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Airtel Money Is Indicated to Join Ranks of Britain’s Blue Chips",
-    "summary": "Less than two months after its London debut, Africa-focused fintech Airtel Money is poised to join the UK's FTSE 100 blue-chip index.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-24/airtel-money-is-indicated-to-join-ranks-of-britain-s-blue-chips",
-    "source": "Bloomberg",
-    "published": "2026-11-24T16:57:59+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "México reporta cifra récord de Inversión Extranjera Directa: 9% es nueva",
-    "summary": "México reportó IED récord de US$43,090 millones entre enero y septiembre de 2026, 5.3% más que lo reportado originalmente para 2025, según la Secretaría de Economía. Sin embargo, solo 9% corresponde a nuevas inversiones.",
-    "link": "https://www.bloomberglinea.com/latinoamerica/mexico/mexico-reporta-cifra-record-de-inversion-extranjera-directa-9-es-nueva/",
-    "source": "Bloomberg Línea",
-    "published": "2026-11-24T16:51:15+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 70,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Nvidia's Board Members Should Resign, Cleo Capital's Kunst Says",
-    "summary": "Cleo Capital's Sarah Kunst argues Nvidia board members should resign after voting to bring back Jensen Huang, saying the reversal raises serious questions about corporate governance and integrity.",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-24/kunst-founder-exceptionalism-has-a-cost-video",
-    "source": "Bloomberg",
-    "published": "2026-11-24T15:57:47+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Why AI Pilots Struggle to Scale",
-    "summary": "Kyndryl CEO Martin Schroeter says AI is moving from pilots into production, but many companies still lack modern infrastructure and teams ready to work differently. He discusses scaling AI, sovereignty and managing the risk of upgrading complex systems.",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-24/why-ai-pilots-struggle-to-scale-video",
-    "source": "Bloomberg",
-    "published": "2026-11-24T15:56:36+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 76,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "How Dual-Class Stock Entrenches Founder Control at Anthropic, SpaceX, Google",
-    "summary": "The AI boom is eroding the 'one share, one vote' principle, with dual-class structures entrenching founder control at Anthropic, SpaceX and Google. A governance issue for investors in newly listed AI companies.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-24/how-dual-class-stock-entrenches-founder-control-at-anthropic-spacex-google",
-    "source": "Bloomberg",
-    "published": "2026-11-24T15:52:20+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 80,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Anthropic-Backed Startup Led by Ex-Hg Executives Pushes Europe to Build AI Edge",
-    "summary": "An Anthropic-backed AI consultancy launched this month by three former executives of private equity firm Hg is hiring 'Europe's elite AI talent'. Its aim is to help the continent catch up on enterprise AI adoption.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-24/anthropic-backed-startup-led-by-ex-hg-executives-pushes-europe-to-build-ai-edge",
-    "source": "Bloomberg",
-    "published": "2026-11-24T15:50:00+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 78,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Kalshi Users Under 21 Lost $8.9 Million in NYC, Probe Finds",
-    "summary": "Over 50,000 New Yorkers aged 18–21 use Kalshi and are losing money at a disproportionate rate — $8.9 million — according to internal data released to the city council. A consumer-protection flashpoint for prediction markets.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-24/nyc-calls-on-kalshi-polymarket-to-testify-on-marketing-to-youth",
-    "source": "Bloomberg",
-    "published": "2026-11-24T15:21:17+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 66,
     "language": "en",
     "light": true
   }
