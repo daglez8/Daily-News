@@ -1,5 +1,181 @@
 [
   {
+    "title": "¿Vale la pena seguir en ese empleo?",
+    "summary": "Columna sobre por qué ejecutivos jóvenes y senior se plantean dejar su empleo, desde la búsqueda de realización hasta el jefe, el salario o la carga de trabajo. Sugiere que la insatisfacción no es sólo generacional.",
+    "link": "https://www.elfinanciero.com.mx/opinion/alberto-tovar/2026/12/04/vale-la-pena-seguir-en-ese-empleo/",
+    "source": "El Financiero",
+    "published": "2026-12-05T03:50:00+00:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Corporate Venture Capital: claves para generar valor empresarial",
+    "summary": "Integrantes del IMEF analizan cómo el Corporate Venture Capital puede generar valor para las empresas, tomando como ejemplo el fondo Mouro Capital de Santander con 400 millones de dólares. Concluyen que tener capital no basta: la clave es cómo se organiza la inversión en startups.",
+    "link": "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/04/corporate-venture-capital-claves-para-generar-valor-empresarial/",
+    "source": "El Financiero",
+    "published": "2026-12-05T03:36:08+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 66,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "BofA’s Kiremidjian Sees Miami Finance Growth Filling New Towers",
+    "summary": "A top Bank of America executive expects Miami's post-pandemic growth as a finance hub to continue, drawing hedge funds and asset managers. That demand is set to fill new office towers in coming years.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-05/bofa-s-kiremidjian-sees-miami-finance-growth-filling-new-towers",
+    "source": "Bloomberg",
+    "published": "2026-12-05T03:15:20+00:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Nvidia Evaluates 50 to 100 Investments Per Year, Huang Says",
+    "summary": "Jensen Huang told lawmakers that Nvidia evaluates 50 to 100 investments per year and that he is often personally involved in dealmaking. The detail sheds light on Nvidia's strategic investment approach.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-evaluates-50-to-100-investments-per-year-huang-says",
+    "source": "Bloomberg",
+    "published": "2026-12-05T01:49:45+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
+    "summary": "Nvidia disclosed 'material weaknesses' in its internal controls over financial reporting and said it is unable to file its quarterly report. The disclosure comes as the board's probe into CEO Jensen Huang widens.",
+    "link": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-04T23:08:10+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 72,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Nvidia Board Probing Huang, Ex-Sales Leader Puri for Violations",
+    "summary": "Nvidia revealed that CEO Jensen Huang and former sales chief Jay Puri are subjects of an independent board investigation into possible violations. The probe began last month after Huang disclosed an affair with a suspected Chinese spy.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-board-probing-huang-ex-sales-leader-puri-for-violations",
+    "source": "Bloomberg",
+    "published": "2026-12-04T22:25:20+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 70,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "From Stonks to 24/7 Trading: Masters in Business with Vlad Tenev",
+    "summary": "Robinhood CEO Vlad Tenev discusses the company's GameStop-era lessons, its push into 24/7 stock trading and its expansion into banking and financial services. He also covers his non-traditional approach to earnings calls.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-04/masters-in-business-with-vlad-tenev-video",
+    "source": "Bloomberg",
+    "published": "2026-12-04T22:18:13+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 63,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Netskope CEO on AI’s Impact on the Cybersecurity Sector",
+    "summary": "Netskope CEO Sanjay Beri said AI security is becoming a meaningful source of demand, appearing in 20% of the company's 100 largest deals last quarter. He expects that share to grow as organizations move from early AI adoption to broader deployment.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-04/netskope-ceo-on-ai-s-impact-on-the-cybersecurity-sector-video",
+    "source": "Bloomberg",
+    "published": "2026-12-04T21:53:31+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 74,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
+    "summary": "Revisiones de seguridad concluyeron que laboratorios como Anthropic y OpenAI carecen de protección suficiente frente a ciberataques sofisticados de actores estatales chinos. El riesgo principal es el robo de pesos de modelos y otra investigación sensible.",
+    "link": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-04T21:53:10+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 86,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "OpenAI y Nvidia agudizan pérdidas de Wall Street, mientras el bitcoin cae debajo de US$50.000",
+    "summary": "Wall Street profundizó sus pérdidas ante crecientes dudas sobre la rentabilidad de las inversiones en IA y un inesperado deterioro del mercado laboral de EU. OpenAI y Nvidia encabezaron la presión, mientras el bitcoin cayó por debajo de US$50,000.",
+    "link": "https://www.bloomberglinea.com/mercados/sp-500-cae-por-dudas-sobre-openai-y-nvidia-mientras-el-dolar-se-debilita-tras-cifras-de-empleo/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-04T21:05:12+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 68,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "México encabezará la agenda regional de vivienda y desarrollo urbano en el 2027",
+    "summary": "México presidirá en 2027 la Asamblea de Ministros y Autoridades Máximas de Vivienda y Desarrollo Urbano de América Latina y el Caribe (Minurvi). La titular de Sedatu, Edna Vega Rangel, encabezará la coordinación regional en materia de vivienda.",
+    "link": "https://www.eleconomista.com.mx/econohabitat/mexico-encabezara-agenda-regional-vivienda-desarrollo-urbano-20261204-847441.html",
+    "source": "El Economista",
+    "published": "2026-12-04T19:48:49-06:00",
+    "category": "Mortgage / Housing Finance",
+    "relevance_score": 72,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Conoce las 10 aseguradoras con más quejas en gastos médicos y accidentes personales, según Condusef",
+    "summary": "Condusef publicó las 10 aseguradoras con más quejas en gastos médicos y accidentes personales durante el segundo trimestre de 2026. Bupa, Allianz, MetLife, GNP y Seguros Monterrey encabezan la lista por cada 100,000 riesgos asegurados.",
+    "link": "https://www.eleconomista.com.mx/finanzaspersonales/conoce-10-aseguradoras-quejas-gastos-medicos-accidentes-personales-condusef-20261204-847431.html",
+    "source": "El Economista",
+    "published": "2026-12-04T19:24:42-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 66,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "El peso cae a su peor nivel en 20 meses",
+    "summary": "El peso mexicano tocó su peor nivel frente al dólar desde abril de 2025 y registró una caída semanal. La depreciación ocurre en una semana de aversión al riesgo global y ventas en activos tecnológicos.",
+    "link": "https://www.eleconomista.com.mx/videos/peso-cae-peor-nivel-20-meses-20261204-847435.html",
+    "source": "El Economista",
+    "published": "2026-12-04T19:06:21-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 74,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Remesas superan los 6,000 millones de dólares",
+    "summary": "Las remesas enviadas a México superaron los 6,000 millones de dólares en el último reporte. Siguen siendo una fuente clave de ingresos para los hogares mexicanos.",
+    "link": "https://www.eleconomista.com.mx/videos/remesas-superan-6-000-millones-dolares-20261204-847433.html",
+    "source": "El Economista",
+    "published": "2026-12-04T18:59:33-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 66,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "4 tendencias que definirán el financiamiento empresarial en 2027",
+    "summary": "El crédito empresarial para pymes en América Latina se transformará en 2027 por la digitalización y la integración de servicios financieros en plataformas tecnológicas. Roger Larach, CEO de R2, señala que esto podría facilitar el acceso a financiamiento para comercios desatendidos.",
+    "link": "https://www.eleconomista.com.mx/el-empresario/4-tendencias-definiran-financiamiento-empresarial-20261204-847217.html",
+    "source": "El Economista",
+    "published": "2026-12-04T18:37:10-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 64,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Reforma al sector asegurador puede generar \"triple regulación\", advierte AMIS",
+    "summary": "La AMIS advirtió que la reforma al sector asegurador pendiente en el Senado podría generar una \"triple regulación\" para las aseguradoras. El motivo son las nuevas atribuciones que se otorgarían a Condusef y Profeco además del supervisor actual.",
+    "link": "https://www.eleconomista.com.mx/sectorfinanciero/reforma-sector-asegurador-generar-triple-regulacion-advierte-amis-20261204-847430.html",
+    "source": "El Economista",
+    "published": "2026-12-04T18:32:33-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 74,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Texas Watchdog’s Cyber Outage Is Threatening to Stall Data Center Permits",
     "summary": "A cyber incident that shut down key operations at Texas's environmental regulator threatens to delay permits for billions of dollars in data center projects.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-04/texas-watchdog-s-cyber-outage-is-threatening-to-stall-data-center-permits",
@@ -110,6 +286,17 @@
     "light": false
   },
   {
+    "title": "Dos Vistas House / Studio Saxe",
+    "summary": "Dos Vistas, by Studio Saxe, sits nearly 300 meters above Cabuya, Costa Rica, next to the Cabo Blanco Nature Reserve. The house is positioned between two horizons: the Pacific Ocean and the Gulf of Nicoya.",
+    "link": "https://www.archdaily.com/1189801/dos-vistas-house-studio-saxe",
+    "source": "ArchDaily",
+    "published": "2026-12-04T15:00:00+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 64,
+    "language": "en",
+    "light": false
+  },
+  {
     "title": "Bitcoin cae a niveles de 2024 tras alertas de ciberseguridad a causa de la IA",
     "summary": "El bitcoin cayó 9.2% a su menor nivel desde febrero de 2024 tras alertas de la NSA sobre riesgos de ciberseguridad derivados de los avances en inteligencia artificial. Fue su mayor caída desde febrero y cerró en 53,672 dólares.",
     "link": "https://www.elfinanciero.com.mx/economia/2026/12/04/bitcoin-cae-a-niveles-de-2024-tras-alertas-de-ciberseguridad-a-causa-de-la-ia/",
@@ -128,6 +315,17 @@
     "published": "2026-12-04T14:24:42+00:00",
     "category": "Financial Services Mexico",
     "relevance_score": 74,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Bitcoin y computación cuántica: cuánto dinero está expuesto y por qué preocupa a Wall Street",
+    "summary": "La advertencia de autoridades de EU sobre acelerar la transición a la criptografía poscuántica profundizó las ventas de bitcoin y arrastró a empresas de infraestructura de IA. Wall Street evalúa cuánto dinero está expuesto a este riesgo tecnológico.",
+    "link": "https://www.bloomberglinea.com/mercados/bitcoin-y-computacion-cuantica-cuanto-dinero-esta-expuesto-y-por-que-preocupa-a-wall-street/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-04T13:56:18+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 64,
     "language": "es",
     "light": false
   },
@@ -5300,203 +5498,5 @@
     "relevance_score": 70,
     "language": "en",
     "light": true
-  },
-  {
-    "title": "Crecimiento desigual",
-    "summary": "El INEGI confirmó un crecimiento anual de 3.3% del PIB en el tercer trimestre, aunque el avance en el año es de 1.9%. El columnista advierte que no debe esperarse un resultado similar en el trimestre en curso y que el crecimiento es desigual.",
-    "link": "https://www.elfinanciero.com.mx/opinion/macario-schettino/2026/11/25/crecimiento-desigual/",
-    "source": "El Financiero",
-    "published": "2026-11-25T10:32:30+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 72,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "ING Sees ‘Full Unwind’ in Emerging-Market Currencies Underway",
-    "summary": "ING strategists say a 'full unwind' in emerging-market currencies is underway. Pressure comes from the tech selloff, shrinking interest-rate premiums and the threat of new global tariffs.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-25/ing-sees-full-unwind-in-emerging-market-currencies-underway",
-    "source": "Bloomberg",
-    "published": "2026-11-25T10:29:45+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Aareal Bank Offers Over 12% Premium on Riskiest Part of SRT",
-    "summary": "Aareal Bank will pay investors a premium above 12% on the riskiest tranche of a significant risk transfer covering a €2.5 billion commercial real estate loan book. It is only the bank's second such deal.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-25/aareal-bank-nears-commercial-real-estate-srt-with-12-premium",
-    "source": "Bloomberg",
-    "published": "2026-11-25T10:04:32+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 68,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Hospedaje clandestino: La disputa vecinal por ocho ‘motelitos de lujo’ en Miguel Hidalgo, CDMX",
-    "summary": "Vecinos de Miguel Hidalgo, CDMX, piden a las autoridades hacer cumplir la clausura de ocho 'motelitos de lujo' que operan pese a incumplir el uso de suelo. Aseguran que en al menos cinco se retiraron los sellos y siguen dando servicio.",
-    "link": "https://www.elfinanciero.com.mx/cdmx/2026/11/25/hospedaje-clandestino-la-disputa-vecinal-por-ocho-motelitos-de-lujo-en-miguel-hidalgo-cdmx/",
-    "source": "El Financiero",
-    "published": "2026-11-25T09:25:48+00:00",
-    "category": "Real Estate & Foreign Buyers",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Línea de factoraje para Pymes",
-    "summary": "Marco, plataforma financiera para empresas latinoamericanas de comercio exterior, lanzó una Línea Revolvente de Factoraje para Pymes mexicanas que exportan o importan hacia EU. Permite adelantar de forma recurrente cuentas por cobrar con plazos de hasta 90 días, apoyando el capital de trabajo de sectores agroalimentario, manufacturero y logístico.",
-    "link": "https://www.elfinanciero.com.mx/opinion/de-jefes/2026/11/25/linea-de-factoraje-para-pymes/",
-    "source": "El Financiero",
-    "published": "2026-11-25T09:23:43+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 78,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Signos de agotamiento tras crecimiento a tope",
-    "summary": "El PIB revisado de México confirmó una expansión de 0.9% trimestral en julio-septiembre de 2026. El análisis advierte, sin embargo, señales de agotamiento tras un crecimiento a tope.",
-    "link": "https://www.elfinanciero.com.mx/opinion/victor-piz/2026/11/25/signos-de-agotamiento-tras-crecimiento-a-tope/",
-    "source": "El Financiero",
-    "published": "2026-11-25T09:02:44+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 74,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Prosus CEO ‘Very Bullish’ on Tencent's AI Assistant",
-    "summary": "Prosus CEO Fabricio Bloisi says he is 'very bullish' on Tencent's new AI assistant Xiaowei, which could reach 1.4 billion WeChat users. He added M&A is not Prosus's focus today.",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-25/prosus-ceo-very-bullish-on-tencent-s-ai-assistant-video",
-    "source": "Bloomberg",
-    "published": "2026-11-25T07:30:41+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Citi estudia ofrecer servicios bancarios en Venezuela tras 5 años de su salida",
-    "summary": "Citigroup estudia volver a ofrecer servicios bancarios en Venezuela cinco años después de su salida, según Bloomberg. El regreso ayudaría a restablecer el acceso del país al sistema financiero de EU tras la caída de Maduro.",
-    "link": "https://www.eleconomista.com.mx/sectorfinanciero/citi-estudia-ofrecer-servicios-bancarios-venezuela-5-anos-salida-20261125-845719.html",
-    "source": "El Economista",
-    "published": "2026-11-25T06:20:48-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Asia Data Centers Sound Out US Clients to Replace China Demand",
-    "summary": "Data centers across Asia are racing to offload excess computing power to US buyers after the Trump administration closed a loophole that gave Chinese tech firms access to Nvidia's most advanced chips.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-25/asia-data-centers-sound-out-us-clients-to-replace-china-demand",
-    "source": "Bloomberg",
-    "published": "2026-11-25T06:07:23+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "‘Anflopic’ bodes badly for OpenAI’s IPO prospects",
-    "summary": "FT argues Anthropic's IPO, pushed to the limit on pricing, has turned into a disappointment dubbed 'Anflopic'. That makes the Claude maker a hard act to follow and dims OpenAI's own listing prospects.",
-    "link": "https://www.ft.com/content/1c62dcfe-826f-4638-a9ee-c3b3009bc45d",
-    "source": "Financial Times",
-    "published": "2026-11-25T06:00:02+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 88,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "How an ex-McKinsey partner is using new money to chase old wealth",
-    "summary": "Corient, run by an ex-McKinsey partner and backed by Abu Dhabi's Mubadala Capital, has bought 57 firms serving high-net-worth clients and is hunting for more. A notable PE-backed consolidation play in wealth management.",
-    "link": "https://www.ft.com/content/2a40938d-d3c8-47dd-a5e9-b728b685a5ed?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-11-25T05:00:04+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 74,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Crecimiento económico de México llegará a 2.2% en 2027, pronostica el banco suizo UBS",
-    "summary": "UBS elevó a 2.2% su pronóstico de crecimiento para México en 2027, al ver al país en una posición más favorable de lo previsto. Advierte que consolidar la recuperación dependerá de la certidumbre comercial, la inversión privada y la estabilidad de las finanzas públicas.",
-    "link": "https://www.elfinanciero.com.mx/economia/2026/11/24/crecimiento-economico-de-mexico-llegara-a-22-en-2027-pronostica-el-banco-suizo-ubs/",
-    "source": "El Financiero",
-    "published": "2026-11-25T02:43:47+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 72,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Si la burbuja de la IA está a punto de estallar, las consecuencias serán graves",
-    "summary": "Análisis que advierte que si la burbuja de la IA estalla, con el Nasdaq y el S&P 500 en territorio de corrección, las consecuencias económicas serán graves. Compara con estallidos de burbujas previos cuyas recesiones variaron según las circunstancias.",
-    "link": "https://www.eleconomista.com.mx/opinion/burbuja-ia-punto-estallar-consecuencias-seran-graves-20261125-845654.html",
-    "source": "El Economista",
-    "published": "2026-11-25T01:17:05-06:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 68,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Aunque pagues tu departamento en mensualidades, puedes prender las alertas del SAT si superas este monto",
-    "summary": "Aunque un departamento se pague en mensualidades, los pagos pueden activar alertas del SAT si superan cierto monto. Relevante para compradores de vivienda y el cumplimiento fiscal en operaciones inmobiliarias. Resumen basado en el titular.",
-    "link": "https://expansion.mx/finanzas-personales/2026/11/24/sat-pago-departamento-mensualidades-preventa-monto-aviso",
-    "source": "Expansión",
-    "published": "2026-11-25T01:10:02+00:00",
-    "category": "Mortgage / Housing Finance",
-    "relevance_score": 68,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Big Tech y el riesgo financiero global",
-    "summary": "Arturo Espinosa retoma el Financial Stability Review del BCE, que identifica tres vulnerabilidades del sistema financiero: valuaciones extraordinariamente elevadas de empresas ligadas a la IA, desequilibrios fiscales de las grandes economías y una exposición creciente a estos riesgos. Crecen las advertencias sobre la sobrevaluación de las big tech.",
-    "link": "https://www.eleconomista.com.mx/opinion/big-tech-riesgo-financiero-global-20261125-845711.html",
-    "source": "El Economista",
-    "published": "2026-11-25T00:30:33-06:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 76,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "¿Por qué sigue creciendo el consumo en México?",
-    "summary": "El consumo en México sigue creciendo, aunque a menor ritmo, gracias a que los hogares combinan ingresos formales e informales. El acceso al financiamiento determina qué parte de esos ingresos puede respaldar compras a plazos, lo que explica la brecha entre capacidad de gasto corriente y crédito.",
-    "link": "https://www.eleconomista.com.mx/opinion/sigue-creciendo-consumo-mexico-20261125-845709.html",
-    "source": "El Economista",
-    "published": "2026-11-25T00:26:56-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 78,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Sheinbaum impulsará la integración de inteligencia artificial a salud",
-    "summary": "México acordó con China impulsar un hospital inteligente en territorio nacional e incorporar IA para la interpretación de estudios médicos, informó la presidenta Sheinbaum. También habrá intercambio de profesionales para formación e investigación científica.",
-    "link": "https://www.eleconomista.com.mx/politica/sheinbaum-impulsara-integracion-inteligencia-artificial-salud-20261124-845697.html",
-    "source": "El Economista",
-    "published": "2026-11-24T23:58:36-06:00",
-    "category": "AI & Agents",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Autoconstruida y autofinanciada, la vivienda típica",
-    "summary": "La Encuesta Nacional de Vivienda (ENVI) 2026 del Inegi contabilizó 39.1 millones de viviendas y confirma que la autoconstrucción y el uso de recursos propios siguen siendo la vía dominante de acceso y financiamiento. Además, 62.3% de las viviendas habitadas reporta al menos un problema estructural, principalmente humedad y filtraciones — una señal de la baja penetración del crédito hipotecario formal.",
-    "link": "https://www.eleconomista.com.mx/empresas/autoconstruida-autofinanciada-vivienda-tipica-20261124-845696.html",
-    "source": "El Economista",
-    "published": "2026-11-24T23:53:34-06:00",
-    "category": "Mortgage / Housing Finance",
-    "relevance_score": 90,
-    "language": "es",
-    "light": false
   }
 ]
