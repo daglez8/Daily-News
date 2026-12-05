@@ -1,5 +1,27 @@
 [
   {
+    "title": "Wall Street operará 23 horas al día: cómo impactará a los inversionistas de América Latina",
+    "summary": "La ampliación del horario de negociación en EU a 23 horas diarias podría trasladar a Nueva York parte de la formación de precios de activos latinoamericanos. Abre oportunidades de inversión pero plantea retos para bolsas e intermediarios de la región.",
+    "link": "https://www.bloomberglinea.com/mercados/wall-street-operara-23-horas-al-dia-como-impactara-a-los-inversionistas-de-america-latina/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-05T09:00:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 66,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "MI6 Chief Urges AI Crisis Hotline for ‘Unprecedented Danger’",
+    "summary": "MI6's chief called for crisis hotlines between the West and China to manage threats from rapid advances in AI. He described the risks as an 'unprecedented danger'.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger",
+    "source": "Bloomberg",
+    "published": "2026-12-05T08:45:26+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 64,
+    "language": "en",
+    "light": true
+  },
+  {
     "title": "¿Vale la pena seguir en ese empleo?",
     "summary": "Columna sobre por qué ejecutivos jóvenes y senior se plantean dejar su empleo, desde la búsqueda de realización hasta el jefe, el salario o la carga de trabajo. Sugiere que la insatisfacción no es sólo generacional.",
     "link": "https://www.elfinanciero.com.mx/opinion/alberto-tovar/2026/12/04/vale-la-pena-seguir-en-ese-empleo/",
@@ -18,6 +40,17 @@
     "published": "2026-12-05T03:36:08+00:00",
     "category": "Capital Markets & M&A",
     "relevance_score": 66,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "La economía informal crece al doble del PIB",
+    "summary": "Según el INEGI, la economía informal genera alrededor de una cuarta parte del PIB de México. La columna señala que el sector informal crece al doble del ritmo de la economía total.",
+    "link": "https://www.elfinanciero.com.mx/opinion/victor-piz/2026/12/04/la-economia-informal-crece-al-doble-del-pib/",
+    "source": "El Financiero",
+    "published": "2026-12-05T03:30:00+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 64,
     "language": "es",
     "light": false
   },
@@ -42,6 +75,17 @@
     "relevance_score": 62,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Reforma a seguros de gastos médicos implica una triple regulación y elevará costos, advierte la AMIS",
+    "summary": "La AMIS advierte que la reforma a los seguros de gastos médicos implicaría una triple regulación para el sector. Según la asociación, esto elevará los costos de las pólizas.",
+    "link": "https://expansion.mx/economia/2026/12/04/reforma-a-seguros-de-gastos-medicos-implica-una-triple-regulacion-y-elevara-costos-advierte-la-amis",
+    "source": "Expansión",
+    "published": "2026-12-05T01:22:14+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 66,
+    "language": "es",
+    "light": false
   },
   {
     "title": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
@@ -110,6 +154,28 @@
     "light": false
   },
   {
+    "title": "Barclays descarta que México pierda el grado de inversión, pero advierte baja de calificación por parte de S&P Ratings",
+    "summary": "Barclays descarta que México pierda el grado de inversión. Sin embargo, advierte de una posible baja en la calificación soberana por parte de S&P Ratings.",
+    "link": "https://expansion.mx/economia/2026/12/04/barclays-grado-inversion-mexico-calificadoras",
+    "source": "Expansión",
+    "published": "2026-12-04T20:33:50+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 78,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Las Fibras mexicanas se perfilan como opción para la Alianza del Pacífico",
+    "summary": "Las Fibras mexicanas se perfilan como un vehículo de inversión inmobiliaria para los países de la Alianza del Pacífico. Forma parte del impulso a la integración de mercados entre México, Chile, Colombia y Perú.",
+    "link": "https://expansion.mx/economia/2026/12/04/fibras-mexicanas-alianza-del-pacifico",
+    "source": "Expansión",
+    "published": "2026-12-04T20:28:17+00:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 72,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "México encabezará la agenda regional de vivienda y desarrollo urbano en el 2027",
     "summary": "México presidirá en 2027 la Asamblea de Ministros y Autoridades Máximas de Vivienda y Desarrollo Urbano de América Latina y el Caribe (Minurvi). La titular de Sedatu, Edna Vega Rangel, encabezará la coordinación regional en materia de vivienda.",
     "link": "https://www.eleconomista.com.mx/econohabitat/mexico-encabezara-agenda-regional-vivienda-desarrollo-urbano-20261204-847441.html",
@@ -117,6 +183,17 @@
     "published": "2026-12-04T19:48:49-06:00",
     "category": "Mortgage / Housing Finance",
     "relevance_score": 72,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Las claves económicas de la semana (30 de noviembre al 4 de diciembre): De remesas e inversión fija",
+    "summary": "Resumen de la primera semana de diciembre: datos de remesas, confianza empresarial, inversión fija y consumo privado en México. En EU la atención estuvo en el mercado laboral y en Europa en la inflación.",
+    "link": "https://www.eleconomista.com.mx/economia/claves-economicas-semana-30-noviembre-4-diciembre-remesas-e-inversion-fija-20261204-847436.html",
+    "source": "El Economista",
+    "published": "2026-12-04T19:34:46-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 65,
     "language": "es",
     "light": false
   },
@@ -5421,82 +5498,5 @@
     "relevance_score": 65,
     "language": "es",
     "light": false
-  },
-  {
-    "title": "Banamex y XXI Banorte concentran más de un tercio de las ganancias de las Afore",
-    "summary": "Banamex y XXI Banorte concentran más de un tercio de las ganancias del sistema de Afores en México. El dato muestra la alta concentración del mercado de ahorro para el retiro entre unos pocos grupos financieros.",
-    "link": "https://expansion.mx/economia/2026/11/25/banamex-y-xxi-banorte-concentran-mas-de-un-tercio-de-las-ganancias-de-las-afore",
-    "source": "Expansión",
-    "published": "2026-11-25T11:55:15+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 85,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Así funcionan los torneos de ciberdelincuentes por reputación, dinero y clientes en el mercado negro",
-    "summary": "Expansión describe cómo operan los torneos de ciberdelincuentes en el mercado negro, donde compiten por reputación, dinero y clientes. Un vistazo a la profesionalización del cibercrimen.",
-    "link": "https://expansion.mx/tecnologia/2026/11/25/torneos-hackers-negocio-cibercrimen-ataques-ddos",
-    "source": "Expansión",
-    "published": "2026-11-25T11:55:14+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "María Lorena Gutiérrez se va de Grupo Aval tras dos años en la Presidencia",
-    "summary": "María Lorena Gutiérrez renunció a la presidencia de Grupo Aval, uno de los mayores conglomerados financieros de Colombia, tras dos años y medio en el cargo y casi ocho en el grupo. Comunicó la decisión en una carta a los colaboradores.",
-    "link": "https://www.bloomberglinea.com/latinoamerica/colombia/maria-lorena-gutierrez-se-va-de-grupo-aval-tras-dos-anos-en-la-presidencia/",
-    "source": "Bloomberg Línea",
-    "published": "2026-11-25T11:52:25+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 68,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Bond Traders Hedge a Hike Now, Cut Later Scenario",
-    "summary": "Bond traders are hedging for a scenario in which central banks hike now and cut later. The concern is that higher interest rates could cause the economy to stumble.",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-11-25/bond-traders-hedge-a-hike-now-cut-later-scenario",
-    "source": "Bloomberg",
-    "published": "2026-11-25T11:47:54+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "JPMorgan (JPM) Outage Signals Banks’ ‘Tsunami of Patching’ Before AI Strikes",
-    "summary": "A JPMorgan outage highlights how banks face a 'tsunami of patching' as AI tools surface vast numbers of software bugs. The fear is that AI agents will be able to exploit those vulnerabilities just as quickly as they are found.",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-11-25/jpmorgan-jpm-outage-signals-banks-tsunami-of-patching-before-ai-strikes",
-    "source": "Bloomberg",
-    "published": "2026-11-25T11:28:01+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 88,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Anthropic Expands in Zurich to Tap City’s AI Talent Pool",
-    "summary": "Anthropic is moving into a larger office in Zurich to tap the city's AI research talent. The location also brings it closer to some of the biggest healthcare companies.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-25/anthropic-expands-in-zurich-moving-to-tap-city-s-ai-talent-pool",
-    "source": "Bloomberg",
-    "published": "2026-11-25T11:25:14+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 84,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "US tech stocks set to slide further as concerns grow over durability of AI boom",
-    "summary": "Nasdaq 100 futures were down 3% as a weeks-long tech selloff continued. Concerns are growing over the durability of the AI boom.",
-    "link": "https://www.ft.com/content/705eb84c-801d-4a96-b908-e366511e886a?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-11-25T11:00:47+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 70,
-    "language": "en",
-    "light": true
   }
 ]
