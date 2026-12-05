@@ -1,5 +1,82 @@
 [
   {
+    "title": "Anthropic, OpenAI Vow to Speed Up Encryption Shift on Cyber Risk",
+    "summary": "Anthropic and OpenAI said they will accelerate their systems' migration to post-quantum cryptography standards by the end of 1H 2027. The move responds to newly discovered vulnerabilities in current internet security standards.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027",
+    "source": "Bloomberg",
+    "published": "2026-12-05T17:38:22+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 86,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "FBI Warns AI Is Helping Hackers Automate Attacks on US Targets",
+    "summary": "The FBI warned that hackers are increasingly using AI to attack US government agencies and private companies. AI lets attackers probe systems and steal data at speeds hard for human operators to match.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets",
+    "source": "Bloomberg",
+    "published": "2026-12-05T17:27:40+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 78,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Why Growing AI Adoption Raises Alarms About Privacy",
+    "summary": "Google won court approval to pay $10 million for a trove of internal data from bankrupt Spirit Airlines, including employee emails, Teams chats and calendars, to develop products and train AI models. The case illustrates growing privacy concerns as AI adoption spreads.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-05/why-growing-ai-adoption-raises-alarms-about-privacy",
+    "source": "Bloomberg",
+    "published": "2026-12-05T16:00:00+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 72,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "How a $1 Trillion Fund Thinks About Investing for Generations",
+    "summary": "GIC CEO Chow Kiat Lim explains how Singapore's $1 trillion-plus sovereign fund invests across generations, including why it put $4.5 billion into Anthropic. The episode also covers how sovereign wealth funds view markets differently.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-05/how-a-1-trillion-fund-thinks-about-investing-video",
+    "source": "Bloomberg",
+    "published": "2026-12-05T15:03:56+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 68,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Americans Are Stacking Buy Now, Pay Later Loans",
+    "summary": "Americans are increasingly stacking buy now, pay later loans to cover everyday expenses like groceries, utilities and rent. Overlapping payment schedules and limited credit reporting create hidden consumer debt risks.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-05/americans-are-stacking-buy-now-pay-later-loans-video",
+    "source": "Bloomberg",
+    "published": "2026-12-05T14:43:32+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 64,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "CL Residence / Jaime Arena",
+    "summary": "CL Residence by Jaime Arena sits on a plot of more than 2,500 m² where the surrounding landscape sets the rules. The house is framed as an aesthetic bridge between Mexico and Madrid.",
+    "link": "https://www.archdaily.com/1188419/cl-residence-jaime-arena",
+    "source": "ArchDaily",
+    "published": "2026-12-05T11:00:00+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 65,
+    "language": "en",
+    "light": false
+  },
+  {
+    "title": "Inteligencia británica alerta sobre los riesgos de la IA para la seguridad mundial",
+    "summary": "La directora del MI6, Blaise Metreweli, advirtió que la IA plantea 'riesgos potencialmente catastróficos' y pidió cooperación entre Occidente y China para mantener el control humano sobre la tecnología. También alertó sobre la intensificación de la actividad rusa en Europa.",
+    "link": "https://www.eleconomista.com.mx/internacionales/inteligencia-britanica-alerta-sobre-riesgos-ia-seguridad-mundial-20261205-847467.html",
+    "source": "El Economista",
+    "published": "2026-12-05T10:24:40-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 70,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Wall Street operará 23 horas al día: cómo impactará a los inversionistas de América Latina",
     "summary": "La ampliación del horario de negociación en EU a 23 horas diarias podría trasladar a Nueva York parte de la formación de precios de activos latinoamericanos. Abre oportunidades de inversión pero plantea retos para bolsas e intermediarios de la región.",
     "link": "https://www.bloomberglinea.com/mercados/wall-street-operara-23-horas-al-dia-como-impactara-a-los-inversionistas-de-america-latina/",
@@ -55,6 +132,17 @@
     "light": false
   },
   {
+    "title": "Nvidia’s Brutal Week Shows Challenge of Containing Huang Crisis",
+    "summary": "Nvidia's rough week ended with revelations about its financial reporting, board investigations and unflattering congressional testimony from CEO Jensen Huang. The developments signal the company's governance crisis is far from over.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-s-brutal-week-shows-challenge-of-containing-huang-crisis",
+    "source": "Bloomberg",
+    "published": "2026-12-05T03:17:33+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 65,
+    "language": "en",
+    "light": true
+  },
+  {
     "title": "BofA’s Kiremidjian Sees Miami Finance Growth Filling New Towers",
     "summary": "A top Bank of America executive expects Miami's post-pandemic growth as a finance hub to continue, drawing hedge funds and asset managers. That demand is set to fill new office towers in coming years.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-05/bofa-s-kiremidjian-sees-miami-finance-growth-filling-new-towers",
@@ -84,6 +172,17 @@
     "published": "2026-12-05T01:22:14+00:00",
     "category": "Regulation / Governance / Risk",
     "relevance_score": 66,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Reporte sobre OpenAI arrastra al Nasdaq; el peso cierra en 19.80 por dólar",
+    "summary": "Un reporte sobre OpenAI arrastró al Nasdaq en la sesión del viernes. El peso mexicano cerró en 19.80 por dólar.",
+    "link": "https://expansion.mx/mercados/2026/12/04/reporte-sobre-openai-arrastra-al-nasdaq-el-peso-cierra-en-19-80-por-dolar",
+    "source": "Expansión",
+    "published": "2026-12-04T23:13:21+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 68,
     "language": "es",
     "light": false
   },
@@ -231,6 +330,17 @@
     "light": false
   },
   {
+    "title": "El Buen Fin 2026 rompe récord al alcanzar 241,500 mdp en ventas",
+    "summary": "El Buen Fin 2026 rompió récord con ventas por 241,500 millones de pesos. La cifra supera las ediciones anteriores del programa de descuentos.",
+    "link": "https://expansion.mx/economia/2026/12/04/el-buen-fin-2026-rompe-record-al-alcanzar-la-cifra-de-241-500-mdp-en-ventas",
+    "source": "Expansión",
+    "published": "2026-12-04T18:58:19+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 61,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "4 tendencias que definirán el financiamiento empresarial en 2027",
     "summary": "El crédito empresarial para pymes en América Latina se transformará en 2027 por la digitalización y la integración de servicios financieros en plataformas tecnológicas. Roger Larach, CEO de R2, señala que esto podría facilitar el acceso a financiamiento para comercios desatendidos.",
     "link": "https://www.eleconomista.com.mx/el-empresario/4-tendencias-definiran-financiamiento-empresarial-20261204-847217.html",
@@ -284,6 +394,17 @@
     "relevance_score": 95,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Issa Tafich, la familia detrás de la empresa HR Sol que comprará el negocio gasolinero de BP",
+    "summary": "HR Sol, empresa de la familia Issa Tafich, comprará el negocio gasolinero de BP en México. La nota perfila a la familia detrás del comprador.",
+    "link": "https://expansion.mx/empresas/2026/12/04/que-empresa-compra-gasolineras-bp-mexico-issa-tafich-hr-sol",
+    "source": "Expansión",
+    "published": "2026-12-04T17:42:52+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 60,
+    "language": "es",
+    "light": false
   },
   {
     "title": "OpenAI no logra generar los ingresos que esperaba y enciende las alarmas en la industria de la IA",
@@ -5375,127 +5496,6 @@
     "published": "2026-11-25T15:56:44+00:00",
     "category": "Financial Services Mexico",
     "relevance_score": 80,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Dubai Seals Deal to Form $159 Billion Islamic Banking Giant",
-    "summary": "Dubai Islamic Bank is buying Emirates Islamic Bank in an all-stock deal, creating one of the world's largest listed Islamic banking groups with about $159 billion in combined assets.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-25/dubai-bank-merger-to-create-159-billion-islamic-lending-giant",
-    "source": "Bloomberg",
-    "published": "2026-11-25T15:48:08+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 74,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Resultados: BBVA Argentina registró caídas de sus márgenes pero logró reducir la morosidad",
-    "summary": "BBVA Argentina reportó una fuerte contracción de su rentabilidad en el tercer trimestre de 2026 por compresión del margen financiero y menores comisiones. En contraste, sus indicadores de morosidad mejoraron tras varios trimestres de deterioro.",
-    "link": "https://www.bloomberglinea.com/latinoamerica/argentina/resultados-bbva-argentina-registro-caidas-de-sus-margenes-pero-logro-reducir-la-morosidad/",
-    "source": "Bloomberg Línea",
-    "published": "2026-11-25T15:28:08+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "El dólar acumula un alza de 9.66% frente al peso y se acerca a 19.80",
-    "summary": "El dólar acumula un alza de 9.66% frente al peso y se acerca a 19.80 unidades. La depreciación presiona expectativas de inflación y tasas en México.",
-    "link": "https://expansion.mx/mercados/2026/11/25/el-dolar-acumula-un-alza-de-9-66-frente-al-peso-y-se-acerca-a-19-80",
-    "source": "Expansión",
-    "published": "2026-11-25T15:25:53+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 70,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "La billetera argentina Lemon levanta US$14,5 millones de Tether para ampliar uso del USDT",
-    "summary": "Tether invirtió 14.5 millones de dólares en la billetera argentina Lemon para expandir en América Latina el uso de su stablecoin USDT y su token respaldado en oro XAUT. Lemon dejará de mostrar USDC como saldo separado.",
-    "link": "https://www.bloomberglinea.com/latinoamerica/argentina/la-billetera-argentina-lemon-levanta-us145-millones-de-tether-y-va-por-el-negocio-del-credito/",
-    "source": "Bloomberg Línea",
-    "published": "2026-11-25T15:13:13+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 68,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Folklores Cocina de México / Araujo Galván Arquitectos",
-    "summary": "Folklores Cocina de México, de Araujo Galván Arquitectos, reinterpreta la cocina prehispánica con una arquitectura que busca una experiencia sensorial completa y rinde homenaje al patrimonio culinario mexicano.",
-    "link": "https://www.archdaily.com/1153300/folklores-cocina-de-mexico-araujo-galvan-arquitectos",
-    "source": "ArchDaily",
-    "published": "2026-11-25T15:00:00+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 60,
-    "language": "en",
-    "light": false
-  },
-  {
-    "title": "BC Partners Buys GSE Agency With Golfer DeChambeau on List",
-    "summary": "BC Partners' credit arm agreed to buy a majority stake in sports marketing agency GSE Worldwide, which represents golfer Bryson DeChambeau and Bo Jackson.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-25/bc-partners-buys-gse-sport-agency-with-golfer-dechambeau-on-list",
-    "source": "Bloomberg",
-    "published": "2026-11-25T14:01:00+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Mercado laboral en México modera creación de empleo en el tercer trimestre, suma 122,000 ocupados",
-    "summary": "El mercado laboral mexicano moderó la creación de empleo en el tercer trimestre de 2026, con 122,000 nuevos ocupados, según El Economista.",
-    "link": "https://www.eleconomista.com.mx/videos/mercado-laboral-mexico-modera-creacion-empleo-tercer-trimestre-suma-122-000-ocupados-20261125-845783.html",
-    "source": "El Economista",
-    "published": "2026-11-25T12:42:44-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Se mantiene superávit en la cuenta corriente durante el tercer trimestre: Banxico",
-    "summary": "La cuenta corriente de México registró un superávit de 1,142 millones de dólares en el tercer trimestre de 2026, equivalente a 0.2% del PIB, según Banxico. Es el segundo trimestre consecutivo con saldo favorable.",
-    "link": "https://www.eleconomista.com.mx/sectorfinanciero/mantiene-superavit-cuenta-corriente-tercer-trimestre-banxico-20261125-845782.html",
-    "source": "El Economista",
-    "published": "2026-11-25T12:41:44-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 70,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Cisco y OpenAI lanzan iniciativa de código abierto para blindarse ante ciberataques con IA",
-    "summary": "Cisco y OpenAI lanzaron el Secure Infrastructure Project, una iniciativa de código abierto para que la infraestructura sea segura por defecto y capaz de defenderse de ciberataques impulsados por IA. Busca proteger todo el stack tecnológico, desde modelos y datos hasta la infraestructura.",
-    "link": "https://www.eleconomista.com.mx/tecnologia/cisco-openai-lanzan-iniciativa-codigo-abierto-blindarse-ciberataques-ia-20261125-845781.html",
-    "source": "El Economista",
-    "published": "2026-11-25T12:39:00-06:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 80,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Apple Watch, Oura Ring, iPhone Duo: Best Tech Gifts for Holiday 2026",
-    "summary": "Bloomberg's holiday 2026 tech gift guide covers devices including the Apple Watch, Oura Ring and a new iPhone. It cautions against impulse purchases amid Black Friday deals.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-25/apple-watch-oura-ring-iphone-duo-best-tech-gifts-for-holiday-2026",
-    "source": "Bloomberg",
-    "published": "2026-11-25T12:30:02+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 60,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "En la era de la IA… humanizar la comunicación será la clave del éxito",
-    "summary": "Columna sobre cómo, en la era de la IA, humanizar la comunicación se vuelve clave para el éxito de las organizaciones.",
-    "link": "https://expansion.mx/opinion/2026/11/25/en-la-era-de-la-ia-humanizar-la-comunicacion-sera-la-clave-del-exito",
-    "source": "Expansión",
-    "published": "2026-11-25T12:01:58+00:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 65,
     "language": "es",
     "light": false
   }
