@@ -1,5 +1,71 @@
 [
   {
+    "title": "The stock market has become impossible to value",
+    "summary": "Soaring corporate earnings are confounding the usual valuation gauges, The Economist argues, making the stock market hard to value.",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value",
+    "source": "The Economist",
+    "published": "2026-12-06T18:19:02+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "How Could AI Be Regulated? A Guide to Kill Switches, Safety Testing and More",
+    "summary": "Bloomberg outlines the range of proposals for regulating AI, from simple requirements that companies report safety incidents to kill switches, mandatory safety testing and even outright bans on 'superintelligent' AI.",
+    "link": "https://www.bloomberg.com/news/features/2026-12-06/how-could-ai-be-regulated-a-guide-to-kill-switches-safety-testing-and-more",
+    "source": "Bloomberg",
+    "published": "2026-12-06T16:00:30+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 74,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Apple Discusses AI Agent App Store, Exploring Leather-Like TechWoven Replacement",
+    "summary": "Apple is discussing building an App Store dedicated to AI agents. The move would create a new distribution platform for agentic software on Apple devices.",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
+    "source": "Bloomberg",
+    "published": "2026-12-06T15:00:01+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 74,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "AI Chatbots Steer Retail Investors to Vanguard’s VTI, Other Index Funds",
+    "summary": "AI chatbots are increasingly steering retail investors toward cheap index funds such as Vanguard's VTI, echoing long-standing advice from finance professors and personal-finance gurus. The trend shows generative AI becoming a distribution channel for financial products.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-06/ai-chatbots-steer-retail-investors-to-vanguard-s-vti-other-index-funds",
+    "source": "Bloomberg",
+    "published": "2026-12-06T14:30:00+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 76,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Weak Jobs Data Unlikely to Deter Fed Rate Hike",
+    "summary": "MetLife Investment Management's Drew Matus expects the Fed to raise rates despite weaker November jobs data, with at least one more hike possible in 2027. He also discusses AI-boom economics and risks to consumer spending.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-06/weak-jobs-data-unlikely-to-deter-fed-rate-hike-video",
+    "source": "Bloomberg",
+    "published": "2026-12-06T14:23:08+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
+    "summary": "Despite a rising dollar and expectations of further Fed rate hikes, emerging-market investors are staying put rather than fleeing. The shift suggests greater resilience in EM allocations.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-06/emerging-market-investors-are-getting-less-afraid-of-the-dollar",
+    "source": "Bloomberg",
+    "published": "2026-12-06T13:30:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 64,
+    "language": "en",
+    "light": true
+  },
+  {
     "title": "Could Change Affordable Housing in America",
     "summary": "In Denver, market-rate apartments are now renting for less than subsidized affordable units after a post-Covid building boom added nearly 20,000 units in 2024, pushing rents down almost 3%. Government-supported properties face rising vacancies as a result.",
     "link": "https://www.bloomberg.com/news/videos/2026-12-06/could-change-affordable-housing-in-america",
@@ -88,6 +154,17 @@
     "light": true
   },
   {
+    "title": "Alerta la AMIS: reforma encarecería los seguros",
+    "summary": "La AMIS advirtió que una reforma a los seguros de gastos médicos que no atienda el incremento en los costos de la atención médica privada corre el riesgo de agravar el encarecimiento de las pólizas.",
+    "link": "https://www.reforma.com/alerta-la-amis-reforma-encareceria-los-seguros/ar3327966",
+    "source": "Reforma",
+    "published": "2026-12-06T05:01:22-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 66,
+    "language": "es",
+    "light": true
+  },
+  {
     "title": "‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk",
     "summary": "Bankers are increasingly frustrated with the cost of protecting financial systems from AI-enabled cyber attacks. The piece frames the tension as relying on Big Tech to defend against risks its own AI creates.",
     "link": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1",
@@ -106,6 +183,17 @@
     "published": "2026-12-06T05:00:07+00:00",
     "category": "Capital Markets & M&A",
     "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "BCG ties promotions to Saudi relocation for Dubai staff",
+    "summary": "BCG is tying promotions for Dubai-based staff to relocation to Riyadh, as pressure mounts on consultancies to shift operations to Saudi Arabia.",
+    "link": "https://www.ft.com/content/390aed63-e604-49b2-99e6-0aae0a1bac4f?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-06T05:00:07+00:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 60,
     "language": "en",
     "light": true
   },
@@ -5408,94 +5496,6 @@
     "published": "2026-11-26T03:00:09+00:00",
     "category": "Capital Markets & M&A",
     "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "US Chip Curbs Stall Asia Data Center Financing",
-    "summary": "US chip curbs are stalling billions in AI data center financing across Asia, with lenders reassessing deals tied to ByteDance, Alibaba and Tencent amid legal and compliance risk.",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-26/us-chip-curbs-stall-asia-data-center-financing-video",
-    "source": "Bloomberg",
-    "published": "2026-11-26T02:49:31+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Adultos mayores, los que más cancelan pólizas de gastos médicos por altos precios; AMIS dice colaborar con Diputados",
-    "summary": "Los adultos mayores son quienes más cancelan pólizas de gastos médicos mayores por los altos precios, mientras la AMIS dice colaborar con la Cámara de Diputados en la reforma al sector.",
-    "link": "https://expansion.mx/economia/2026/11/25/adultos-mayores-los-que-mas-cancelan-polizas-de-gastos-medicos-por-altos-precios-amis-mantiene-disposicion-a-colaborar",
-    "source": "Expansión",
-    "published": "2026-11-26T00:31:28+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 60,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Rendimientos de las Cajitas de Nu bajarán a partir de esta fecha, pero el cambio no es para todas",
-    "summary": "Nu México reducirá los rendimientos de sus Cajitas a partir de una fecha próxima, aunque el ajuste no aplicará a todas. Es una señal de la presión sobre tasas pasivas en las fintech ante el ciclo de recortes.",
-    "link": "https://expansion.mx/economia/2026/11/25/rendimientos-cajitas-nu-bajaran-fecha-no-todas",
-    "source": "Expansión",
-    "published": "2026-11-26T00:08:45+00:00",
-    "category": "HIR / Creditaria Competitive Intel",
-    "relevance_score": 74,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "México, mercado estratégico para Citi",
-    "summary": "Luis Brossier, Country Officer de Citi México, afirma que tras la escisión de Banamex el banco tiene el tamaño adecuado y que México es uno de los cinco destinos donde Citi colocará recursos. Subraya la confianza de los inversionistas en el mercado mexicano.",
-    "link": "https://www.eleconomista.com.mx/opinion/mexico-mercado-estrategico-citi-20261125-845935.html",
-    "source": "El Economista",
-    "published": "2026-11-25T23:50:43-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 86,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Historias de gobernanza corporativa",
-    "summary": "La columna repasa cuatro historias que muestran cómo el gobierno corporativo se pone a prueba cuando sus reglas deben aplicarse al número uno de la organización, empezando por los orígenes de Apple. Reflexiona sobre la supervisión del consejo frente al CEO.",
-    "link": "https://www.eleconomista.com.mx/opinion/historias-gobernanza-corporativa-20261125-845934.html",
-    "source": "El Economista",
-    "published": "2026-11-25T23:48:52-06:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 70,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Sorry, bro, no hay dinero para startups",
-    "summary": "La columna sostiene que el financiamiento para startups se ha secado y que mejorar el pitch no basta: hará falta un mejor entorno bursátil o innovación real, y eso tardará.",
-    "link": "https://www.eleconomista.com.mx/opinion/sorry-bro-hay-dinero-startups-20261125-845932.html",
-    "source": "El Economista",
-    "published": "2026-11-25T23:45:26-06:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Still in Early Innings of AI Adoption: PSP’s Momei Qu",
-    "summary": "PSP Growth's Momei Qu says Anthropic is in a period of price discovery as public investors work out how to value a frontier AI firm. Faster growth and a larger addressable market than SaaS are weighed against heavy capex, uncertain margins and moat questions.",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-25/still-in-early-innings-of-ai-adoption-psp-s-momei-qu-video",
-    "source": "Bloomberg",
-    "published": "2026-11-25T22:39:03+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 78,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Financials, Healthcare Will Be Big AI Winners: Yardeni",
-    "summary": "Ed Yardeni says financials and healthcare will be among the big AI winners, and describes the market's sharp intraday reversal as another attempt to find a bottom after steep losses.",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-25/financials-healthcare-will-be-big-ai-winners-yardeni-video",
-    "source": "Bloomberg",
-    "published": "2026-11-25T22:28:32+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 68,
     "language": "en",
     "light": true
   }
