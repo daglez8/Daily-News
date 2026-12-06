@@ -1,5 +1,93 @@
 [
   {
+    "title": "China Police Find AI Data Issues at Over 60% of Firms Inspected",
+    "summary": "More than 60% of companies inspected by Chinese police had problems with the sourcing, labeling or use of AI training data. The findings expose compliance gaps in China's AI industry.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-06/china-police-find-ai-data-issues-at-over-60-of-firms-inspected",
+    "source": "Bloomberg",
+    "published": "2026-12-06T05:35:14+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 68,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Australia House Auctions Struggle as Property Downturn Deepens",
+    "summary": "Fewer than half of Australian homes put up for auction found buyers for a fourth straight week. The data underscore a deepening property downturn.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-06/australia-house-auctions-struggle-as-property-downturn-deepens",
+    "source": "Bloomberg",
+    "published": "2026-12-06T05:07:05+00:00",
+    "category": "Mortgage / Housing Finance",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk",
+    "summary": "Bankers are increasingly frustrated with the cost of protecting financial systems from AI-enabled cyber attacks. The piece frames the tension as relying on Big Tech to defend against risks its own AI creates.",
+    "link": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-06T05:00:15+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 86,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "How the US dollar’s ‘yield supremacy’ shook off the bears",
+    "summary": "The US dollar has reached its strongest level against a basket of peers since March 2025 after a near-10% surge. Its 'yield supremacy' has defied bearish forecasts.",
+    "link": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-06T05:00:07+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Mathematicians must emerge from the stages of AI grief",
+    "summary": "As AI increasingly produces mathematical proofs first, the author argues mathematicians must move past 'AI grief'. Moments of disruption are when people should enter a field, not leave it.",
+    "link": "https://www.ft.com/content/a6936c1c-62c8-40f3-86ee-2fdb1f279a3d",
+    "source": "Financial Times",
+    "published": "2026-12-06T05:00:06+00:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Standard Chartered Suffers Widespread Digital Banking Outage",
+    "summary": "Standard Chartered's digital banking services suffered weekend outages affecting customers across Asia and Africa. One regulator said the lender suspended some services after implementing new cybersecurity measures.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-06/standard-chartered-suffers-widespread-digital-banking-outage",
+    "source": "Bloomberg",
+    "published": "2026-12-06T01:57:10+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 72,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Big Tech’s Borrowing Slowdown Offers Relief to US Bond Investors",
+    "summary": "After a rush of issuance to fund the AI race, Big Tech may ease off the corporate bond market. The slowdown would offer relief to US bond investors.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly",
+    "source": "Bloomberg",
+    "published": "2026-12-05T20:00:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 64,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "¿Hasta dónde debemos dejar que la inteligencia artificial decida por nosotros? Esto plantea la UNAM",
+    "summary": "La UNAM plantea hasta dónde debe dejarse que la inteligencia artificial tome decisiones con impacto directo en la vida de las personas. Carmen Casas Ratia, directora de la Facultad de Trabajo Social, llama a reflexionar sobre los alcances y límites de la tecnología.",
+    "link": "https://www.eleconomista.com.mx/tecnologia/debemos-dejar-inteligencia-artificial-decida-esto-plantea-unam-20261205-847382.html",
+    "source": "El Economista",
+    "published": "2026-12-05T18:00:00-06:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 64,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Anthropic, OpenAI Vow to Speed Up Encryption Shift on Cyber Risk",
     "summary": "Anthropic and OpenAI said they will accelerate their systems' migration to post-quantum cryptography standards by the end of 1H 2027. The move responds to newly discovered vulnerabilities in current internet security standards.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027",
@@ -44,6 +132,17 @@
     "light": true
   },
   {
+    "title": "Miami Finance Growth Filling New Towers: BofA’s Kiremidjian",
+    "summary": "Bank of America's Seta Kiremidjian says wealth migration into South Florida is filling Miami's new towers. She expects the region's growth as a financial hub to continue.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-05/miami-finance-growth-filling-new-towers-video",
+    "source": "Bloomberg",
+    "published": "2026-12-05T14:57:41+00:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
     "title": "Americans Are Stacking Buy Now, Pay Later Loans",
     "summary": "Americans are increasingly stacking buy now, pay later loans to cover everyday expenses like groceries, utilities and rent. Overlapping payment schedules and limited credit reporting create hidden consumer debt risks.",
     "link": "https://www.bloomberg.com/news/videos/2026-12-05/americans-are-stacking-buy-now-pay-later-loans-video",
@@ -53,6 +152,28 @@
     "relevance_score": 64,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Nvidia’s Legal Risks Grow as Shares Slide",
+    "summary": "Bloomberg Intelligence's Mandeep Singh says Nvidia's delayed quarterly filing and congressional testimony raise questions about internal controls and governance. Accounting issues and possible criminal probes pose risks for investors despite strong demand.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-05/nvidia-s-legal-risks-grow-as-shares-slide-video",
+    "source": "Bloomberg",
+    "published": "2026-12-05T13:23:31+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "¿Cuáles son los diez eventos disruptivos que podría sufrir el mundo de los negocios en 2027?",
+    "summary": "Un informe de FrontierView identifica diez eventos de baja probabilidad que podrían transformar el entorno empresarial en 2027. Entre ellos, la ruptura de la tregua comercial EU-China, una corrección bursátil impulsada por la IA y una crisis inflacionaria en mercados emergentes.",
+    "link": "https://www.bloomberglinea.com/negocios/cuales-son-los-diez-eventos-disruptivos-que-podria-sufrir-el-mundo-de-los-negocios-en-2027/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-05T12:00:00+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 63,
+    "language": "es",
+    "light": false
   },
   {
     "title": "CL Residence / Jaime Arena",
@@ -5377,126 +5498,5 @@
     "relevance_score": 64,
     "language": "en",
     "light": true
-  },
-  {
-    "title": "US Treasury financial crime watchdog hit by suspected cyber attack",
-    "summary": "FinCEN, the US Treasury's financial crime watchdog, took systems offline after detecting unauthorised access in a suspected cyber attack, amid growing fears over technology vulnerabilities.",
-    "link": "https://www.ft.com/content/43aa7321-2a95-463c-8cb9-77fcc7e39291?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-11-25T17:45:30+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 74,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "CoreWeave’s Banks to Sell $4.5 Billion Meta-Tied Loan Next Week",
-    "summary": "CoreWeave's bankers at Morgan Stanley and MUFG are preparing a $4.5 billion loan sale as soon as next week. The financing is secured by GPUs used for Meta Platforms.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-25/coreweave-s-banks-to-sell-4-5-billion-meta-tied-loan-next-week",
-    "source": "Bloomberg",
-    "published": "2026-11-25T17:25:23+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Comprar acciones con ChatGPT y Claude: trii se suma a la carrera por llevar la IA a las inversiones",
-    "summary": "La plataforma de inversión trii habilitó la conexión de ChatGPT y Claude con las cuentas de sus usuarios para analizar portafolios y ejecutar operaciones en bolsa. La práctica de llevar agentes de IA a las inversiones comienza a ganar terreno en América Latina.",
-    "link": "https://www.bloomberglinea.com/mercados/comprar-acciones-con-chatgpt-y-claude-trii-se-suma-a-la-carrera-por-llevar-la-ia-a-las-inversiones/",
-    "source": "Bloomberg Línea",
-    "published": "2026-11-25T16:58:38+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 85,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Microsoft activa “código rojo” tras caída global que llevó a sus ingenieros a cruzar más de 11.000 mensajes en Teams",
-    "summary": "Microsoft declaró un 'código rojo' interno para reformar sus sistemas de ingeniería tras una caída global de casi 24 horas que afectó Exchange, Outlook, Teams y Copilot. Sus ingenieros intercambiaron más de 11,000 mensajes en Teams durante el incidente.",
-    "link": "https://www.bloomberglinea.com/tecnologia/microsoft-activa-codigo-rojo-tras-caida-global-que-llevo-a-sus-ingenieros-a-cruzar-mas-de-11000-mensajes-en-teams/",
-    "source": "Bloomberg Línea",
-    "published": "2026-11-25T16:56:50+00:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Anthropic’s Post-IPO Struggles Contrast With SpaceX’s Early Days",
-    "summary": "Anthropic is having a rougher debut in public markets than SpaceX did. Market and technical factors could weigh on the Claude developer's stock before it reports results as a public company early next year.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-25/anthropic-s-post-ipo-struggles-contrast-with-spacex-s-early-days",
-    "source": "Bloomberg",
-    "published": "2026-11-25T16:45:00+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 88,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "CoreWeave, Nvidia Credit Risk Hit Fresh Highs as AI Woes Mount",
-    "summary": "Credit-risk measures for CoreWeave and Nvidia hit all-time highs as Wall Street grew more worried about the tech sector's record borrowing to fund AI. Gauges of perceived worry returned to levels last seen in March.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-25/coreweave-nvidia-credit-risk-hit-fresh-highs-as-ai-fears-mount",
-    "source": "Bloomberg",
-    "published": "2026-11-25T16:44:02+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 80,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Nasdaq 100 Enters Bear Market Territory as AI Angst Fuels Losses",
-    "summary": "The Nasdaq 100 plunged for a second day into bear-market territory as traders dumped tech shares on AI worries. Bloomberg's Elena Popina discusses the sentiment driving the rout.",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-25/nasdaq-100-enters-bear-market-territory-on-ai-angst-video",
-    "source": "Bloomberg",
-    "published": "2026-11-25T16:19:16+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 76,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "El S&P 500 se perfila para registrar su peor noviembre desde la crisis financiera de 2008",
-    "summary": "El S&P 500 se encamina a registrar su peor noviembre desde la crisis financiera de 2008, en medio de la venta de acciones tecnológicas.",
-    "link": "https://expansion.mx/mercados/2026/11/25/s-p-500-peor-noviembre-desde-crisis-financiera-2008",
-    "source": "Expansión",
-    "published": "2026-11-25T16:13:24+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Upgrade to US GDP figures keeps December rate rise in play for Fed",
-    "summary": "US Q3 GDP growth was revised up to an annualised 4.3% from 3.4%, keeping a December Fed rate rise in play. A hawkish Fed weighs on emerging-market currencies such as the peso.",
-    "link": "https://www.ft.com/content/a1aaf5be-176c-4c4c-99d6-00875f6933f3?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-11-25T16:07:13+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Billions in Data Center Deals Grind to Halt After AI Chip Curbs",
-    "summary": "Lenders have paused billions in loans tied to ByteDance, Alibaba and Tencent data centers after new US curbs on chip access. The move threatens Asia's growing AI debt financing market.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-25/billions-in-data-center-deals-grind-to-halt-after-ai-chip-curbs",
-    "source": "Bloomberg",
-    "published": "2026-11-25T16:01:00+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 70,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Peso amplía su caída y alcanza su peor nivel en 19 meses: ¿Cuánto se hunde ante el dólar HOY?",
-    "summary": "El peso mexicano hiló su sexta jornada de pérdidas y Banxico lo ubicó en 19.77 por dólar, su peor nivel desde abril de 2025. La depreciación responde a una mayor aversión global al riesgo.",
-    "link": "https://www.elfinanciero.com.mx/mercados/2026/11/25/peso-dolar-tipo-de-cambio-hoy-25-de-noviembre-de-2026/",
-    "source": "El Financiero",
-    "published": "2026-11-25T15:56:44+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 80,
-    "language": "es",
-    "light": false
   }
 ]
