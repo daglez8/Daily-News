@@ -1,5 +1,71 @@
 [
   {
+    "title": "Could Change Affordable Housing in America",
+    "summary": "In Denver, market-rate apartments are now renting for less than subsidized affordable units after a post-Covid building boom added nearly 20,000 units in 2024, pushing rents down almost 3%. Government-supported properties face rising vacancies as a result.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-06/could-change-affordable-housing-in-america",
+    "source": "Bloomberg",
+    "published": "2026-12-06T13:00:37+00:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Cárteles ya prestan dinero: Así se apoderan de los microcréditos en Guerrero, Michoacán y Edomex",
+    "summary": "Grupos criminales en Guerrero, Michoacán y el Estado de México están desplazando a instituciones financieras para controlar el negocio de los microcréditos, del que dependen millones de pequeños comerciantes sin acceso a la banca. Recurren a amenazas para quedarse con las operaciones y la cartera de préstamos, un riesgo creciente para la inclusión financiera.",
+    "link": "https://www.elfinanciero.com.mx/nacional/2026/12/06/carteles-ya-prestan-dinero-asi-se-apoderan-de-los-microcreditos-en-guerrero-michoacan-y-edomex/",
+    "source": "El Financiero",
+    "published": "2026-12-06T13:00:00+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 84,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "IA o ferrocarriles: ¿cuál fue la tecnología que más pesó en los mercados de su época?",
+    "summary": "Un estudio de Deutsche Bank sobre 19 tecnologías de propósito general muestra que el peso de la IA en la capitalización de las mayores empresas de EU alcanza niveles no vistos desde la expansión ferroviaria del siglo XIX. La IA se ha convertido en el principal motor de las valuaciones de Wall Street.",
+    "link": "https://www.bloomberglinea.com/mercados/ia-o-ferrocarriles-cual-fue-la-tecnologia-que-mas-peso-en-los-mercados-de-su-epoca/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-06T13:00:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "UK Homebuilder Selloff Nets Short Sellers £192 Million in a Week",
+    "summary": "Short sellers made £192 million in a week from a rout in UK homebuilders. A series of company warnings and mounting housing-market concerns weighed on the sector.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-06/uk-homebuilder-selloff-nets-short-sellers-192-million-in-a-week",
+    "source": "Bloomberg",
+    "published": "2026-12-06T09:50:53+00:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 60,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "¿Cómo proteger tu aguinaldo 2026 de fraudes bancarios y falsas inversiones?",
+    "summary": "La Condusef advierte que diciembre es uno de los periodos de mayor actividad de fraudes financieros, aprovechando el pago del aguinaldo. El artículo ofrece recomendaciones para proteger estos ingresos de fraudes bancarios y falsas inversiones.",
+    "link": "https://www.eleconomista.com.mx/finanzaspersonales/proteger-aguinaldo-2026-fraudes-bancarios-falsas-inversiones-20261206-847384.html",
+    "source": "El Economista",
+    "published": "2026-12-06T07:00:00-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 66,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Explicador: ¿Por qué el pensamiento analítico puede abrirte más puertas laborales que la IA?",
+    "summary": "El informe Futuro del Empleo 2027 del Foro Económico Mundial señala que, aunque el dominio de la IA encabeza las prioridades de contratación, siete de las 10 habilidades más demandadas son humanas. El pensamiento analítico, la creatividad y el aprendizaje continuo siguen siendo clave.",
+    "link": "https://www.eleconomista.com.mx/explicadores/demanda-habilidades-mercado-laboral-2027-explicada-20261206-847493.html",
+    "source": "El Economista",
+    "published": "2026-12-06T07:00:00-06:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 70,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "China Police Find AI Data Issues at Over 60% of Firms Inspected",
     "summary": "More than 60% of companies inspected by Chinese police had problems with the sourcing, labeling or use of AI training data. The findings expose compliance gaps in China's AI industry.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-06/china-police-find-ai-data-issues-at-over-60-of-firms-inspected",
@@ -55,6 +121,17 @@
     "light": true
   },
   {
+    "title": "Por qué México necesita exportar más autos",
+    "summary": "Enrique Quintana destaca que el principal producto de exportación de México ya no son los autos sino los servidores para inteligencia artificial, impulsados por plantas como las de Foxconn en Ciudad Juárez y Jalisco. Argumenta por qué el país aún necesita exportar más autos.",
+    "link": "https://www.elfinanciero.com.mx/opinion/enrique-quintana/2026/12/05/por-que-mexico-necesita-exportar-mas-autos/",
+    "source": "El Financiero",
+    "published": "2026-12-06T04:36:12+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Standard Chartered Suffers Widespread Digital Banking Outage",
     "summary": "Standard Chartered's digital banking services suffered weekend outages affecting customers across Asia and Africa. One regulator said the lender suspended some services after implementing new cybersecurity measures.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-06/standard-chartered-suffers-widespread-digital-banking-outage",
@@ -64,6 +141,17 @@
     "relevance_score": 72,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "OpenAI y Anthropic detectan debilidades en protocolos criptográficos, pero descartan amenaza inmediata",
+    "summary": "OpenAI y Anthropic informaron que identificaron de forma independiente debilidades en protocolos criptográficos, aunque descartaron una amenaza inmediata. El anuncio llega tras meses en que sus modelos han mostrado capacidad para resolver problemas matemáticos complejos, lo que alimenta temores sobre la seguridad del cifrado.",
+    "link": "https://www.eleconomista.com.mx/tecnologia/openai-anthropic-detectan-debilidades-protocolos-criptograficos-descartan-amenaza-inmediata-20261205-847511.html",
+    "source": "El Economista",
+    "published": "2026-12-05T20:03:11-06:00",
+    "category": "AI & Agents",
+    "relevance_score": 74,
+    "language": "es",
+    "light": false
   },
   {
     "title": "Big Tech’s Borrowing Slowdown Offers Relief to US Bond Investors",
@@ -5408,94 +5496,6 @@
     "published": "2026-11-25T22:28:32+00:00",
     "category": "AI & Agents",
     "relevance_score": 68,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "1Password Says Hacker Accessed User Data, Passwords Remain Safe",
-    "summary": "1Password said a hacker accessed some internal systems and obtained limited user account information, though passwords were not compromised.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-25/1password-says-hacker-accessed-user-data-passwords-remain-safe",
-    "source": "Bloomberg",
-    "published": "2026-11-25T21:48:37+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Anthropic’s Stock Sparks Rare Divide Inside One Wall Street Firm",
-    "summary": "Two equity analysts at the same Wall Street research firm have published conflicting views on Anthropic PBC's newly listed shares, the market's hottest stock. The split reflects broad uncertainty over how to value a frontier AI company.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-25/anthropic-s-stock-sparks-rare-divide-inside-one-wall-street-firm",
-    "source": "Bloomberg",
-    "published": "2026-11-25T21:35:47+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 82,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Caída del peso se resentirá en los bolsillos de los mexicanos con mayores precios",
-    "summary": "Expansión advierte que la caída del peso se trasladará a los bolsillos de los mexicanos mediante mayores precios.",
-    "link": "https://expansion.mx/mercados/2026/11/25/dolar-20-pesos-que-puede-encarecer-cuando-llegaria-bolsillo",
-    "source": "Expansión",
-    "published": "2026-11-25T21:14:03+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Jensen Huang’s bail-out will not be the AI boom’s last",
-    "summary": "Jensen Huang's return has done little to calm Wall Street's fears about the AI boom, The Economist argues. It expects more bail-outs before the cycle is over.",
-    "link": "https://www.economist.com/business/2026/11/25/jensen-huangs-bail-out-will-not-be-the-ai-booms-last",
-    "source": "The Economist",
-    "published": "2026-11-25T21:09:28+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "S&P Says It May Downgrade Nvidia’s Ratings on Governance Worries",
-    "summary": "S&P Global Ratings may cut Nvidia's credit rating by one notch, citing management and governance concerns after CEO Jensen Huang's departure and return.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-25/s-p-says-it-may-downgrade-nvidia-s-ratings-on-governance-worries",
-    "source": "Bloomberg",
-    "published": "2026-11-25T18:56:21+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 76,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Inflación en EU incrementa 3.8% en octubre, pese al ‘alivio’ en el precio de la gasolina",
-    "summary": "Los precios al consumidor en EU aumentaron 3.8% anual en octubre pese a la moderación de la gasolina. La inflación persistente complica a la Reserva Federal, con implicaciones para tasas y el peso.",
-    "link": "https://www.elfinanciero.com.mx/economia/2026/11/25/inflacion-en-eu-incrementa-38-en-octubre-pese-al-alivio-en-el-precio-de-la-gasolina/",
-    "source": "El Financiero",
-    "published": "2026-11-25T18:55:48+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 60,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "ElevenLabs in Early Talks for 2027 Funding at $33 Billion Value",
-    "summary": "AI voice company ElevenLabs is in early talks for a funding round at a targeted $33 billion valuation, according to people familiar with the matter.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-25/elevenlabs-in-early-talks-for-2027-funding-at-33-billion-value",
-    "source": "Bloomberg",
-    "published": "2026-11-25T18:24:57+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 70,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Fast Fixes for Cyber Flaws Mean Tech Outages Likely to Continue",
-    "summary": "Bloomberg reports that fast fixes for cyber flaws mean tech outages are likely to continue, with AI a key factor.",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-11-25/fast-fixes-for-cyber-flaws-mean-tech-outages-likely-to-continue",
-    "source": "Bloomberg",
-    "published": "2026-11-25T18:11:35+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 64,
     "language": "en",
     "light": true
   }
