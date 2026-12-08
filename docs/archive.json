@@ -1,5 +1,104 @@
 [
   {
+    "title": "JPM’s Herr Watching for Dissents in FOMC Rate Decision",
+    "summary": "JPMorgan Asset Management's Kay Herr expects a 25 basis-point Fed rate hike this week. She is watching for dissents amid debate over the size of the move.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-08/jpm-s-herr-watching-for-dissents-in-fomc-rate-decision-video",
+    "source": "Bloomberg",
+    "published": "2026-12-08T12:51:30+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Microsoft Seeks Limits on ‘Most Dangerous’ AI Capabilities",
+    "summary": "Microsoft pidió a los gobiernos controlar el desarrollo de los modelos de IA más avanzados, incluida la prohibición de lanzar tecnología capaz de romper el cifrado. La postura se suma a un coro creciente que exige regulación más estricta de la IA de frontera.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/microsoft-seeks-legal-limits-on-most-dangerous-ai-capabilities",
+    "source": "Bloomberg",
+    "published": "2026-12-08T12:17:43+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 82,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Orbia vende gigante israelí de irrigación",
+    "summary": "Orbia firmó un acuerdo vinculante para vender su participación de 80% en Netafim, su negocio israelí de agricultura de precisión que aporta cerca de 13% de sus ingresos. La operación ocurre en medio del debate legal y geopolítico sobre empresas israelíes.",
+    "link": "https://www.elfinanciero.com.mx/opinion/de-jefes/2026/12/08/orbia-vende-gigante-israeli-de-irrigacion/",
+    "source": "El Financiero",
+    "published": "2026-12-08T12:07:37+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 70,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "US lawmakers sleepwalking into AI ‘catastrophe’, Microsoft president says",
+    "summary": "Microsoft president Brad Smith warns US lawmakers are sleepwalking into an AI 'catastrophe'. He says the technology poses serious risk to food, water and electricity systems if left unchecked.",
+    "link": "https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-08T12:00:04+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 76,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "IA para los que ya están dentro",
+    "summary": "La gran mayoría de las transacciones en mercados y comercios de México siguen haciéndose en efectivo. La columna cuestiona si la inteligencia artificial beneficiará solo a quienes ya están dentro del sistema formal y financiero.",
+    "link": "https://www.elfinanciero.com.mx/opinion/leon-palafox1/2026/12/08/ia-para-los-que-ya-estan-dentro/",
+    "source": "El Financiero",
+    "published": "2026-12-08T12:00:00+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 72,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "BofA’s Raedler Says Market Is Starting to Sense AI Boom’s Peak",
+    "summary": "BofA strategist Sebastian Raedler says the market is starting to sense the AI capex cycle may peak sooner than expected. He recommends rotating into beaten-down defensive stocks.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/bofa-s-raedler-says-market-is-starting-to-sense-ai-boom-s-peak",
+    "source": "Bloomberg",
+    "published": "2026-12-08T11:06:33+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 65,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "El relevo de Jonathan Heath pone a prueba el equilibrio en Banxico ante perfiles de Hacienda",
+    "summary": "La salida de Jonathan Heath de la Junta de Gobierno de Banxico abre un relevo que pondrá a prueba el equilibrio del banco central. Los perfiles que se perfilan provienen de Hacienda, lo que plantea dudas sobre la independencia y el rumbo de la política monetaria.",
+    "link": "https://expansion.mx/economia/2026/12/08/relevo-jonathan-heath-prueba-banxico-frente-a-hacienda",
+    "source": "Expansión",
+    "published": "2026-12-08T11:05:38+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 82,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Standard Chartered CEO Winters Speaks on Cyber Risks",
+    "summary": "Standard Chartered CEO Bill Winters says AI lets attackers identify vulnerabilities much faster, pushing banks into a constant cybersecurity arms race. The bank temporarily shut its mobile app after attempted cyberattacks disrupted services this week.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-08/standard-chartered-ceo-winters-speaks-on-cyber-risks-video",
+    "source": "Bloomberg",
+    "published": "2026-12-08T08:12:49+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 80,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Microsoft, Amazon Cloud Units Hit by EU’s Big Tech Rules",
+    "summary": "EU competition authorities designated Microsoft Azure and Amazon Web Services as gatekeepers under the Digital Markets Act. The cloud units must now comply with strict guardrails against abuse of market power.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/microsoft-amazon-cloud-units-hit-by-eu-s-big-tech-rules",
+    "source": "Bloomberg",
+    "published": "2026-12-08T08:00:00+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 66,
+    "language": "en",
+    "light": true
+  },
+  {
     "title": "JPMorgan Slashes Korean Stock Target by 42% as AI Trade Stutters",
     "summary": "JPMorgan strategists cut their Korean stock target by 42% on deteriorating investor sentiment toward AI, reversing a series of hikes earlier this year.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-08/jpmorgan-slashes-kospi-korean-stock-target-ai-trade-stutters",
@@ -44,6 +143,17 @@
     "light": true
   },
   {
+    "title": "Investment-grade inflation",
+    "summary": "Top credit ratings are enabling complex deals that fund the AI boom. The FT warns retirement savings could be at risk from this investment-grade structuring.",
+    "link": "https://www.ft.com/content/d01b989c-c6d6-4597-bb6e-4486629576e7?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-08T05:00:08+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 72,
+    "language": "en",
+    "light": true
+  },
+  {
     "title": "En tiempos de incertidumbre, medir el riesgo es proteger el futuro",
     "summary": "Columna sobre el papel del actuario ante riesgos crecientes: cambio climático, ciberataques capaces de detener operaciones, mayor longevidad que presiona pensiones y salud, y volatilidad financiera.",
     "link": "https://www.elfinanciero.com.mx/economia/2026/12/07/en-tiempos-de-incertidumbre-medir-el-riesgo-es-proteger-el-futuro/",
@@ -66,6 +176,17 @@
     "light": false
   },
   {
+    "title": "La vivienda en renta como condición para un desarrollo económico sólido",
+    "summary": "La vivienda es un motor económico: en 2025 el PIB del sector creció 4.4%, muy por encima del 0.6% de la economía, y generó más de 2.3 millones de empleos según la Cuenta Satélite de Vivienda. El texto plantea la vivienda en renta como condición para un desarrollo económico sólido.",
+    "link": "https://www.eleconomista.com.mx/opinion/vivienda-renta-condicion-desarrollo-economico-solido-20261208-847841.html",
+    "source": "El Economista",
+    "published": "2026-12-08T01:42:32-06:00",
+    "category": "Mortgage / Housing Finance",
+    "relevance_score": 80,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Equifax concreta compra de Círculo de Crédito a Elektra, Coppel y Afirme",
     "summary": "Equifax concretó la compra de Círculo de Crédito, la sociedad de información crediticia cuyos accionistas incluían a Elektra, Coppel y Afirme. La operación reconfigura el mercado de burós de crédito en México, insumo clave para originación y scoring hipotecario.",
     "link": "https://expansion.mx/economia/2026/12/07/equifax-concreta-compra-de-circulo-de-credito-a-elektra-coppel-y-afirme",
@@ -73,6 +194,17 @@
     "published": "2026-12-08T01:18:18+00:00",
     "category": "HIR / Creditaria Competitive Intel",
     "relevance_score": 94,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "“Tienes un pago pendiente de tu renta”, el nuevo fraude que llega por mensaje SMS en CDMX",
+    "summary": "Un nuevo fraude por SMS en CDMX usa el mensaje “Tienes un pago pendiente de tu renta” para engañar a usuarios. Es un caso de riesgo de fraude y protección al consumidor en pagos de vivienda.",
+    "link": "https://expansion.mx/finanzas-personales/2026/12/07/multa-renta-nuevo-fraude-mensaje-sms-cdmx",
+    "source": "Expansión",
+    "published": "2026-12-08T00:52:48+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 62,
     "language": "es",
     "light": false
   },
@@ -121,6 +253,17 @@
     "light": false
   },
   {
+    "title": "La SCJN avala el doble IVA a maquilas por productos que nunca salen de México, ¿revés para Samsung?",
+    "summary": "La SCJN avaló el doble IVA a maquiladoras por productos que nunca salen de México. El fallo podría representar un revés para empresas como Samsung.",
+    "link": "https://expansion.mx/economia/2026/12/07/scjn-doble-iva-maquiladoras-compras-retorno-virtual",
+    "source": "Expansión",
+    "published": "2026-12-07T23:30:54+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Open Machine CEO Reveals 2027 AI Predictions",
     "summary": "Open Machine CEO Allie Miller predicts 2027 AI use will shift from building agents to accessing agent capabilities through ready-made tools. She says fewer than 1% of AI users get major value and fewer than 5% of Fortune 500 workers are AI super users.",
     "link": "https://www.bloomberg.com/news/videos/2026-12-07/open-machine-ceo-reveals-2027-ai-predictions-video",
@@ -130,6 +273,39 @@
     "relevance_score": 84,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Sheinbaum está abierta a trabajar en una reforma fiscal “integral” para 2028: CCE",
+    "summary": "El CCE afirma que la presidenta Sheinbaum está abierta a trabajar en una reforma fiscal integral para 2028. El Gobierno busca llevar las finanzas públicas hacia la consolidación fiscal.",
+    "link": "https://www.bloomberglinea.com/latinoamerica/mexico/sheinbaum-esta-abierta-a-trabajar-en-una-reforma-fiscal-integral-para-2028-cce/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-07T21:44:05+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 63,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Ante aumento del salario mínimo en 2027, empresas elegirán entre informalidad o productividad",
+    "summary": "Ante el alza del salario mínimo en 2027, las empresas tendrán que elegir entre la informalidad o elevar su productividad. El aumento presiona estructuras de costos laborales en México.",
+    "link": "https://expansion.mx/economia/2026/12/07/ante-aumento-del-salario-minimo-en-2027-empresas-elegiran-entre-informalidad-o-productividad",
+    "source": "Expansión",
+    "published": "2026-12-07T20:10:06+00:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Stone and Water House / Manuel Silva Zurita + Kalibra Arquitectura",
+    "summary": "Piedra y Agua reactivates the ruins of a 19th-century border post on the Guadiana River between Spain and Portugal. The project neither restores nor erases the ruin, reusing its stone perimeter and arrow slits.",
+    "link": "https://www.archdaily.com/1189817/stone-and-water-house-manuel-silva-zurita-plus-kalibra-arquitectura",
+    "source": "ArchDaily",
+    "published": "2026-12-07T19:00:00+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 60,
+    "language": "en",
+    "light": false
   },
   {
     "title": "Parque Industrial Alianza atrae inversión nacional y extranjera",
@@ -251,6 +427,17 @@
     "relevance_score": 66,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Dólar en América Latina: las monedas que Morgan Stanley ve con mayor potencial de alza en 2027",
+    "summary": "Morgan Stanley prevé que el peso chileno y el real brasileño lideren las ganancias entre monedas latinoamericanas en 2027. En cambio, el peso mexicano y el colombiano perderían atractivo por la normalización de los diferenciales de tasas.",
+    "link": "https://www.bloomberglinea.com/mercados/dolar-en-america-latina-las-monedas-que-morgan-stanley-ve-con-mayor-potencial-de-alza-en-2027/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-07T16:49:08+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 68,
+    "language": "es",
+    "light": false
   },
   {
     "title": "Vista Equity Slashes NYC Office Space by Half Amid AI Rollout",
@@ -5309,193 +5496,6 @@
     "published": "2026-11-27T19:14:44+00:00",
     "category": "Financial Services Mexico",
     "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Nu bajará los rendimientos de sus cajitas en diciembre, pero hay una forma de conservar el 13%",
-    "summary": "Nu México reducirá en diciembre los rendimientos de sus 'cajitas' de ahorro, aunque existe una forma de conservar la tasa de 13%. Relevante para la competencia por depósitos entre fintechs y bancos. (Resumen basado solo en el titular.)",
-    "link": "https://expansion.mx/economia/2026/11/27/nu-bajara-rendimientos-cajitas-diciembre",
-    "source": "Expansión",
-    "published": "2026-11-27T19:02:45+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 80,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "¿Recibiste este mensaje? Cuidado: podrían vaciar tu cuenta bancaria",
-    "summary": "Expansión alerta sobre un mensaje fraudulento que circula y que podría permitir a delincuentes vaciar cuentas bancarias. Tema de fraude y protección al consumidor financiero. (Resumen basado solo en el titular.)",
-    "link": "https://expansion.mx/finanzas-personales/2026/11/27/mensaje-banco-estafa-vaciar-cuenta-banco",
-    "source": "Expansión",
-    "published": "2026-11-27T19:02:40+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 68,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "OpenAI Says Apple Pressured Suppliers to Shun Its Devices",
-    "summary": "OpenAI's trade-secrets fight with Apple is widening, with OpenAI accusing Apple of pressuring suppliers to shun its devices. It also alleges Apple uses unfair employment agreements to keep talent from leaving.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-27/openai-says-apple-pressured-suppliers-to-shun-its-devices",
-    "source": "Bloomberg",
-    "published": "2026-11-27T19:02:10+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 68,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Ley de Economía Digital: Bancos y empresas alistan campaña nacional para impulsar pagos digitales y reducir comisiones",
-    "summary": "Bancos y empresas preparan una campaña nacional para impulsar los pagos digitales y reducir comisiones en el marco de la nueva Ley de Economía Digital. (Resumen basado solo en el titular.)",
-    "link": "https://expansion.mx/economia/2026/11/27/ley-de-economia-digital-bancos-y-empresas-alistan-campana-nacional-para-impulsar-pagos-digitales-y-reducir-comisiones",
-    "source": "Expansión",
-    "published": "2026-11-27T18:47:11+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 76,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Trump’s AI Gambit Fuels Wild Thanksgiving Week on Wall Street",
-    "summary": "Washington signaled this week that the US must do whatever it takes to win the AI race with China, with the government ready to intervene. The message fueled a volatile Thanksgiving week on Wall Street.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-27/trump-s-ai-gambit-fuels-wild-thanksgiving-week-on-wall-street",
-    "source": "Bloomberg",
-    "published": "2026-11-27T18:43:36+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Trump’s Nvidia intervention has a cost for US stocks",
-    "summary": "Political meddling has already dented the dollar and US Treasuries, and the Trump administration's Nvidia intervention is now weighing on equities, the FT argues.",
-    "link": "https://www.ft.com/content/3318a827-bf20-4826-947d-9327381c3c10?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-11-27T18:26:25+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "OpenAI countersues Apple for stealing trade secrets",
-    "summary": "OpenAI countersued Apple, accusing it of stealing trade secrets and of 'coercing and threatening' suppliers that work with both companies. The legal battle between the two tech giants is escalating.",
-    "link": "https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-11-27T18:20:05+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 76,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "AI and the decryption nightmare",
-    "summary": "New breakthroughs in AI-enabled decryption call for faster upgrades to security systems, the FT argues, rather than panic. Relevant to cyber and model-risk planning at financial institutions.",
-    "link": "https://www.ft.com/content/4114d053-de5e-46a5-8b46-758726abdcb7?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-11-27T18:18:27+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 74,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Can AI crack encryption?",
-    "summary": "Advancing capabilities of new AI models are raising concerns that they could help break encryption. That would heighten the risk of data leaks in banking and commerce.",
-    "link": "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-11-27T18:16:51+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 76,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Verizon in Talks to Buy Fidium in $6 Billion Deal, FT Says",
-    "summary": "Verizon is in talks to buy broadband operator Fidium in a $6 billion deal, per the FT. The move would expand its network and target more US internet subscribers.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-27/verizon-in-talks-to-buy-fidium-in-6-billion-deal-ft-says",
-    "source": "Bloomberg",
-    "published": "2026-11-27T18:12:57+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 60,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Gasolineras y casetas de cobro, adiós al efectivo: Hacienda publica Ley de Economía Digital en el DOF",
-    "summary": "Hacienda publicó en el DOF el acuerdo que define los sectores estratégicos de la Ley de Economía Digital: gasolineras y casetas de cobro serán las primeras actividades donde solo se aceptarán pagos digitales. La medida es parte de la estrategia del gobierno de Sheinbaum para reducir el uso de efectivo.",
-    "link": "https://www.elfinanciero.com.mx/nacional/2026/11/27/gasolineras-y-casetas-de-cobro-adios-al-efectivo-hacienda-publica-ley-de-economia-digital-en-el-dof/",
-    "source": "El Financiero",
-    "published": "2026-11-27T18:03:08+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 80,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Fig Tree House / Estúdio Lava",
-    "summary": "Estúdio Lava designed a semicircular residence at Praia da Figueira in Angra dos Reis, Brazil, on sloped terrain within dense Atlantic Forest. The form orients the house toward both the sunset and the open sea.",
-    "link": "https://www.archdaily.com/1035916/fig-tree-house-estudio-lava",
-    "source": "ArchDaily",
-    "published": "2026-11-27T17:00:00+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 60,
-    "language": "en",
-    "light": false
-  },
-  {
-    "title": "Anthropic Shares Jump After Volatile First Week Since IPO",
-    "summary": "Anthropic PBC shares climbed above their $83 IPO price as the AI lab finished its first full week on the Nasdaq. The move followed a record-setting debut and a volatile week of trading.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-27/anthropic-shares-jump-after-volatile-first-week-since-record-ipo",
-    "source": "Bloomberg",
-    "published": "2026-11-27T16:49:08+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 85,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Hackers vulneran la nube militar de EU operada por Microsoft, Amazon, Google y Oracle",
-    "summary": "Hackers vulneraron la nube militar de EU operada por Microsoft, Amazon, Google y Oracle, según reportes. El incidente expone riesgos de ciberseguridad en infraestructura crítica en la nube. (Resumen basado solo en el titular.)",
-    "link": "https://expansion.mx/tecnologia/2026/11/27/hackers-ciberataque-cloud-one-fuerza-aerea-estados-unidos",
-    "source": "Expansión",
-    "published": "2026-11-27T16:38:54+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Wave of cyber incidents rattles western economies",
-    "summary": "A wave of cyber incidents has hit institutions including the UK Department for Work and Pensions, Fifa and the US Treasury, causing outages. Concern is growing about the threat that AI poses to cybersecurity.",
-    "link": "https://www.ft.com/content/6ab1172b-4f27-49f5-ad53-b384df82da77?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-11-27T16:19:21+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 78,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Anthropic ya está en la BMV, cómo invertir desde México en la empresa detrás de Claude y qué debes saber antes",
-    "summary": "Las acciones de Anthropic, la empresa detrás de Claude, ya pueden adquirirse en México a través de la BMV. La nota explica cómo invertir desde México y qué considerar antes de hacerlo. (Resumen basado en el titular.)",
-    "link": "https://expansion.mx/economia/2026/11/27/anthropic-bmv-como-invertir-en-acciones-desde-mexico",
-    "source": "Expansión",
-    "published": "2026-11-27T16:06:58+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 85,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Dólar en México sigue cerca de los MXN$20, pero este banco alemán ve excesiva la caída del peso",
-    "summary": "El peso mexicano recuperaba terreno tras su peor racha bajista en cinco años, con el dólar cerca de los 20 pesos. Commerzbank considera que el mercado llevó demasiado lejos la caída de la moneda, aunque persisten riesgos.",
-    "link": "https://www.bloomberglinea.com/mercados/dolar-en-mexico-sigue-cerca-de-los-mxn20-pero-este-banco-aleman-ve-excesiva-la-caida-del-peso/",
-    "source": "Bloomberg Línea",
-    "published": "2026-11-27T15:57:46+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 66,
     "language": "es",
     "light": false
   }
