@@ -1,5 +1,137 @@
 [
   {
+    "title": "JPMorgan Slashes Korean Stock Target by 42% as AI Trade Stutters",
+    "summary": "JPMorgan strategists cut their Korean stock target by 42% on deteriorating investor sentiment toward AI, reversing a series of hikes earlier this year.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/jpmorgan-slashes-kospi-korean-stock-target-ai-trade-stutters",
+    "source": "Bloomberg",
+    "published": "2026-12-08T06:53:56+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 64,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "El salario mínimo de 2027 estará en el nivel de 1982",
+    "summary": "El salario mínimo subirá 10.5% en enero a 348.12 pesos diarios, el aumento más bajo en nueve años pero aún muy por encima de la inflación. Enrique Quintana repasa cómo la recuperación, iniciada en 2017, lo lleva al nivel real de 1982.",
+    "link": "https://www.elfinanciero.com.mx/opinion/enrique-quintana/2026/12/08/el-salario-minimo-de-2027-estara-en-el-nivel-de-1982/",
+    "source": "El Financiero",
+    "published": "2026-12-08T06:33:17+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 74,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Anthropic Pact Makes Lab Firm Tecan a Top Stock on AI Drug Bets",
+    "summary": "A partnership with Anthropic has turned Tecan, a struggling Swiss lab-equipment maker, into one of Europe's top-performing stocks on bets around AI-driven drug discovery.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-pact-makes-lab-firm-tecan-top-stock-ai-drug-bets",
+    "source": "Bloomberg",
+    "published": "2026-12-08T06:30:00+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 78,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Chinese smugglers reroute AI chips through Europe",
+    "summary": "A US crackdown on illegal chip trading through south-east Asia has pushed Chinese smugglers to reroute AI chips through Europe, as Beijing's tech sector races to secure computing power.",
+    "link": "https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-08T05:00:29+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "En tiempos de incertidumbre, medir el riesgo es proteger el futuro",
+    "summary": "Columna sobre el papel del actuario ante riesgos crecientes: cambio climático, ciberataques capaces de detener operaciones, mayor longevidad que presiona pensiones y salud, y volatilidad financiera.",
+    "link": "https://www.elfinanciero.com.mx/economia/2026/12/07/en-tiempos-de-incertidumbre-medir-el-riesgo-es-proteger-el-futuro/",
+    "source": "El Financiero",
+    "published": "2026-12-08T04:45:43+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Suprema Corte entrega victoria al Gobierno de Sheinbaum sobre pago de IVA de empresas extranjeras",
+    "summary": "La SCJN falló por unanimidad que, cuando una empresa extranjera vende bienes a un comprador mexicano, este debe retener y pagar el IVA. El criterio podría generar cientos de millones de dólares en impuestos adicionales para fabricantes como Samsung.",
+    "link": "https://www.elfinanciero.com.mx/bloomberg/2026/12/07/suprema-corte-entrega-victoria-al-gobierno-de-sheinbaum-sobre-pago-de-iva-de-empresas-extranjeras/",
+    "source": "El Financiero",
+    "published": "2026-12-08T02:22:49+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 70,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Equifax concreta compra de Círculo de Crédito a Elektra, Coppel y Afirme",
+    "summary": "Equifax concretó la compra de Círculo de Crédito, la sociedad de información crediticia cuyos accionistas incluían a Elektra, Coppel y Afirme. La operación reconfigura el mercado de burós de crédito en México, insumo clave para originación y scoring hipotecario.",
+    "link": "https://expansion.mx/economia/2026/12/07/equifax-concreta-compra-de-circulo-de-credito-a-elektra-coppel-y-afirme",
+    "source": "Expansión",
+    "published": "2026-12-08T01:18:18+00:00",
+    "category": "HIR / Creditaria Competitive Intel",
+    "relevance_score": 94,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "AI Quantum Computing Discoveries Presents Threats to World’s Secrets",
+    "summary": "From spies to bankers, organizations are rushing to upgrade encryption as AI models, quantum computing and recent cyber events sharply compress timelines for post-quantum security.",
+    "link": "https://www.bloomberg.com/news/features/2026-12-08/ai-quantum-computing-discoveries-presents-threats-to-world-s-secrets",
+    "source": "Bloomberg",
+    "published": "2026-12-08T00:08:32+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 80,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Salarios mínimos llegaron a su punto de inflexión: Scotiabank",
+    "summary": "Scotiabank México advierte que los aumentos al salario mínimo llegaron a un punto de inflexión en el que nuevas alzas serían más negativas que positivas para empresas y trabajadores. El ajuste para 2027 será de 10.5%.",
+    "link": "https://www.eleconomista.com.mx/capital-humano/salarios-minimos-llegaron-punto-inflexion-scotiabank-20261208-847777.html",
+    "source": "El Economista",
+    "published": "2026-12-08T00:05:00-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 72,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Trump Administration Moves to Boost Cyber Threat Reporting",
+    "summary": "The Trump administration is issuing a memo to encourage US industry to share more cyber-threat information, amid rising concern over AI tools being used to target agencies and companies.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/trump-administration-moves-to-boost-cyber-threat-reporting",
+    "source": "Bloomberg",
+    "published": "2026-12-08T00:00:29+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 74,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Bancos presentan planes vs amenazas cibernéticas",
+    "summary": "El BCE revisa los planes que presentaron los bancos para enfrentar riesgos de ciberseguridad derivados de los modelos de IA más avanzados, según Claudia Buch. El supervisor pidió en julio a los bancos evaluar su vulnerabilidad ante amenazas cibernéticas de IA de frontera.",
+    "link": "https://www.eleconomista.com.mx/sectorfinanciero/bancos-presentan-planes-vs-amenazas-ciberneticas-20261207-847816.html",
+    "source": "El Economista",
+    "published": "2026-12-07T23:33:51-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 86,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Open Machine CEO Reveals 2027 AI Predictions",
+    "summary": "Open Machine CEO Allie Miller predicts 2027 AI use will shift from building agents to accessing agent capabilities through ready-made tools. She says fewer than 1% of AI users get major value and fewer than 5% of Fortune 500 workers are AI super users.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-07/open-machine-ceo-reveals-2027-ai-predictions-video",
+    "source": "Bloomberg",
+    "published": "2026-12-07T22:30:28+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 84,
+    "language": "en",
+    "light": true
+  },
+  {
     "title": "Parque Industrial Alianza atrae inversión nacional y extranjera",
     "summary": "El Parque Industrial Alianza atrae inversión nacional y extranjera. Señal de la demanda inmobiliaria industrial asociada al nearshoring en México.",
     "link": "https://expansion.mx/economia/2026/12/07/parque-industrial-alianza-atrae-inversion-nacional-y-extranjera",
@@ -132,6 +264,17 @@
     "light": true
   },
   {
+    "title": "Wall Street amplía operaciones a 23 horas diarias; Nasdaq y NYSE Arca estrenan horarios",
+    "summary": "Wall Street amplía sus operaciones a 23 horas diarias con el estreno de nuevos horarios en Nasdaq y NYSE Arca, un cambio estructural en la microestructura del mercado.",
+    "link": "https://expansion.mx/mercados/2026/12/07/wall-street-amplia-operaciones-a-23-horas-diarias-nasdaq-y-nyse-arca-estrenan-horarios",
+    "source": "Expansión",
+    "published": "2026-12-07T16:35:03+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Los empresarios esperan vender más, pero el ánimo para invertir cae a su nivel más bajo en tres años",
     "summary": "Los empresarios mexicanos esperan vender más, pero su ánimo para invertir cayó a su nivel más bajo en tres años. Indicador relevante para la demanda de crédito y el ciclo económico.",
     "link": "https://expansion.mx/empresas/2026/12/07/animo-invertir-mexico-ipade-2026",
@@ -198,6 +341,17 @@
     "light": true
   },
   {
+    "title": "UMAI House / Veö estudio",
+    "summary": "Umai House by Veö estudio in Puerto Escondido, Oaxaca, seeks lightness through the forcefulness of concrete between sea and mountains. It reinterprets Japanese architecture for the tropics with material sobriety and open spaces.",
+    "link": "https://www.archdaily.com/1189813/umai-house-veo-estudio",
+    "source": "ArchDaily",
+    "published": "2026-12-07T15:00:00+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 68,
+    "language": "en",
+    "light": false
+  },
+  {
     "title": "Salario mínimo en México aumentará a MXN$348,12 diarios para 2027",
     "summary": "La Conasami acordó elevar el salario mínimo general a 348.12 pesos diarios en 2027, un alza de 10.5% (5% en la frontera norte). El anuncio lo hizo la presidenta Sheinbaum tras reunir a empresarios y sindicatos.",
     "link": "https://www.bloomberglinea.com/latinoamerica/mexico/salario-minimo-en-mexico-aumentara-a-mxn34812-diarios-para-2027/",
@@ -216,6 +370,17 @@
     "published": "2026-12-07T13:39:06+00:00",
     "category": "Financial Services Mexico",
     "relevance_score": 86,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "De la ciberseguridad al oro: dónde invertir ante la nueva amenaza de la inteligencia artificial",
+    "summary": "Las advertencias sobre la amenaza de la IA a los sistemas de cifrado y la transición a criptografía poscuántica abren oportunidades de inversión en ciberseguridad y obligan a revisar la exposición a ciertos activos digitales.",
+    "link": "https://www.bloomberglinea.com/mercados/de-la-ciberseguridad-al-oro-donde-invertir-ante-la-nueva-amenaza-de-la-inteligencia-artificial/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-07T13:34:55+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 68,
     "language": "es",
     "light": false
   },
@@ -5330,171 +5495,6 @@
     "source": "Bloomberg Línea",
     "published": "2026-11-27T15:57:46+00:00",
     "category": "Financial Services Mexico",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Nubank, el real y los activos brasileños se disparan con el nuevo ministro de Hacienda de Lula",
-    "summary": "Las acciones de Nubank, el real y otros activos brasileños se dispararon después de que Lula designara al banquero Luiz Carlos Trabuco Cappi como nuevo ministro de Hacienda. El mercado leyó el nombramiento como señal de disciplina fiscal.",
-    "link": "https://www.bloomberglinea.com/mercados/nubank-el-real-y-los-activos-brasilenos-se-disparan-con-el-nuevo-ministro-de-hacienda-de-lula/",
-    "source": "Bloomberg Línea",
-    "published": "2026-11-27T15:53:59+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 72,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Startups digitales ganan terreno en el México informal",
-    "summary": "Una nueva generación de startups mexicanas atiende a comunidades marginadas y trabajadores informales, muchos en zonas rurales, para darles acceso a crédito. Buscan segmentos que la banca tradicional consideraba demasiado difíciles de atender, como pequeños comercios que operaban casi solo en efectivo.",
-    "link": "https://www.elfinanciero.com.mx/bloomberg-businessweek/2026/11/27/startups-digitales-ganan-terreno-en-el-mexico-informal/",
-    "source": "El Financiero",
-    "published": "2026-11-27T14:26:32+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 82,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Mapfre anticipa recuperación del mercado asegurador latinoamericano hacia 2027",
-    "summary": "El mercado asegurador latinoamericano alcanzó primas por 218,345 millones de dólares en 2025, un alza de 1.5%, menor al 5.8% de 2024. México se consolidó como el segundo mayor mercado de la región, con casi una cuarta parte del negocio, y Mapfre anticipa recuperación hacia 2027.",
-    "link": "https://www.elfinanciero.com.mx/mundo-empresa/2026/11/27/mapfre-anticipa-recuperacion-del-mercado-asegurador-latinoamericano-hacia-2027/",
-    "source": "El Financiero",
-    "published": "2026-11-27T14:00:00+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "México supera en octubre sus exportaciones de todo 2025 y alcanza 713,203 mdd",
-    "summary": "Las exportaciones de México hasta octubre ya superan las de todo 2025, alcanzando 713,203 millones de dólares.",
-    "link": "https://expansion.mx/economia/2026/11/27/exportaciones-mexico-record-octubre-2026",
-    "source": "Expansión",
-    "published": "2026-11-27T13:59:45+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Galicia revela cuánto podría bajar la mora en 2027: el repunte que ve en préstamos",
-    "summary": "Grupo Financiero Galicia espera que su cartera irregular baje a entre 7,5% y 7,8% hacia fines de 2027, desde 9,7% al cierre del tercer trimestre. Proyecta un crecimiento real de préstamos de 5% a 10% el próximo año.",
-    "link": "https://www.bloomberglinea.com/latinoamerica/argentina/galicia-revela-cuanto-podria-bajar-la-mora-en-2027-el-repunte-que-ve-en-prestamos/",
-    "source": "Bloomberg Línea",
-    "published": "2026-11-27T12:57:28+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 68,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Poland Signs $300 Million Palantir Deal to Use AI in Defense",
-    "summary": "Poland will use Palantir's AI software to analyze battlefield data in a $300 million deal. It bucks a push by some European allies to reduce reliance on US defense technology.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-27/poland-signs-300-million-palantir-deal-to-use-ai-for-defense",
-    "source": "Bloomberg",
-    "published": "2026-11-27T12:30:04+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Black Friday Shoppers Turn to AI Bots to Find Deals",
-    "summary": "Adobe expects AI-assisted traffic to US retail sites this holiday season to more than double last year's, as consumers shift from search engines to digital assistants. A signal of how AI agents are changing customer acquisition.",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-27/black-friday-shoppers-turn-to-ai-bots-to-find-deals-video",
-    "source": "Bloomberg",
-    "published": "2026-11-27T12:12:23+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Más allá de la contratación, el desafío de impulsar el talento femenino en ciberseguridad",
-    "summary": "Columna de opinión sobre el reto de impulsar el talento femenino en ciberseguridad más allá de la contratación, incluyendo retención y desarrollo.",
-    "link": "https://expansion.mx/opinion/2026/11/27/desafio-de-impulsar-talento-femenino-en-ciberseguridad",
-    "source": "Expansión",
-    "published": "2026-11-27T11:59:56+00:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "AI Data-Center Developer LIAN Picks London for $500 Million IPO",
-    "summary": "AI data-center developer LIAN Group picked London for a potential $500 million IPO next year. It would be a boost for the city's weak market for new listings.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-27/ai-data-center-developer-lian-picks-london-for-500-million-ipo",
-    "source": "Bloomberg",
-    "published": "2026-11-27T11:49:21+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Deutsche Boerse’s €5.3 billion Allfunds Bid Gets EU Approval",
-    "summary": "Deutsche Boerse's €5.3 billion ($5.8 billion) acquisition of fund-distribution platform Allfunds won unconditional EU approval. The deal will be the largest in the German exchange operator's history.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-27/deutsche-boerse-s-5-3-billion-allfunds-deal-gets-eu-approval",
-    "source": "Bloomberg",
-    "published": "2026-11-27T11:30:00+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 76,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Fidelidade Said to Aim for Lisbon IPO From Second Half of 2027",
-    "summary": "Portuguese insurer Fidelidade is preparing a potential IPO in Lisbon as soon as the second half of 2027, according to people familiar with the matter. Summary based on the blurb only.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-27/fidelidade-said-to-aim-for-lisbon-ipo-from-second-half-of-2027",
-    "source": "Bloomberg",
-    "published": "2026-11-27T11:25:27+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Hackers Breached US Air Force’s Cloud Platform, Reuters Says",
-    "summary": "Hackers breached the US Air Force's flagship Cloud One infrastructure, potentially exposing sensitive tactical and personnel data, according to Reuters. The platform runs on hyperscaler clouds from Microsoft, Amazon, Google and Oracle.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-27/hackers-breached-us-air-force-s-cloud-platform",
-    "source": "Bloomberg",
-    "published": "2026-11-27T11:20:39+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "SAP Weighs 10,000 Job Cuts as AI Reshapes Tech Industry",
-    "summary": "SAP is weighing cutting at least 10,000 jobs as part of an AI-driven restructuring, alongside reported turnover in its executive team. The move is another sign of AI reshaping headcount at large tech firms. Summary based on headline only.",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-27/the-pulse-11-27-2026-video",
-    "source": "Bloomberg",
-    "published": "2026-11-27T11:11:54+00:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 68,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Habita 16% de la población adulta en municipios con baja o muy baja inclusión financiera",
-    "summary": "Según el Índice Banamex de Inclusión Financiera 2026, el 16% de la población adulta vive en municipios con baja o muy baja inclusión financiera. Los avances de los últimos años son desiguales, un tema clave ahora que el gobierno busca eliminar el efectivo en sectores estratégicos.",
-    "link": "https://www.eleconomista.com.mx/finanzaspersonales/habita-16-poblacion-adulta-municipios-baja-baja-inclusion-financiera-20261127-846189.html",
-    "source": "El Economista",
-    "published": "2026-11-27T11:00:00-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 78,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "¿Tu seguro médico subió más de 100%? Diputados van contra abusos de aseguradoras",
-    "summary": "Todas las bancadas de la Cámara de Diputados firmaron una iniciativa de Ricardo Monreal contra los 'abusos' de las aseguradoras de gastos médicos mayores, con reformas a la Ley Federal de Protección al Consumidor y la Ley sobre el Contrato de Seguro. Se pidió dictaminarla de inmediato ante alzas de pólizas superiores a 100%.",
-    "link": "https://www.elfinanciero.com.mx/nacional/2026/11/27/tu-seguro-medico-subio-mas-de-100-diputados-van-contra-abusos-de-aseguradoras/",
-    "source": "El Financiero",
-    "published": "2026-11-27T10:46:24+00:00",
-    "category": "Regulation / Governance / Risk",
     "relevance_score": 66,
     "language": "es",
     "light": false
