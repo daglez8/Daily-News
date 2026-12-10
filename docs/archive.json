@@ -1,5 +1,115 @@
 [
   {
+    "title": "UK Proposes Framework for Global Guardrails on AI Development",
+    "summary": "The UK body advising on AI threats urged AI labs to standardize how they report the speed of capability progress. It also wants labs to name the individuals responsible for managing risks, as a framework for global guardrails.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/uk-proposes-framework-for-global-guardrails-on-ai-development",
+    "source": "Bloomberg",
+    "published": "2026-12-10T12:59:07+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 75,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "New AI Tool Aims to Foil Hackers Targeting the Crypto Industry",
+    "summary": "BitGo, which facilitates cryptocurrency transactions, is rolling out an AI tool to help customers spot and prevent cyberattacks.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/new-ai-tool-aims-to-foil-hackers-targeting-the-crypto-industry",
+    "source": "Bloomberg",
+    "published": "2026-12-10T12:00:00+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "ECB Expands Bank AI Probe as Worry Over Unseen Risks Grows",
+    "summary": "El BCE está ampliando su revisión de la exposición de los bancos a la industria de inteligencia artificial. Preocupa que los datos existentes no capturen todo el rango de riesgos de un sector en auge.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/ecb-expands-bank-ai-probe-as-worry-over-unseen-risks-grows",
+    "source": "Bloomberg",
+    "published": "2026-12-10T11:38:52+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 82,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Amazon Plans ‘Slew’ of Mobile Devices for Alexa Agent Starting in 2027",
+    "summary": "Amazon is developing a range of mobile devices for release starting in 2027 to take a more agent-like Alexa beyond the home. The goal is to build a new hardware ecosystem around its AI agent.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027",
+    "source": "Bloomberg",
+    "published": "2026-12-10T11:00:00+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 68,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Global Credit Markets Are Bracing for Record Debt Supply in 2027",
+    "summary": "Global debt sales are set for another record in 2027, intensifying competition for capital. Investors are likely to demand higher risk premiums to absorb trillions in new credit supply.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/global-credit-markets-are-bracing-for-record-debt-supply-in-2027",
+    "source": "Bloomberg",
+    "published": "2026-12-10T10:59:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 66,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Nestle Says Hackers Stole Employee, Consumer Data in Cyberattack",
+    "summary": "Nestlé told staff hackers gained unauthorized access to company data, including information on employees, consumers and business partners. It is temporarily restricting access to some internal reporting and planning tools.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/nestle-tells-staff-that-hackers-have-stolen-some-of-their-data",
+    "source": "Bloomberg",
+    "published": "2026-12-10T10:54:57+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 60,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "DeepSeek Plans IPO at $250 Billion Valuation, Reuters Says",
+    "summary": "Chinese AI developer DeepSeek is planning an IPO at a valuation of around $250 billion, according to Reuters. It would be one of the most anticipated Chinese market debuts in years.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/deepseek-plans-ipo-at-250-billion-valuation-reuters-reports",
+    "source": "Bloomberg",
+    "published": "2026-12-10T09:23:19+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 70,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Treasury Rally Fizzles, Fed’s Inflation Fight Faces CPI Test",
+    "summary": "A Treasury rally stalled as investors debated whether Fed Chair Kevin Warsh's hawkish message went far enough. Thursday's CPI data is the next test for the rate path.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/treasury-rally-fizzles-as-fed-s-inflation-fight-faces-cpi-test",
+    "source": "Bloomberg",
+    "published": "2026-12-10T09:04:25+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 60,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "El peligro oculto de la IA no es quedarte atrás, es perder el juicio",
+    "summary": "Columna sobre cómo los consejos y directores generales presumen avances en IA sin reconocer el costo de delegar el pensamiento. Argumenta que el reto no es adoptar la herramienta, sino decidir cuándo confiar en ella y quién asume las consecuencias de sus decisiones.",
+    "link": "https://www.eleconomista.com.mx/el-empresario/peligro-oculto-ia-quedarte-perder-juicio-20261210-848240.html",
+    "source": "El Economista",
+    "published": "2026-12-10T07:00:00-06:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 74,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Las instituciones de la UE acuerdan el marco jurídico para el euro digital",
+    "summary": "El Consejo de la UE y el Parlamento Europeo acordaron la legislación del euro digital y las salvaguardias del efectivo, incluidos topes a los saldos en monederos digitales. El acuerdo despeja el camino para que el BCE emita una alternativa digital de efectivo.",
+    "link": "https://www.eleconomista.com.mx/sectorfinanciero/instituciones-ue-acuerdan-marco-juridico-euro-digital-20261210-848312.html",
+    "source": "El Economista",
+    "published": "2026-12-10T06:10:49-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "TSMC’s Revenue Jumps 64% in Sign of Strong AI Demand Momentum",
     "summary": "TSMC reported a 64% jump in November sales on robust demand for AI computing power, a sign AI demand momentum remains strong.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-10/tsmc-s-revenue-jumps-64-in-sign-of-strong-ai-demand-momentum",
@@ -33,6 +143,17 @@
     "light": true
   },
   {
+    "title": "Ajustan en Senado ley de aseguradoras",
+    "summary": "El Senado ajustó la reforma a la ley de aseguradoras, con límites en atención, acotación de la competencia y precisiones sobre la renovación de pólizas.",
+    "link": "https://www.reforma.com/ajustan-en-senado-ley-de-aseguradoras/ar3330537",
+    "source": "Reforma",
+    "published": "2026-12-10T05:01:44-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 68,
+    "language": "es",
+    "light": true
+  },
+  {
     "title": "EU to ensure nobody gets fired by an AI agent",
     "summary": "EU employment commissioner Roxana Mînzatu says companies should not delegate HR processes to artificial intelligence without human oversight. Brussels aims to ensure no worker is fired by an AI agent.",
     "link": "https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e?syn-25a6b1a6=1",
@@ -52,6 +173,17 @@
     "category": "Real Estate & Foreign Buyers",
     "relevance_score": 70,
     "language": "es",
+    "light": false
+  },
+  {
+    "title": "Straight Lines, Curved Shell: Félix Candela's Los Manantiales in Mexico City",
+    "summary": "A look at Félix Candela's Los Manantiales restaurant in Xochimilco, roofed by a 5-cm reinforced concrete shell made of four intersecting hyperbolic paraboloids. Its double-curved surface is built entirely from straight lines, making it both easy to build and structurally efficient.",
+    "link": "https://www.archdaily.com/1189331/straight-lines-curved-shell-felix-candelas-los-manantiales-in-mexico-city",
+    "source": "ArchDaily",
+    "published": "2026-12-10T04:00:00+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 65,
+    "language": "en",
     "light": false
   },
   {
@@ -88,6 +220,17 @@
     "light": true
   },
   {
+    "title": "La calificadora S&P alerta sobre el nivel de deuda de México, pero mantiene la nota crediticia",
+    "summary": "S&P Global alertó sobre el nivel de endeudamiento de México, aunque mantuvo sin cambios la calificación crediticia soberana. La señal es relevante para el costo de fondeo del sistema financiero y las tasas locales.",
+    "link": "https://expansion.mx/economia/2026/12/09/sp-calificacion-mexico-perspectiva-negativa-deuda",
+    "source": "Expansión",
+    "published": "2026-12-10T01:07:45+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 78,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "“En una semana, aseguradoras doblaron a Morena”",
     "summary": "PAN, PRI y MC rechazaron en el Senado los cambios de Morena a la minuta de reforma en materia de seguros, aprobada por unanimidad en Diputados. La oposición acusa que las aseguradoras doblaron a Morena en una semana.",
     "link": "https://www.eleconomista.com.mx/sectorfinanciero/semana-aseguradoras-doblaron-morena-20261210-848281.html",
@@ -95,6 +238,17 @@
     "published": "2026-12-10T00:51:18-06:00",
     "category": "Regulation / Governance / Risk",
     "relevance_score": 64,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Aerolíneas salen de Tulum, pero Mexicana apuesta con 24 vuelos extra en vacaciones decembrinas",
+    "summary": "Varias aerolíneas reducen operaciones en Tulum, mientras Mexicana agrega 24 vuelos extra para la temporada vacacional de diciembre. La conectividad aérea es un indicador clave para el mercado inmobiliario turístico de la Riviera Maya.",
+    "link": "https://expansion.mx/empresas/2026/12/09/mexicana-apuesta-tulum-vuelos-extra-pierde-conectividad",
+    "source": "Expansión",
+    "published": "2026-12-10T00:01:43+00:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 60,
     "language": "es",
     "light": false
   },
@@ -154,6 +308,17 @@
     "light": false
   },
   {
+    "title": "Nexans va por Viakable, de Xignux, por 4.4 millones de dólares",
+    "summary": "La francesa Nexans busca adquirir Viakable, fabricante de cables de Grupo Xignux, según Expansión. Es una de las operaciones de M&A industrial en México del cierre de año.",
+    "link": "https://expansion.mx/empresas/2026/12/09/nexans-va-por-adquisicion-de-viakable-por-4-4-millones-de-dolares",
+    "source": "Expansión",
+    "published": "2026-12-09T22:26:39+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 60,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Fed defies Trump with interest rate rise and ‘hawkish’ projections",
     "summary": "The Federal Reserve raised interest rates for the second time in 2026, defying President Trump's demands for deep cuts. Its projections were read as hawkish, signaling further tightening.",
     "link": "https://www.ft.com/content/15c39cff-b87a-4f08-8e9f-67baf2901f96?syn-25a6b1a6=1",
@@ -171,6 +336,17 @@
     "source": "Bloomberg Línea",
     "published": "2026-12-09T19:30:28+00:00",
     "category": "Financial Services Mexico",
+    "relevance_score": 70,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "La Fed se resiste a presiones de Trump y eleva la tasa de interés a 4.25%",
+    "summary": "La Reserva Federal elevó su tasa de referencia a 4.25% pese a las presiones de Trump, en una decisión unánime. El movimiento endurece las condiciones financieras globales con implicaciones para tasas y tipo de cambio en México.",
+    "link": "https://expansion.mx/economia/2026/12/09/fed-sube-tasa-interes-diciembre-2026-inflacion",
+    "source": "Expansión",
+    "published": "2026-12-09T19:07:35+00:00",
+    "category": "Capital Markets & M&A",
     "relevance_score": 70,
     "language": "es",
     "light": false
@@ -5322,181 +5498,5 @@
     "relevance_score": 66,
     "language": "es",
     "light": false
-  },
-  {
-    "title": "Australia Delays Review of Anthropic Data Hub That Drew Flak",
-    "summary": "Queensland has extended its review of a planned data center with Anthropic as its main tenant. Officials want to study the facility's impact on electricity, water resources and the local community.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-30/queensland-pauses-review-of-anthropic-data-center-to-study-impact",
-    "source": "Bloomberg",
-    "published": "2026-11-30T22:43:52+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Seguro de gastos médicos reporta caída en utilidades de 52.3%; impactan inflación elevada y siniestros más caros",
-    "summary": "El ramo de seguros de gastos médicos mayores reportó una caída de 52.3% en utilidades. Expansión atribuye el deterioro a la inflación elevada y a siniestros más caros.",
-    "link": "https://expansion.mx/economia/2026/11/30/seguro-de-gastos-medicos-reporta-caida-en-utilidades-de-52-3-impactan-inflacion-elevada-y-siniestros-mas-caros",
-    "source": "Expansión",
-    "published": "2026-11-30T22:02:34+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 70,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Tu ahorro gana menos con las alzas de Banxico y pierde más con sus recortes",
-    "summary": "Expansión analiza cómo los rendimientos del ahorro reaccionan de forma asimétrica a las decisiones de Banxico: suben menos con las alzas de tasa y caen más con los recortes. Es una lectura relevante sobre transmisión de política monetaria a productos bancarios.",
-    "link": "https://expansion.mx/finanzas-personales/2026/11/30/recortes-banxico-rendimiento-ahorro-primero-caer",
-    "source": "Expansión",
-    "published": "2026-11-30T21:54:05+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 74,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "S&P 500 cerró la última jornada del mes al alza, pero registró su peor noviembre desde 2008",
-    "summary": "El S&P 500 cerró al alza la última jornada de noviembre, impulsado por un renovado apetito por tecnológicas y la recuperación de inversiones ligadas a la IA. Aun así, registró su peor noviembre desde 2008.",
-    "link": "https://www.bloomberglinea.com/mercados/sp-500-avanza-con-el-repunte-de-la-ia-y-la-atencion-del-mercado-puesta-en-la-fed/",
-    "source": "Bloomberg Línea",
-    "published": "2026-11-30T21:09:25+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Las Afores cobrarán menos comisión en 2027, confirma Consar",
-    "summary": "La Consar confirmó que las Afores cobrarán una menor comisión en 2027. El ajuste impacta a los ahorradores del sistema de retiro.",
-    "link": "https://expansion.mx/economia/2026/11/30/las-afores-cobraran-menos-comision-en-2027-confirma-consar",
-    "source": "Expansión",
-    "published": "2026-11-30T20:12:17+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 70,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "VinFast adquiere por 370 millones de dólares la planta de Nissan y Mercedes-Benz para fabricar eléctricos en México",
-    "summary": "VinFast adquirió por 370 millones de dólares la planta de Nissan y Mercedes-Benz en México para fabricar vehículos eléctricos. La operación refuerza la tendencia de inversión manufacturera vinculada al nearshoring.",
-    "link": "https://expansion.mx/empresas/2026/11/30/vinfast-compra-planta-de-nissan-y-mercedes-benz-mexico",
-    "source": "Expansión",
-    "published": "2026-11-30T19:22:52+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 65,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Principal Asset Management cuenta con equipos especializados en el análisis, estructuración y administración de inversiones en mercados privados, particularmente en estrategias de crédito y activos reales",
-    "summary": "Principal Asset Management destaca que América Latina enfrenta una brecha de financiamiento en infraestructura impulsada por nearshoring, transición energética y digitalización. Las restricciones fiscales y el limitado crédito bancario abren oportunidades para inversionistas institucionales en crédito privado y activos reales.",
-    "link": "https://www.elfinanciero.com.mx/mundo-empresa/2026/11/30/principal-asset-management-cuenta-con-equipos-especializados-en-el-analisis-estructuracion-y-administracion-de-inversiones-en-mercados-privados-particularmente-en-estrategias-de-credito-y-activos-reales/",
-    "source": "El Financiero",
-    "published": "2026-11-30T18:45:13+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "China se queda con las ganas: VinFast, fabricante de Vietnam, compra planta de Nissan en Aguascalientes",
-    "summary": "La vietnamita VinFast acordó comprar la planta de Mercedes-Benz y Nissan (COMPAS) en Aguascalientes por 370 millones de dólares para ampliar su presencia en América Latina. La fábrica puede producir 200 mil vehículos al año y se espera cerrar el acuerdo en el primer trimestre de 2027.",
-    "link": "https://www.elfinanciero.com.mx/bloomberg/2026/11/30/vinfast-fabricante-de-vietnam-comprara-planta-de-nissan-en-aguascalientes/",
-    "source": "El Financiero",
-    "published": "2026-11-30T18:25:32+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Wall Street abre ‘de buenas’, impulsada por ganancias de Anthropic; BMV avanza",
-    "summary": "Wall Street inició la semana al alza por mayor apetito de riesgo hacia compañías ligadas a la inteligencia artificial, con Anthropic entre los impulsores; la BMV también avanzó. En la apertura, el Nasdaq subía 0.98%, el S&P 500 0.65% y el Dow Jones 0.41%.",
-    "link": "https://www.elfinanciero.com.mx/mercados/2026/11/30/bmv-wall-street-hoy-30-de-noviembre-de-2026/",
-    "source": "El Financiero",
-    "published": "2026-11-30T17:06:48+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 61,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "The US financial system needs updating for the AI revolution",
-    "summary": "An FT opinion piece argues the US financial system must be updated for the AI era. It calls for new checks and balances that provide safety while still protecting innovation.",
-    "link": "https://www.ft.com/content/eb2b3434-5e23-4483-bcd7-9896971ce8f2",
-    "source": "Financial Times",
-    "published": "2026-11-30T17:04:52+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 80,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Accenture buys majority stake in Volkswagen-backed engineering group",
-    "summary": "Accenture bought a majority stake in a Volkswagen-backed engineering group. It is the latest acquisition by the 800,000-person consultancy, which plans to integrate its AI into German business.",
-    "link": "https://www.ft.com/content/fadfdf44-69c4-40e7-8bc5-5b2c92166490?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-11-30T17:01:41+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Invernada House / Roberto Brotero Arquitetura / Roberto Brotero Arquitetura",
-    "summary": "Casa Invernada sits on a roughly 30-degree slope in the mountains of Cunha, São Paulo, facing north. The design adapts to steep terrain on land traditionally used for wintering livestock.",
-    "link": "https://www.archdaily.com/1189426/invernada-house-roberto-brotero-arquitetura-roberto-brotero-arquitetura",
-    "source": "ArchDaily",
-    "published": "2026-11-30T17:00:00+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 62,
-    "language": "en",
-    "light": false
-  },
-  {
-    "title": "Invernada House / Roberto Brotero Arquitetura",
-    "summary": "Casa Invernada sits on a nearly 30-degree mountain slope in Cunha, São Paulo, facing north to capture winter sun. A mountain-home reference for siting on steep terrain.",
-    "link": "https://www.archdaily.com/1189426/invernada-house-roberto-brotero-arquitetura",
-    "source": "ArchDaily",
-    "published": "2026-11-30T17:00:00+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 64,
-    "language": "en",
-    "light": false
-  },
-  {
-    "title": "Apple Teams Up With News Publishers to Improve Siri AI Responses",
-    "summary": "Apple struck commercial partnerships with news publishers so Siri can deliver more timely and accurate answers. The deals are part of a broader push to improve its AI features.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-30/apple-teams-up-with-news-publishers-to-improve-siri-ai-responses",
-    "source": "Bloomberg",
-    "published": "2026-11-30T16:48:33+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "‘Le mueven el piso’ al peso: Recorta pérdidas ante el dólar este 30 de noviembre",
-    "summary": "El peso mexicano cerró noviembre con una ligera depreciación de 0.19%, con el tipo de cambio en 19.68 unidades por dólar. Al inicio de la sesión llegó a perder hasta 12 centavos antes de recortar pérdidas.",
-    "link": "https://www.elfinanciero.com.mx/mercados/2026/11/30/peso-dolar-tipo-de-cambio-precio-hoy-30-de-noviembre-de-2026/",
-    "source": "El Financiero",
-    "published": "2026-11-30T16:25:41+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "The Global Hiring Chill",
-    "summary": "Revelio Labs CEO Ben Zweig says the global labor market is stuck in a low-hire, low-fire pattern, with a sharper slowdown in the US. He cites immigration restrictions, affordability pressures and AI, and warns noisy data make the next jobs report hard to predict.",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-30/the-global-hiring-chill-video",
-    "source": "Bloomberg",
-    "published": "2026-11-30T16:15:31+00:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
   }
 ]
