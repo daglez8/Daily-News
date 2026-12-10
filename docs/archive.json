@@ -1,5 +1,214 @@
 [
   {
+    "title": "CEO de Anthropic, ‘Persona del Año’ 2026: ¿De cuánto es la fortuna de Dario Amodei que amasó con la IA?",
+    "summary": "La revista Time nombró a Dario Amodei, cofundador y CEO de Anthropic, Persona del Año 2026 por su papel en el desarrollo de la IA y sus advertencias sobre sus riesgos. Anthropic, fundada en 2021 por exempleados de OpenAI, debutó en Wall Street en noviembre con una valoración de 1.5 billones de dólares.",
+    "link": "https://www.elfinanciero.com.mx/mundo/2026/12/10/ceo-de-anthropic-persona-del-ano-2026-de-cuanto-es-la-fortuna-de-dario-amodei-que-amaso-con-la-ia/",
+    "source": "El Financiero",
+    "published": "2026-12-10T19:00:29+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 88,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Wall Street WhatsApp Retention Rules to Get SEC Overhaul",
+    "summary": "The SEC is moving to significantly reduce the need for financial institutions to track and retain messages sent by brokers and advisers on WhatsApp and other platforms.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/wall-street-whatsapp-retention-rules-to-get-sec-overhaul",
+    "source": "Bloomberg",
+    "published": "2026-12-10T18:57:48+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 72,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Deutsche Bank Says Dollar Faces Faster Drop on AI Than Dot-Com",
+    "summary": "Deutsche Bank warns the dollar could fall faster than it did after the dot-com bust if the artificial intelligence boom falters.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/deutsche-bank-says-dollar-faces-faster-drop-on-ai-than-dot-com",
+    "source": "Bloomberg",
+    "published": "2026-12-10T18:47:45+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Nvidia Says It Will Control Where Chips Are Used, Keep Ownership",
+    "summary": "Responding to allegations that its AI chips were smuggled to China, Nvidia said it will control where its chips are used and retain ownership of them, a shift CEO Jensen Huang will present to Congress as a rental model for foreign customers.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership",
+    "source": "Bloomberg",
+    "published": "2026-12-10T18:45:00+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Amazon’s Panos Panay on Plans to Take Alexa Mobile, AI Agents + the Memory Shortage",
+    "summary": "Amazon devices chief Panos Panay discusses taking Alexa mobile with new AI hardware and why AI agents are becoming the new operating system. He also covers the global memory shortage's impact on product development.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-10/power-on-podcast-amazon-is-taking-alexa-mobile-video",
+    "source": "Bloomberg",
+    "published": "2026-12-10T18:36:12+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 70,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Tendencias arquitectura 2027",
+    "summary": "El Design Forecast 2027 de Gensler anticipa que experiencias compartidas, atención médica especializada, la renovación de la demanda de oficinas y la flexibilidad marcarán el diseño en el real estate de México el próximo año.",
+    "link": "https://www.elfinanciero.com.mx/opinion/claudia-olguin/2026/12/10/tendencias-arquitectura-2027/",
+    "source": "El Financiero",
+    "published": "2026-12-10T18:25:28+00:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 68,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Flō Networks eleva su oferta por Axtel con miras en la IA y complica la propuesta de Tomás Milmo",
+    "summary": "Flō Networks elevó su oferta por Axtel con la mira puesta en la infraestructura para IA, complicando la propuesta rival de Tomás Milmo. La puja apunta a una disputa por el control de la telecom regiomontana.",
+    "link": "https://expansion.mx/empresas/2026/12/10/flo-networks-eleva-oferta-axtel-complica-tomas-milmo",
+    "source": "Expansión",
+    "published": "2026-12-10T18:20:34+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 66,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Stocks slide and dollar surges after Fed signals further rate rises",
+    "summary": "Wall Street indices fell and the dollar surged after the Fed lifted borrowing costs and signaled further rises, with data confirming stubbornly high US inflation.",
+    "link": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-10T18:06:57+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 68,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Tecnología alinea demanda y ventas de vivienda",
+    "summary": "La IA y la integración de datos están redefiniendo cómo los desarrolladores comercializan vivienda nueva en México, conectando la primera consulta del comprador con las siguientes etapas del proceso. La plataforma VUUN AI destaca WhatsApp, llamadas, redes sociales y chatbots como canales que agilizan la atención a prospectos.",
+    "link": "https://www.elfinanciero.com.mx/tech/2026/12/10/tecnologia-alinea-demanda-y-ventas-de-vivienda/",
+    "source": "El Financiero",
+    "published": "2026-12-10T18:04:28+00:00",
+    "category": "Mortgage / Housing Finance",
+    "relevance_score": 85,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Nscale Pauses Anthropic Data Center Renewing Fears for AI Trade",
+    "summary": "Nscale paused a data center being built for Anthropic, renewing fears around the AI trade. The development was discussed on Bloomberg Surveillance.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-10/bloomberg-surveillance-12-10-2026-video",
+    "source": "Bloomberg",
+    "published": "2026-12-10T17:02:12+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 68,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "NYSE Picks Clear Street to Run Blockchain Stock Trading Platform",
+    "summary": "The NYSE picked broker Clear Street to operate a new platform that instantly settles tokenized equity trades, as Wall Street adopts trading and settlement approaches pioneered in crypto.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/nyse-picks-clear-street-to-run-blockchain-stock-trading-platform",
+    "source": "Bloomberg",
+    "published": "2026-12-10T16:39:59+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 66,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "KPMG headcount falls for first time since 2010",
+    "summary": "KPMG reported a slight reduction in its 276,000-person workforce, the Big Four firm's first headcount decline since 2010.",
+    "link": "https://www.ft.com/content/cb4ea4cc-6227-4101-9969-c6e006a090b0?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-10T16:39:03+00:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 66,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Sheinbaum aprueba cambios a reforma de seguro de gastos médicos: ‘No es suficiente, pero es positivo’",
+    "summary": "Sheinbaum respaldó los cambios del Senado a la reforma de seguros de gastos médicos mayores impulsada por Ricardo Monreal, calificándolos como positivos aunque quizá insuficientes. La aprobación final depende ahora de la Cámara de Diputados, donde Morena y aliados anticipan su aval.",
+    "link": "https://www.elfinanciero.com.mx/nacional/2026/12/10/claudia-sheinbaum-mananera-temas-hoy-10-de-diciembre-de-2026-en-vivo/",
+    "source": "El Financiero",
+    "published": "2026-12-10T16:06:46+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 78,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "AI and Cybersecurity: Why Cyberattacks Are Getting Harder to Stop",
+    "summary": "A wave of cyberattacks on companies such as DoorDash and Perplexity AI in early December renewed concerns that AI is increasing the scale and sophistication of threats worldwide.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/ai-and-cybersecurity-why-cyberattacks-are-getting-harder-to-stop",
+    "source": "Bloomberg",
+    "published": "2026-12-10T16:00:13+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 74,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Por qué crecen las dudas sobre las inversiones en IA",
+    "summary": "La IA avanza a gran velocidad, pero sus beneficios económicos siguen sin ser claros. OpenAI y Anthropic enfrentan la pregunta de quién pagará la cuenta de las enormes inversiones.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/2-por-que-crecen-las-dudas-sobre-las-inversiones-en-ia",
+    "source": "Bloomberg",
+    "published": "2026-12-10T15:58:48+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 72,
+    "language": "es",
+    "light": true
+  },
+  {
+    "title": "Peso ‘mete reversa’ en el día después del aumento a la tasa de interés de la Fed",
+    "summary": "El peso mexicano se depreció 0.54% frente al dólar un día después de que la Fed subiera su tasa en 25 puntos base y proyectara al menos dos alzas más en 2027. El presidente de la Fed, Kevin Warsh, calificó la inflación como una de las cargas más regresivas.",
+    "link": "https://www.elfinanciero.com.mx/mercados/2026/12/10/peso-dolar-tipo-de-cambio-hoy-10-de-diciembre-de-2026/",
+    "source": "El Financiero",
+    "published": "2026-12-10T15:52:22+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 72,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Big US Bank Stocks Head for Bear Market as Fed Hikes Loom",
+    "summary": "Shares of large US lenders are poised to enter a bear market after inflation data reinforced expectations for more Fed rate hikes and tighter financial conditions.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/big-us-bank-stocks-on-track-for-bear-market-after-cpi-fed-hike",
+    "source": "Bloomberg",
+    "published": "2026-12-10T15:39:03+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 74,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "China may have found a new way to steal American AI",
+    "summary": "Providers of AI training data are under fire for their work with Chinese customers, potentially a new route for China to obtain American AI know-how.",
+    "link": "https://www.economist.com/business/2026/12/10/china-may-have-found-a-new-way-to-steal-american-ai",
+    "source": "The Economist",
+    "published": "2026-12-10T14:07:35+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 64,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "The danger of giving your boss feedback",
+    "summary": "Many managers claim to welcome constructive criticism — until they actually get it. The column examines the risks of giving your boss feedback.",
+    "link": "https://www.economist.com/business/2026/12/10/the-danger-of-giving-your-boss-feedback",
+    "source": "The Economist",
+    "published": "2026-12-10T14:07:35+00:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 64,
+    "language": "en",
+    "light": true
+  },
+  {
     "title": "UK Proposes Framework for Global Guardrails on AI Development",
     "summary": "The UK body advising on AI threats urged AI labs to standardize how they report the speed of capability progress. It also wants labs to name the individuals responsible for managing risks, as a framework for global guardrails.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-10/uk-proposes-framework-for-global-guardrails-on-ai-development",
@@ -20,6 +229,17 @@
     "relevance_score": 62,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Mastercard procesa 40% de sus transacciones en México desde su cámara de compensación",
+    "summary": "A cuatro años de operar en México, la cámara de compensación de Mastercard procesa ya el 40% de las transacciones con tarjetas de la marca en el país. Sus directivos la presentan como pieza central para modernizar el ecosistema de pagos nacional.",
+    "link": "https://www.eleconomista.com.mx/empresas/mastercard-procesa-40-transacciones-mexico-camara-compensacion-20261210-848346.html",
+    "source": "El Economista",
+    "published": "2026-12-10T11:49:20-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 76,
+    "language": "es",
+    "light": false
   },
   {
     "title": "ECB Expands Bank AI Probe as Worry Over Unseen Risks Grows",
@@ -55,6 +275,17 @@
     "light": true
   },
   {
+    "title": "¿Cómo prepararse para los pagos electrónicos que exige la Ley de Economía Digital?",
+    "summary": "La Ley de Economía Digital impulsa la transición de pagos en efectivo a electrónicos en México, incluso en gasolineras. El artículo ofrece orientación práctica a consumidores para prepararse a los nuevos requisitos.",
+    "link": "https://www.eleconomista.com.mx/finanzaspersonales/prepararse-pagos-electronicos-exige-ley-economia-digital-20261210-847983.html",
+    "source": "El Economista",
+    "published": "2026-12-10T10:55:00-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 68,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Nestle Says Hackers Stole Employee, Consumer Data in Cyberattack",
     "summary": "Nestlé told staff hackers gained unauthorized access to company data, including information on employees, consumers and business partners. It is temporarily restricting access to some internal reporting and planning tools.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-10/nestle-tells-staff-that-hackers-have-stolen-some-of-their-data",
@@ -63,6 +294,28 @@
     "category": "Regulation / Governance / Risk",
     "relevance_score": 60,
     "language": "en",
+    "light": true
+  },
+  {
+    "title": "War or no war, Abu Dhabi wants to be the capital of capital",
+    "summary": "Abu Dhabi's annual financial gathering showcased the emirate's ambition to become the capital of global capital, war or no war.",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/10/war-or-no-war-abu-dhabi-wants-to-be-the-capital-of-capital",
+    "source": "The Economist",
+    "published": "2026-12-10T10:10:45+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Buscan regular precios de toda la cadena de salud privada",
+    "summary": "Tras la reforma a aseguradoras, el Gobierno buscará un acuerdo para regular precios en toda la cadena de servicios de salud privada. La nota amplía el alcance regulatorio más allá de las aseguradoras.",
+    "link": "https://www.reforma.com/buscan-regular-precios-de-toda-la-cadena-de-salud-privada/ar3330705",
+    "source": "Reforma",
+    "published": "2026-12-10T09:38:12-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 70,
+    "language": "es",
     "light": true
   },
   {
@@ -306,6 +559,17 @@
     "relevance_score": 88,
     "language": "es",
     "light": false
+  },
+  {
+    "title": "Nasdaq 100 Sinks 3% on AI Funding Fears, Fed Bets: Markets Wrap",
+    "summary": "The Nasdaq 100 sank 3% as worries about funding the AI buildout collided with expectations that the Fed will keep raising borrowing costs.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
+    "source": "Bloomberg",
+    "published": "2026-12-09T23:05:36+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 70,
+    "language": "en",
+    "light": true
   },
   {
     "title": "Nexans va por Viakable, de Xignux, por 4.4 millones de dólares",
@@ -5232,270 +5496,6 @@
     "published": "2026-12-01T06:38:04-06:00",
     "category": "Regulation / Governance / Risk",
     "relevance_score": 80,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Top UK Fund Goes Defensive on AI Risks After Beating Peers",
-    "summary": "A $2.2 billion UK equity fund that beat most peers this year is turning defensive for 2027. It is bracing for volatility driven by concerns over the heavy borrowing behind the AI buildout.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-01/top-uk-fund-goes-defensive-on-ai-risks-after-beating-peers",
-    "source": "Bloomberg",
-    "published": "2026-12-01T06:15:00+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Why Deutsche Bank’s CEO should not rest easy",
-    "summary": "The FT argues that despite progress under Christian Sewing, recent revelations point to a toxic legacy at Deutsche Bank. New risks are also emerging for the lender.",
-    "link": "https://www.ft.com/content/d589477c-7108-4827-a6c6-91307e700f79?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-01T05:00:28+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "World’s biggest miners suffer $500bn hit as AI boom fades",
-    "summary": "The MSCI metals and mining index has fallen more than a quarter since its August peak, a roughly $500bn hit to the world's biggest miners. The FT links the slide to a fading AI boom.",
-    "link": "https://www.ft.com/content/88753f9b-75e1-4c0f-8950-257f9863c194?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-01T05:00:28+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "How AI became the biggest threat to global finance",
-    "summary": "The FT examines how AI could trigger bank runs, market meltdowns and major security breaches, making it arguably the biggest threat to global finance. The piece asks whether regulators need to do more to contain the risks.",
-    "link": "https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-01T05:00:22+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 88,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "OpenAI investor doubts grow over valuation and cash needs",
-    "summary": "OpenAI has struggled to complete a funding round even after scaling back its price tag and fundraising target. Investor doubts are growing over the ChatGPT maker's valuation and cash needs.",
-    "link": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-01T05:00:22+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 80,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Cinven tried to blacklist Gibson Dunn during $2.2bn debt deal",
-    "summary": "Cinven tried to block lenders from working with law firm Gibson Dunn during a $2.2bn debt deal. The move is part of an industry-wide effort by PE sponsors to impose exacting terms on creditors.",
-    "link": "https://www.ft.com/content/f0b8467c-47e3-4588-8d39-3fbba65eb477?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-01T05:00:22+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Walmart lleva inteligencia artificial y experiencias interactivas a sus nuevas tiendas en México",
-    "summary": "Walmart incorpora inteligencia artificial y experiencias interactivas en sus nuevas tiendas en México. Es un ejemplo de adopción empresarial de IA en el retail mexicano.",
-    "link": "https://expansion.mx/empresas/2026/11/30/walmart-tiendas-inteligencia-artificial-mexico",
-    "source": "Expansión",
-    "published": "2026-12-01T03:57:29+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Anthropic Delays AI Model, Renews Calls for Safeguards",
-    "summary": "Anthropic CEO Dario Amodei said the company has delayed the release of a new AI model. He also argued the US government should be empowered to temporarily halt development of advanced AI systems for safety reasons.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-01/anthropic-delays-ai-model-renews-calls-for-safeguards-video",
-    "source": "Bloomberg",
-    "published": "2026-12-01T03:42:33+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 87,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Canada Took Government Web Service Offline After AI Cyber Breach",
-    "summary": "Canada took a government web service offline and warned others could follow while tackling a cybersecurity breach it says was carried out with AI-enabled tools. The case adds to evidence of AI being used in offensive cyber operations.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-01/canada-took-government-web-service-offline-after-ai-cyber-breach",
-    "source": "Bloomberg",
-    "published": "2026-12-01T03:23:26+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 76,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "The Lodge House / MM++ architects",
-    "summary": "The Lodge House by MM++ blends brutalist architecture with natural surroundings in a villa built around relaxation. A flexible, operable wooden-slat facade reduces heat gain and filters harsh sunlight.",
-    "link": "https://www.archdaily.com/1189408/the-lodge-house-mm-plus-plus-architects",
-    "source": "ArchDaily",
-    "published": "2026-12-01T03:00:00+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 60,
-    "language": "en",
-    "light": false
-  },
-  {
-    "title": "Impuesto predial: valor catastral vs. comercial",
-    "summary": "México recauda apenas 0.25% del PIB por impuesto predial, frente a ~0.95% en la OCDE. El texto discute el debate entre valor catastral y valor comercial como base del impuesto y su potencial recaudatorio.",
-    "link": "https://www.eleconomista.com.mx/opinion/impuesto-predial-valor-catastral-vs-comercial-20261201-846678.html",
-    "source": "El Economista",
-    "published": "2026-12-01T01:31:21-06:00",
-    "category": "Real Estate & Foreign Buyers",
-    "relevance_score": 70,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "AI hacking is pushing up costs for companies, warns Bain Capital boss",
-    "summary": "Bain Capital managing partner David Gross warns AI-enabled hacking is pushing up costs for companies. He also says the technology has expanded the pool of potential buyout targets for private equity firms.",
-    "link": "https://www.ft.com/content/b7d51eaa-f297-4199-a68c-03ac1b1d112e?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-01T01:19:41+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 78,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Ingresos de México se contraen a octubre golpeados por caída en petróleo e ISR",
-    "summary": "Los ingresos presupuestarios de México se contrajeron entre enero y octubre de 2026, a MXN$6.9 billones, por menores ingresos petroleros y menor recaudación de ISR. El deterioro presiona las finanzas públicas a dos meses del cierre del año.",
-    "link": "https://www.bloomberglinea.com/latinoamerica/mexico/ingresos-de-mexico-se-contraen-a-octubre-golpeados-por-caida-en-petroleo-e-isr/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-01T01:04:40+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Exportaciones de computadoras rebasan ya a las automotrices",
-    "summary": "Las exportaciones mexicanas de equipo de cómputo crecieron 207% anual de enero a septiembre de 2026, hasta 163,389 millones de dólares, según Banxico. Ya superan a las automotrices y explican 75.48% del crecimiento de las exportaciones totales.",
-    "link": "https://www.eleconomista.com.mx/empresas/exportaciones-computadoras-rebasan-automotrices-20261201-846668.html",
-    "source": "El Economista",
-    "published": "2026-12-01T00:52:54-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 68,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "El Congreso podría incrementar el costo de los seguros de gastos médicos",
-    "summary": "Los coordinadores de los seis grupos parlamentarios firmaron una iniciativa para reformar cinco leyes en materia de seguros de gastos médicos mayores. El Economista advierte que los cambios podrían elevar el costo de las pólizas.",
-    "link": "https://www.eleconomista.com.mx/opinion/congreso-incrementar-costo-seguros-gastos-medicos-20261201-846666.html",
-    "source": "El Economista",
-    "published": "2026-12-01T00:46:41-06:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 63,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Gobierno contiene gasto en medio del aumento del déficit fiscal y deuda",
-    "summary": "El gobierno contuvo el gasto público en los primeros 10 meses del año, con un ejercicio de 7.93 billones de pesos, según el Informe de Finanzas Públicas de la SHCP. La contención ocurre en medio de un aumento del déficit fiscal y de la deuda.",
-    "link": "https://www.eleconomista.com.mx/economia/gobierno-contiene-gasto-medio-aumento-deficit-fiscal-deuda-20261130-846658.html",
-    "source": "El Economista",
-    "published": "2026-11-30T23:56:36-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Anthropic Finds Cryptography Flaws, Says No Immediate Threat",
-    "summary": "Anthropic said its Claude AI system found flaws in some advanced encryption standards. The company noted none of the weaknesses identified so far pose an imminent threat to today's computer systems, though the FT reports cryptographers have raised security concerns.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems",
-    "source": "Bloomberg",
-    "published": "2026-11-30T23:54:36+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 86,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Ingresos cayeron 1.7% por menor recaudación de ISR",
-    "summary": "Los ingresos presupuestarios de México cayeron 1.7% entre enero y octubre por menor recaudación de ISR y menores ingresos petroleros, según la SHCP. La debilidad sigue presionando las finanzas públicas a dos meses del cierre de 2026.",
-    "link": "https://www.eleconomista.com.mx/economia/ingresos-cayeron-1-7-menor-recaudacion-isr-20261130-846657.html",
-    "source": "El Economista",
-    "published": "2026-11-30T23:52:57-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Moody’s Sees $1 Trillion AI Spending Boom Raising Lender Risks",
-    "summary": "Moody's expects the five biggest US hyperscalers plus CoreWeave to spend more than $1 trillion in 2027. The ratings agency warns this increases their reliance on debt and raises risks for lenders financing the AI boom.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-30/moody-s-sees-1-trillion-ai-spending-boom-raising-lender-risks",
-    "source": "Bloomberg",
-    "published": "2026-11-30T23:52:42+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 80,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Apple Alleges OpenAI Stole 481 Secrets, Calls Out Hardware Chief",
-    "summary": "Apple has identified at least 481 trade secrets it alleges were stolen in a talent raid by OpenAI. Apple says OpenAI's hardware chief played a key role in the alleged theft.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg",
-    "source": "Bloomberg",
-    "published": "2026-11-30T23:40:57+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Portabilidad de pólizas y libre elección de proveedores prende focos rojos: AMIS",
-    "summary": "La AMIS encendió focos rojos ante la reforma integral de seguros de gastos médicos mayores que se discutirá en la Cámara de Diputados. Le preocupan en particular la portabilidad de pólizas entre aseguradoras y la libre elección de proveedores médicos.",
-    "link": "https://www.eleconomista.com.mx/sectorfinanciero/portabilidad-polizas-libre-eleccion-proveedores-prende-focos-rojos-amis-20261130-846651.html",
-    "source": "El Economista",
-    "published": "2026-11-30T23:19:28-06:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 70,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Goldman Sachs elevó a 1.9% su pronóstico de crecimiento de México para el 2026",
-    "summary": "Goldman Sachs elevó a 1.9% su pronóstico de crecimiento promedio de México para 2026 y prevé alrededor de 2% en 2027. La estimación depende de la resiliencia de Estados Unidos y su impacto favorable en las exportaciones mexicanas.",
-    "link": "https://www.eleconomista.com.mx/economia/goldman-sachs-elevo-1-9-pronostico-crecimiento-mexico-20261130-846650.html",
-    "source": "El Economista",
-    "published": "2026-11-30T23:16:12-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 72,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Disminución de comisiones de las afores en el 2027 ahorrará 6,000 millones de pesos a trabajadores: Consar",
-    "summary": "La Consar informó que las comisiones de las afores bajarán de 0.54% en 2026 a 0.53% en 2027. El regulador estima que la reducción ahorrará alrededor de 6,000 millones de pesos a los trabajadores.",
-    "link": "https://www.eleconomista.com.mx/sectorfinanciero/disminucion-comisiones-afores-2027-ahorrara-6-000-millones-pesos-trabajadores-consar-20261130-846649.html",
-    "source": "El Economista",
-    "published": "2026-11-30T23:14:09-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 72,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Wall Street rebota con Anthropic y Nvidia, pero cierra noviembre en rojo",
-    "summary": "Wall Street repuntó el último día de noviembre impulsado por Anthropic y Nvidia, aunque el mes cerró en terreno negativo.",
-    "link": "https://expansion.mx/mercados/2026/11/30/wall-street-rebota-con-anthropic-y-nvidia-pero-cierra-noviembre-en-rojo",
-    "source": "Expansión",
-    "published": "2026-11-30T23:13:22+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 66,
     "language": "es",
     "light": false
   }
