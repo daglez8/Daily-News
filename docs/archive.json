@@ -1,5 +1,181 @@
 [
   {
+    "title": "TSMC’s Revenue Jumps 64% in Sign of Strong AI Demand Momentum",
+    "summary": "TSMC reported a 64% jump in November sales on robust demand for AI computing power, a sign AI demand momentum remains strong.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/tsmc-s-revenue-jumps-64-in-sign-of-strong-ai-demand-momentum",
+    "source": "Bloomberg",
+    "published": "2026-12-10T05:40:40+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Why AI Investment Case Still Looks Fragile Despite OpenAI, Anthropic Valuations",
+    "summary": "AI capabilities are clearly advancing, but it remains unclear whether the vast sums poured into the technology will pay off. Bloomberg argues the investment case looks fragile despite lofty OpenAI and Anthropic valuations.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/why-ai-investment-case-still-looks-fragile-despite-openai-anthropic-valuations",
+    "source": "Bloomberg",
+    "published": "2026-12-10T05:30:29+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 74,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
+    "summary": "Nvidia disclosed in its delayed 10-Q that it was subpoenaed over Megaspeed. The chipmaker missed its filing deadline after flagging material weaknesses following revelations about its CEO.",
+    "link": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-10T05:27:33+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 70,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "EU to ensure nobody gets fired by an AI agent",
+    "summary": "EU employment commissioner Roxana Mînzatu says companies should not delegate HR processes to artificial intelligence without human oversight. Brussels aims to ensure no worker is fired by an AI agent.",
+    "link": "https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-10T05:00:11+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 82,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Baja afluencia en Tulum: Llaman a buscar nuevas fuentes de actividad económica",
+    "summary": "La ocupación hotelera en Tulum promedió 63.7% entre enero y julio de 2026, nueve puntos menos que un año antes, y el aeropuerto perdió cerca de un tercio de sus pasajeros. Autoridades llaman a buscar nuevas fuentes de actividad económica.",
+    "link": "https://www.elfinanciero.com.mx/estados/2026/12/09/baja-afluencia-en-tulum-llaman-a-buscar-nuevas-fuentes-de-actividad-economica/",
+    "source": "El Financiero",
+    "published": "2026-12-10T04:43:39+00:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 70,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "AI Debt Boom Raises Risk of Financial Contagion, Fitch Warns",
+    "summary": "Fitch Ratings warns that the rapid expansion of debt financing for AI infrastructure raises the risk of losses spreading across financial markets. Increasingly complex funding arrangements are exposing more creditors to a potential downturn.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/ai-debt-boom-raises-risk-of-financial-contagion-fitch-warns",
+    "source": "Bloomberg",
+    "published": "2026-12-10T02:42:18+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 80,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Democrats Plan New Committee to Focus on AI Industry Guardrails",
+    "summary": "Congressional Democrats plan a special joint committee on artificial intelligence as the technology advances rapidly. The effort responds to unease among Americans and AI companies alike about guardrails.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/democrats-plan-new-committee-to-focus-on-ai-industry-guardrails",
+    "source": "Bloomberg",
+    "published": "2026-12-10T02:36:33+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 70,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Cyberattacks Disrupt 17 State Unemployment Portals, AP Says",
+    "summary": "Cyberattacks disrupted at least 17 US state unemployment systems, according to the AP. The attacks led to a spike in insurance claims filed in the names of dead people.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/cyberattacks-disrupt-17-state-unemployment-portals-ap-says",
+    "source": "Bloomberg",
+    "published": "2026-12-10T01:59:37+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 64,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "“En una semana, aseguradoras doblaron a Morena”",
+    "summary": "PAN, PRI y MC rechazaron en el Senado los cambios de Morena a la minuta de reforma en materia de seguros, aprobada por unanimidad en Diputados. La oposición acusa que las aseguradoras doblaron a Morena en una semana.",
+    "link": "https://www.eleconomista.com.mx/sectorfinanciero/semana-aseguradoras-doblaron-morena-20261210-848281.html",
+    "source": "El Economista",
+    "published": "2026-12-10T00:51:18-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 64,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Renta variable extranjera, la inversión que más plusvalías le ha dado a las afores en el 2026",
+    "summary": "La renta variable extranjera generó a las afores plusvalías por 321,774 millones de pesos de enero a septiembre de 2026, según la Consar. Fue el tipo de inversión con mejor desempeño en el año.",
+    "link": "https://www.eleconomista.com.mx/sectorfinanciero/renta-variable-extranjera-inversion-plusvalias-le-dado-afores-20261209-848271.html",
+    "source": "El Economista",
+    "published": "2026-12-09T23:53:32-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 66,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Nscale Pauses Work on Anthropic Data Hub After Cash Crunch",
+    "summary": "Nscale is pausing construction of a key West Virginia data center that will support Anthropic, amid a deepening cash crunch. The move highlights financing strain among once high-flying AI infrastructure providers.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
+    "source": "Bloomberg",
+    "published": "2026-12-09T23:29:02+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 76,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Senado regresa a la Cámara de Diputados reforma a seguros en medio de críticas",
+    "summary": "El Senado aprobó con cambios (80 votos a favor, 34 en contra) la reforma a seguros de gastos médicos mayores y la devolvió a la Cámara de Diputados. Críticos señalan que quedó \"descafeinada\" y dudan que proteja realmente a los usuarios.",
+    "link": "https://www.eleconomista.com.mx/sectorfinanciero/senado-regresa-camara-diputados-reforma-seguros-medio-criticas-20261209-848270.html",
+    "source": "El Economista",
+    "published": "2026-12-09T23:28:24-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 74,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "“2026 ha sido bueno para la BMV, pudo haber sido mejor”",
+    "summary": "Marcos Martínez Gavica, presidente del Grupo BMV, dijo que 2026 fue un buen año para la Bolsa, con crecimiento en todas sus áreas de negocio y récords en varias operaciones. Reconoció, sin embargo, una respuesta menor a la esperada a la nueva Ley del Mercado de Valores.",
+    "link": "https://www.eleconomista.com.mx/mercados/2026-sido-bueno-bmv-pudo-haber-sido-mejor-20261209-848269.html",
+    "source": "El Economista",
+    "published": "2026-12-09T23:26:15-06:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 74,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Proceso desinflacionario retornará en 2027, afirma gobernadora de Banxico tras repunte de precios en noviembre",
+    "summary": "La gobernadora de Banxico, Victoria Rodríguez Ceja, afirmó que el repunte de la inflación en noviembre (3.88%) es temporal y que la postura monetaria actual es adecuada para retomar la desinflación en 2027. Lo dijo al presentar el Reporte de Estabilidad Financiera de diciembre.",
+    "link": "https://www.bloomberglinea.com/latinoamerica/mexico/proceso-desinflacionario-retornara-en-2027-afirma-gobernadora-de-banxico-tras-repunte-de-precios-en-noviembre/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-09T23:09:27+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 88,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Fed defies Trump with interest rate rise and ‘hawkish’ projections",
+    "summary": "The Federal Reserve raised interest rates for the second time in 2026, defying President Trump's demands for deep cuts. Its projections were read as hawkish, signaling further tightening.",
+    "link": "https://www.ft.com/content/15c39cff-b87a-4f08-8e9f-67baf2901f96?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-09T21:48:49+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 72,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Dólar en México repunta tras alza de tasas de la Fed y expectativas de más aumentos en 2027",
+    "summary": "El dólar repuntó frente al peso luego de que la Fed subiera su tasa 25 puntos base y anticipara dos alzas más en 2027. Las presiones inflacionarias persistentes en EU respaldan la postura restrictiva.",
+    "link": "https://www.bloomberglinea.com/mercados/dolar-en-mexico-repunta-tras-alza-de-tasas-de-la-fed-y-expectativas-de-mas-aumentos-en-2027/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-09T19:30:28+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 70,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Fed le da ‘carbón’ al peso y desobedece a Trump: Sube tasa de interés este 9 de diciembre",
     "summary": "La Fed subió por unanimidad su tasa de referencia en 25 puntos base, a un rango de 4 a 4.25%, en línea con lo esperado y pese a la presión de Trump para recortar. La decisión presiona al peso mexicano y al diferencial de tasas que vigila Banxico.",
     "link": "https://www.elfinanciero.com.mx/economia/2026/12/09/tasa-de-la-fed-en-cuanto-quedo-hoy-9-de-diciembre/",
@@ -30,6 +206,17 @@
     "category": "Mortgage / Housing Finance",
     "relevance_score": 74,
     "language": "en",
+    "light": true
+  },
+  {
+    "title": "Deja S&P nota de México en BBB; advierte riesgos de finanzas",
+    "summary": "S&P confirmó la calificación soberana de México en BBB, pero mantuvo la perspectiva negativa. La agencia advirtió sobre la debilidad de las finanzas públicas.",
+    "link": "https://www.reforma.com/deja-s-p-nota-de-mexico-en-bbb-advierte-riesgos-de-finanzas/ar3330388",
+    "source": "Reforma",
+    "published": "2026-12-09T18:43:52-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 78,
+    "language": "es",
     "light": true
   },
   {
@@ -99,6 +286,17 @@
     "light": false
   },
   {
+    "title": "Lo más buscado en Google en Argentina en 2026: Claude y Gemini crecieron más que Messi, detrás del Mundial",
+    "summary": "Claude, de Anthropic, y Gemini, de Google, estuvieron entre los términos de mayor crecimiento en búsquedas de Google Argentina en 2026. El ranking mide crecimiento de interés, no volumen total.",
+    "link": "https://www.bloomberglinea.com/latinoamerica/argentina/lo-mas-buscado-en-google-en-argentina-en-2026-claude-y-gemini-crecieron-mas-que-messi-detras-del-mundial/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-09T16:31:52+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Venture Investor Warns of ‘Some Truly Catastrophic Losses’ in AI",
     "summary": "An early-stage AI investor warns venture capitalists face 'truly catastrophic losses' on some AI bets. Big tech firms can copy and outspend even the most successful startups.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-09/startup-investor-warns-of-truly-catastrophic-losses-in-ai",
@@ -119,6 +317,17 @@
     "relevance_score": 72,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Casa Black / Garton Group Architecture",
+    "summary": "Casa Black, by Garton Group Architecture, is a private residence in Playa Grande on Costa Rica's Pacific coast shaped by the tropical dry forest. Spaces unfold in a carefully paced sequence to balance connection to nature with privacy and retreat.",
+    "link": "https://www.archdaily.com/1189849/casa-black-garton-group-architecture",
+    "source": "ArchDaily",
+    "published": "2026-12-09T15:00:00+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 63,
+    "language": "en",
+    "light": false
   },
   {
     "title": "Crisis de Nvidia está lejos de terminar: JPMorgan anticipa meses de presión y matiza paralelo con Enron",
@@ -5289,214 +5498,5 @@
     "relevance_score": 64,
     "language": "en",
     "light": true
-  },
-  {
-    "title": "AI Debt Boom Has Upended Credit’s Playbook for Market Stress",
-    "summary": "This year's flood of AI-related debt issuance is upending the credit playbook of moving to safer bonds in volatile markets. Vanguard's Joyce Huang discusses the bond market as traders look for clues on the Fed's rate path.",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-30/ai-debt-boom-upends-credit-s-playbook-for-market-stress-video",
-    "source": "Bloomberg",
-    "published": "2026-11-30T16:00:19+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 70,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "AI’s Next Winners Will Come From Adoption: Qiu",
-    "summary": "AllianceBernstein's Lei Qiu says AI's next winners will emerge as adoption broadens across businesses and consumers. \"This is the fastest pace of adoption of any technology that we have ever seen,\" Qiu said.",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-30/ai-s-next-winners-will-come-from-adoption-qiu-video",
-    "source": "Bloomberg",
-    "published": "2026-11-30T15:57:17+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "De Colombia a Venezuela: las apuestas de Morgan Stanley por la deuda de América Latina en 2027",
-    "summary": "Morgan Stanley coloca los bonos de Colombia, Guatemala, México y Chile entre sus favoritos de deuda latinoamericana para 2027, y ve oportunidades en Argentina y Venezuela. El banco adopta una postura más selectiva ante el limitado margen de compresión de primas de riesgo y es desfavorable hacia Perú y Costa Rica.",
-    "link": "https://www.bloomberglinea.com/mercados/de-colombia-a-venezuela-las-apuestas-de-morgan-stanley-por-la-deuda-de-america-latina-en-2027/",
-    "source": "Bloomberg Línea",
-    "published": "2026-11-30T15:35:13+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "CoreWeave Launches $4.3 Billion Chip Loan for Meta",
-    "summary": "Morgan Stanley and MUFG began syndicating a $4.3 billion loan tied to Meta for junk-rated CoreWeave. The structure lets CoreWeave raise cash while avoiding the high yields investors demand on its debt.",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-30/coreweave-launches-4-3-billion-chip-loan-for-meta-video",
-    "source": "Bloomberg",
-    "published": "2026-11-30T15:20:52+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Amodei Endorses Burnham’s Push for Global AI Safety Deal",
-    "summary": "Anthropic CEO Dario Amodei endorsed UK Prime Minister Andy Burnham's push for global guardrails on artificial intelligence. Amodei said that \"no company or country can do this alone.\"",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-30/burnham-seeks-urgent-global-guardrails-on-ai-after-cyber-attack",
-    "source": "Bloomberg",
-    "published": "2026-11-30T15:18:46+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 75,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Anthropic Delays AI Model, Urges Rules to Slow Development",
-    "summary": "Anthropic's CEO Dario Amodei said the company has delayed the release of a new AI model. He also called for the US government to be empowered to temporarily halt development of advanced AI systems for safety reasons.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development",
-    "source": "Bloomberg",
-    "published": "2026-11-30T15:09:19+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 86,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Ciprés de Agua House / Joaquín Soffia Vega Arquitectura / Joaquín Soffia Vega Arquitectura",
-    "summary": "Ciprés de Agua is a single-family home in Pichilemu, Chile, set on a forested site of steep slopes and gullies. The structure is elevated through careful ground prep to capture Pacific Ocean views.",
-    "link": "https://www.archdaily.com/1189469/cipres-de-agua-house-joaquin-soffia-vega-arquitectura-joaquin-soffia-vega-arquitectura",
-    "source": "ArchDaily",
-    "published": "2026-11-30T15:00:00+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 62,
-    "language": "en",
-    "light": false
-  },
-  {
-    "title": "Bartleby newsletter: Your best manager",
-    "summary": "The Economist's Bartleby columnist Andrew Palmer rounds up readers' emails about the best bosses they have had.",
-    "link": "https://www.economist.com/business/2026/11/30/bartleby-newsletter-your-best-manager",
-    "source": "The Economist",
-    "published": "2026-11-30T14:51:39+00:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 60,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Wall Street operará 23 horas al día: cómo funcionará y qué cambia para los inversionistas",
-    "summary": "Varias bolsas de Estados Unidos comenzarán a operar 23 horas al día a partir del 6 de diciembre, permitiendo negociar acciones durante la madrugada. Se mantendrán los horarios oficiales de apertura y cierre.",
-    "link": "https://www.bloomberglinea.com/mercados/wall-street-operara-23-horas-al-dia-como-funcionara-y-que-cambia-para-los-inversionistas/",
-    "source": "Bloomberg Línea",
-    "published": "2026-11-30T13:27:21+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Danesa CIP invertirá US$1.500 millones en dos proyectos de energía solar propuestos por el Gobierno de México",
-    "summary": "La gestora danesa Copenhagen Infrastructure Partners invertirá 1,500 millones de dólares en dos proyectos solares en Campeche propuestos por el gobierno de Claudia Sheinbaum. El anuncio se da mientras México busca atraer nueva inversión privada en energía.",
-    "link": "https://www.bloomberglinea.com/latinoamerica/mexico/danesa-cip-invertira-us1500-millones-en-dos-proyectos-de-energia-solar-propuestos-por-el-gobierno-de-mexico/",
-    "source": "Bloomberg Línea",
-    "published": "2026-11-30T13:08:06+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "CoreWeave Kicks Off Sale of $4.3 Billion Chip Loan Tied to Meta",
-    "summary": "Morgan Stanley and MUFG began syndicating a $4.3 billion loan tied to Meta for junk-rated CoreWeave. The structure lets CoreWeave raise cash while avoiding the high yields investors demand on its bonds.",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-30/coreweave-kicks-off-sale-of-4-3-billion-chip-loan-tied-to-meta",
-    "source": "Bloomberg",
-    "published": "2026-11-30T12:49:26+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Anthropic aplaza 6 semanas el entrenamiento de su próxima IA avanzada",
-    "summary": "Anthropic retrasó deliberadamente el desarrollo de su próximo modelo avanzado para comprobar durante más tiempo su seguridad, según su director ejecutivo, Dario Amodei. El aplazamiento busca proteger mejor los parámetros del modelo contra robos y mejorar su alineamiento con valores humanos.",
-    "link": "https://www.eleconomista.com.mx/tecnologia/anthropic-aplaza-6-semanas-entrenamiento-proxima-ia-avanzada-20261130-846544.html",
-    "source": "El Economista",
-    "published": "2026-11-30T12:25:10-06:00",
-    "category": "AI & Agents",
-    "relevance_score": 76,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "La inteligencia artificial y el privilegio de sentirnos indispensables",
-    "summary": "El autor cuestiona la idea de que las capacidades intelectuales humanas serán siempre insustituibles frente a la IA. Cita a la OIT: uno de cada cuatro trabajadores en el mundo tiene una ocupación con algún grado de exposición a la IA generativa.",
-    "link": "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/11/30/la-inteligencia-artificial-y-el-privilegio-de-sentirnos-indispensables/",
-    "source": "El Financiero",
-    "published": "2026-11-30T12:21:36+00:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Danesa CIP cierra acuerdo de financiación de 990 millones de dólares para proyecto solar en Campeche",
-    "summary": "Copenhagen Infrastructure Partners cerró un financiamiento de 990 millones de dólares para La Alegría Solar en Campeche, con BNP Paribas, JPMorgan, Natixis, Santander y Scotiabank. El proyecto combinará generación fotovoltaica con el mayor almacenamiento en baterías del país.",
-    "link": "https://www.eleconomista.com.mx/empresas/danesa-cip-cierra-acuerdo-financiacion-990-millones-dolares-proyecto-solar-campeche-20261130-846543.html",
-    "source": "El Economista",
-    "published": "2026-11-30T12:20:15-06:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Las diferentes \"razas\" de agentes de IA: dime cómo trabajas y te diré qué agente necesitas",
-    "summary": "Expansión analiza los distintos tipos de agentes de IA y cómo elegir el adecuado según la forma de trabajo de cada organización. Una guía para empresas que evalúan adoptar agentes.",
-    "link": "https://expansion.mx/opinion/2026/11/30/las-diferentes-razas-de-agentes-de-ia",
-    "source": "Expansión",
-    "published": "2026-11-30T12:02:12+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 72,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "¿Por qué hablamos de soberanía digital en las empresas?",
-    "summary": "Expansión explica por qué la soberanía digital se ha vuelto un tema en las empresas. Aborda el control sobre datos e infraestructura tecnológica en la estrategia corporativa.",
-    "link": "https://expansion.mx/opinion/2026/11/30/por-que-hablamos-de-soberania-digital-en-las-empresas",
-    "source": "Expansión",
-    "published": "2026-11-30T12:00:38+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Twin House / Leckie Studio Architecture + Design",
-    "summary": "Twin House pairs two cedar-clad gabled volumes beneath mature evergreens in North Vancouver, set on a cast-in-place concrete plinth. The restrained, balanced design is embedded in its forested setting.",
-    "link": "https://www.archdaily.com/1188948/twin-house-leckie-studio-architecture-plus-design",
-    "source": "ArchDaily",
-    "published": "2026-11-30T12:00:00+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 62,
-    "language": "en",
-    "light": false
-  },
-  {
-    "title": "IA y eficiencia: ¿por qué no toda fricción debe desaparecer?",
-    "summary": "Columna de Expansión sobre IA y eficiencia que plantea por qué no toda fricción en los procesos debería eliminarse. Reflexión sobre adopción de IA en las organizaciones.",
-    "link": "https://expansion.mx/opinion/2026/11/30/ia-y-eficiencia-por-que-no-toda-friccion-debe-desaparecer",
-    "source": "Expansión",
-    "published": "2026-11-30T11:57:02+00:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 63,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "AMIS respalda reforma a seguros de gastos médicos, pero advierte riesgos en la portabilidad de pólizas",
-    "summary": "La AMIS respaldó la reforma a los seguros de gastos médicos, aunque advirtió riesgos en la portabilidad de pólizas. La nota aborda la postura del sector asegurador frente a la iniciativa en discusión.",
-    "link": "https://expansion.mx/economia/2026/11/30/amis-respalda-reforma-a-seguros-de-gastos-medicos-pero-advierte-riesgos-en-la-portabilidad-de-polizas",
-    "source": "Expansión",
-    "published": "2026-11-30T11:55:15+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
   }
 ]
