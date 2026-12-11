@@ -1,5 +1,148 @@
 [
   {
+    "title": "AI Trade Now Favors Frontier Models, Polar Capital’s Evans Says",
+    "summary": "The manager of a $17.5 billion Polar Capital tech fund says the next phase of the AI trade will favor frontier model developers over chipmakers. He counts Anthropic and SpaceX among his holdings.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/ai-trade-now-favors-frontier-models-polar-capital-s-evans-says",
+    "source": "Bloomberg",
+    "published": "2026-12-11T12:31:27+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 73,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "AT1 Bond Investors Are Underpricing Risk of Skipped Repayments",
+    "summary": "A key metric for AT1 bonds, the riskiest bank debt, suggests investors are dismissing the risk of skipped call repayments. That leaves them the most exposed to losses in years.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/at1-bond-investors-are-underpricing-risk-of-skipped-repayments",
+    "source": "Bloomberg",
+    "published": "2026-12-11T11:31:41+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 68,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Dubái juntó más de 120 apps de gobierno en 7. ¿Cuántos sistemas sueltos tiene tu empresa?",
+    "summary": "Dubái consolidó más de 120 apps de gobierno en siete, con un enfoque pragmático de adopción de IA para hacer negocio. La columna contrasta esa ejecución con México y LATAM, donde empresas y gobiernos aún debaten si arrancar, y cuestiona cuántos sistemas sueltos tiene tu empresa.",
+    "link": "https://www.elfinanciero.com.mx/opinion/luis-g-y-g/2026/12/11/dubai-junto-mas-de-120-apps-de-gobierno-en-7-cuantos-sistemas-sueltos-tiene-tu-empresa/",
+    "source": "El Financiero",
+    "published": "2026-12-11T11:30:00+00:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 70,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "China Drafts AI Rules Barring Humanoid Robots From Forming Emotional Bonds",
+    "summary": "Beijing has drafted robot standards that would bar humanoid robots from forming emotional bonds with users. The aim is to keep people from becoming overly dependent on them.",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-11/china-drafts-ai-rules-barring-humanoid-robots-from-forming-emotional-bonds",
+    "source": "Bloomberg",
+    "published": "2026-12-11T11:28:01+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 65,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Anthropic (ANT) IPO Analyst Recommendations Due as AI Stock Fears Linger",
+    "summary": "Analysts at the banks that underwrote Anthropic's IPO will issue their first recommendations on Monday. It tests the investor enthusiasm behind the record debut, after the stock was briefly caught up in the AI selloff.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/anthropic-ant-ipo-analyst-recommendations-due-as-ai-stock-fears-linger",
+    "source": "Bloomberg",
+    "published": "2026-12-11T11:15:18+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 88,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "How AI Could Be Supercharging Global Cyberattacks",
+    "summary": "A wave of outages, cyberattacks and official warnings has raised concern that AI is fueling a security crisis of unprecedented scale for industry and governments. Bloomberg examines how AI may be supercharging global attacks.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-11/how-ai-could-be-supercharging-global-cyberattacks-video",
+    "source": "Bloomberg",
+    "published": "2026-12-11T10:58:53+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 75,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Fed to Hike Rates Three Times in 2027, Allianz CIO Says",
+    "summary": "Allianz CIO Ludovic Subran expects the Fed to hike rates three times in 2027 as inflation stays sticky, saying it won't rescue the AI trade. He also points to a priced-in deceleration of AI demand behind market turmoil.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-11/fed-to-hike-rates-three-times-in-2027-allianz-cio-says-video",
+    "source": "Bloomberg",
+    "published": "2026-12-11T10:21:57+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 68,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "SK’s Chey Says AI Agents and Humanoids Will Spur Memory Demand",
+    "summary": "SK Group chairman Chey Tae-won played down concerns about the sustainability of the AI-driven memory boom. He said AI agents and humanoid robots will unlock vast new sources of demand for memory chips.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/sk-s-chey-says-ai-agents-and-humanoids-will-spur-memory-demand",
+    "source": "Bloomberg",
+    "published": "2026-12-11T09:18:36+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 65,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Stocks Fall as AI Concerns Mount",
+    "summary": "Nasdaq 100 futures fell 1.2% after concerns over financing the AI buildout drove the index down more than 3% on Thursday.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-11/stocks-fall-as-ai-concerns-mount-video",
+    "source": "Bloomberg",
+    "published": "2026-12-11T08:42:07+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 64,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Quién es el CEO de Anthropic: datos y vida de Dario Amodei, la persona más influyente del 2026, según TIME",
+    "summary": "TIME eligió a Dario Amodei, cofundador y CEO de Anthropic, como la persona más influyente de 2026. El medio destacó que convirtió a Anthropic en la principal compañía de IA del mundo y en una de las startups más exitosas de la historia.",
+    "link": "https://www.bloomberglinea.com/estilo-de-vida/quien-es-el-ceo-de-anthropic-datos-y-vida-de-dario-amodei-la-persona-mas-influyente-del-2026-segun-time/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-11T08:12:10+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 70,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "ArchDaily's 100 Best Architectural Projects of 2026",
+    "summary": "ArchDaily selected its 100 best architectural projects of 2026 from more than 3,300 projects published during the year.",
+    "link": "https://www.archdaily.com/1190018/archdailys-100-best-architectural-projects-of-2026",
+    "source": "ArchDaily",
+    "published": "2026-12-11T07:30:00+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 60,
+    "language": "en",
+    "light": false
+  },
+  {
+    "title": "Anthropic eleva alerta por riesgos catastróficos de la IA y critica a líderes tecnológicos",
+    "summary": "Anthropic elevó su evaluación de riesgos catastróficos derivados de la investigación automatizada en IA. Su CEO criticó a líderes tecnológicos como Mark Zuckerberg y Jensen Huang por no entender la complejidad e imprevisibilidad de estos sistemas.",
+    "link": "https://www.eleconomista.com.mx/tecnologia/anthropic-eleva-alerta-riesgos-catastroficos-ia-critica-lideres-tecnologicos-20261211-848539.html",
+    "source": "El Economista",
+    "published": "2026-12-11T06:39:34-06:00",
+    "category": "AI & Agents",
+    "relevance_score": 86,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "El banco central de Nueva Zelanda cierra su web en medio de ola de ciberataques en la región",
+    "summary": "El banco central de Nueva Zelanda cerró temporalmente su sitio web para corregir vulnerabilidades recién detectadas, aunque su sistema de pagos y liquidación no se vio afectado. Ocurre tras una ola de ciberataques contra comercio minorista, banca y servicios en la región.",
+    "link": "https://www.eleconomista.com.mx/sectorfinanciero/banco-central-nueva-zelanda-cierra-web-medio-ola-ciberataques-region-20261211-848535.html",
+    "source": "El Economista",
+    "published": "2026-12-11T06:17:41-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 70,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Japan plots tax breaks to kick-start corporate consolidation",
     "summary": "Japan is planning tax breaks to spur corporate consolidation, deferring most charges on disposal gains if the proceeds are used for acquisitions.",
     "link": "https://www.ft.com/content/26cd8f63-df47-4e14-81ea-c8e979149bd9?syn-25a6b1a6=1",
@@ -19,6 +162,28 @@
     "category": "Regulation / Governance / Risk",
     "relevance_score": 68,
     "language": "en",
+    "light": true
+  },
+  {
+    "title": "Majority of proposed data centres in Texas do not have customers",
+    "summary": "Texas' grid operator revealed that most proposed data centres in the state have no customers lined up. That casts doubt on the financial viability of projects at the heart of the AI boom.",
+    "link": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-11T05:01:59+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 66,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Apunta ahora Morena a bancos, aerolíneas...",
+    "summary": "En el último día de sesiones, Morena y sus aliados aprobaron la reforma a aseguradoras y advirtieron que sus siguientes objetivos serán las aerolíneas y las instituciones bancarias.",
+    "link": "https://www.reforma.com/apunta-ahora-morena-a-bancos-aerolineas/ar3331389",
+    "source": "Reforma",
+    "published": "2026-12-11T05:01:18-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 78,
+    "language": "es",
     "light": true
   },
   {
@@ -220,6 +385,17 @@
     "light": true
   },
   {
+    "title": "Seguros de gastos médicos seguirán caros a pesar de la reforma, dicen agentes del sector",
+    "summary": "Agentes del sector asegurador advierten que los seguros de gastos médicos seguirán siendo caros pese a la reforma aprobada.",
+    "link": "https://expansion.mx/economia/2026/12/10/seguros-de-gastos-medicos-seguiran-caros-a-pesar-de-la-reforma-dice-la-amasfac",
+    "source": "Expansión",
+    "published": "2026-12-10T21:37:46+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 64,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Nvidia proposes renting its chips to foreign customers to limit smuggling",
     "summary": "Nvidia CEO Jensen Huang told Congress the company could rent its chips to foreign customers, a business-model change he says would have avoided its smuggling issues.",
     "link": "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1",
@@ -229,6 +405,17 @@
     "relevance_score": 64,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Empresas esperan excepciones y detalles del SAT para tope a deducciones antes de que termine 2026",
+    "summary": "Las empresas esperan que el SAT publique excepciones y detalles sobre el nuevo tope a deducciones antes de que termine 2026.",
+    "link": "https://expansion.mx/economia/2026/12/10/tope-deducciones-isr-2027-reglas-miscelaneas",
+    "source": "Expansión",
+    "published": "2026-12-10T19:19:03+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 65,
+    "language": "es",
+    "light": false
   },
   {
     "title": "CEO de Anthropic, ‘Persona del Año’ 2026: ¿De cuánto es la fortuna de Dario Amodei que amasó con la IA?",
@@ -414,6 +601,17 @@
     "published": "2026-12-10T15:52:22+00:00",
     "category": "Financial Services Mexico",
     "relevance_score": 72,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "El peso se recupera y Wall Street cae ante la Fed y los temores por la IA",
+    "summary": "El peso se recuperó mientras Wall Street cayó ante la postura de la Fed y los temores en torno a la inteligencia artificial.",
+    "link": "https://expansion.mx/mercados/2026/12/10/tipo-cambio-hoy-wall-street-cae-ante-fed-temores-ia",
+    "source": "Expansión",
+    "published": "2026-12-10T15:47:10+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 66,
     "language": "es",
     "light": false
   },
@@ -854,6 +1052,17 @@
     "published": "2026-12-09T21:48:49+00:00",
     "category": "Capital Markets & M&A",
     "relevance_score": 72,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "America needs more Buffett, less bitcoin",
+    "summary": "The Economist makes the case for financial paternalism, arguing America needs more Buffett-style long-term investing and less bitcoin speculation.",
+    "link": "https://www.economist.com/business/2026/12/09/america-needs-more-buffett-less-bitcoin",
+    "source": "The Economist",
+    "published": "2026-12-09T21:21:12+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 62,
     "language": "en",
     "light": true
   },
@@ -5287,215 +5496,6 @@
     "published": "2026-12-01T23:23:31+00:00",
     "category": "AI & Agents",
     "relevance_score": 80,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Utilidades de seguros de gastos médicos cayeron 52.3%",
-    "summary": "Las utilidades de los seguros de gastos médicos cayeron 52.3% anual en el tercer trimestre, según la CNSF, presionadas por la inflación médica y cambios fiscales. En el ramo de accidentes y enfermedades las utilidades sumaron 5,400 millones de pesos, 40.4% menos.",
-    "link": "https://www.eleconomista.com.mx/sectorfinanciero/utilidades-seguros-gastos-medicos-cayeron-52-20261201-846849.html",
-    "source": "El Economista",
-    "published": "2026-12-01T23:21:47-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Mercado Pago obtuvo la licencia del BCRA y podrá operar como banco en Argentina",
-    "summary": "Mercado Pago obtuvo la aprobación del Banco Central de la República Argentina para operar como banco digital en el país. El anuncio lo hizo Juan Martín De la Serna, presidente de MercadoLibre en Argentina; es una señal más del avance de las fintech de la región hacia licencias bancarias plenas.",
-    "link": "https://www.bloomberglinea.com/latinoamerica/argentina/mercado-pago-obtuvo-la-licencia-del-bcra-y-podra-operar-como-banco-en-argentina/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-01T23:19:56+00:00",
-    "category": "HIR / Creditaria Competitive Intel",
-    "relevance_score": 82,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Five Signs a Bubble Is Ready to Burst",
-    "summary": "Bloomberg Opinion's John Authers lays out five factors that would signal the AI bubble is about to burst. A useful checklist as AI valuations wobble.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-01/opinion-five-signs-a-bubble-is-ready-to-burst-video",
-    "source": "Bloomberg",
-    "published": "2026-12-01T22:16:14+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 65,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "BlackRock turns bullish on US stocks following tech sell-off",
-    "summary": "BlackRock has turned bullish on US stocks after downgrading its view in October. It now argues broader AI adoption has boosted the market's appeal following the tech sell-off.",
-    "link": "https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-01T22:06:28+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 68,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Fernando Chico Pardo nombra a sus hijos vicepresidentes del Consejo Administración de Banamex",
-    "summary": "Fernando Chico Pardo nombró a sus hijos vicepresidentes del Consejo de Administración de Banamex. El movimiento marca la configuración del gobierno corporativo del banco bajo su nuevo accionista de control.",
-    "link": "https://expansion.mx/economia/2026/12/01/fernando-chico-pardo-nombra-a-sus-hijos-vicepresidentes-del-consejo-administracion-de-banamex",
-    "source": "Expansión",
-    "published": "2026-12-01T21:46:09+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 80,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Traders Place Big Options Bet on Fed Cuts as Soon as 2027",
-    "summary": "A massive options position is building that would pay off if the Fed pivots to rate cuts within a year. This comes even as traders lock in expectations for hikes in the coming months.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-01/traders-place-big-options-bet-on-fed-cuts-as-soon-as-late-2027",
-    "source": "Bloomberg",
-    "published": "2026-12-01T21:45:25+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 61,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Here's What Meta's New Charm Device Can and Can't Do",
-    "summary": "Meta launched the $299 Muse Charm, a dedicated AI-agent device meant to take over some tasks people do on their iPhones. Bloomberg's Mark Gurman tested it ahead of its Tuesday release and reports on what it can and can't do.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-01/here-s-what-meta-s-new-charm-device-can-and-can-t-do-video",
-    "source": "Bloomberg",
-    "published": "2026-12-01T21:38:42+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 75,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Youngsters are AI-proofing their future careers",
-    "summary": "Young people are already changing what they study to protect their careers from AI, even before the technology meaningfully disrupts the jobs market. The Economist looks at how students are shifting skills in anticipation.",
-    "link": "https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
-    "source": "The Economist",
-    "published": "2026-12-01T19:47:54+00:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 74,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Vanguard’s Davis Says Buy Government Bonds as Hedge Against AI",
-    "summary": "Vanguard chief economist Joseph Davis recommends high-quality government bonds as a hedge against artificial-intelligence transition risks. The view frames AI as a macro risk factor for portfolio construction.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-01/vanguard-s-davis-says-buy-government-bonds-as-hedge-against-ai",
-    "source": "Bloomberg",
-    "published": "2026-12-01T18:58:45+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "OpenAI’s Cash Burn to Hit $45 Billion in 2026, Information Says",
-    "summary": "OpenAI is on pace to burn through $45 billion in cash in 2026 as it spends aggressively to keep up with rivals such as Anthropic, according to The Information. The figure underscores the capital intensity of the frontier-model race.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-01/openai-s-cash-burn-to-hit-45-billion-in-2026-information-says",
-    "source": "Bloomberg",
-    "published": "2026-12-01T18:57:08+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Operación Restitución: Edomex recupera y devuelve cerca de 2 mil inmuebles a sus dueños",
-    "summary": "La Operación Restitución del Edomex ha devuelto 1,954 inmuebles a sus propietarios legítimos y asegurado 3,120 en 92 municipios desde abril de 2025. El programa ataca el despojo de vivienda, un riesgo relevante para la certeza jurídica de garantías hipotecarias.",
-    "link": "https://www.elfinanciero.com.mx/edomex/2026/12/01/operacion-restitucion-edomex-recupera-y-devuelve-cerca-de-2-mil-inmuebles-a-sus-duenos/",
-    "source": "El Financiero",
-    "published": "2026-12-01T18:03:57+00:00",
-    "category": "Real Estate & Foreign Buyers",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "America’s new chip controls will hit China’s AI industry hard",
-    "summary": "America's new chip export controls will hit China's AI industry hard, The Economist argues. But it expects their effect to be temporary.",
-    "link": "https://www.economist.com/business/2026/12/01/americas-new-chip-controls-will-hit-chinas-ai-industry-hard",
-    "source": "The Economist",
-    "published": "2026-12-01T17:56:52+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 60,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "OpenAI’s frontier models take ‘major step’ in cyber capability, UK watchdog says",
-    "summary": "The UK's AI security watchdog says OpenAI's GPT-6 Astra and GPT-6.2 Astra models passed its hardest cyber-security challenge to date. The result highlights how quickly frontier models' offensive cyber capabilities are advancing.",
-    "link": "https://www.ft.com/content/cb0ed23a-d9df-4e8e-af60-bab004c0f4cc?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-01T17:35:29+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 76,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Amazon y OpenAI ofrecen hasta 50,000 dólares a empresas para reforzar su ciberseguridad",
-    "summary": "Amazon y OpenAI ofrecen hasta 50,000 dólares a empresas para reforzar su ciberseguridad. La iniciativa refleja la creciente preocupación por los riesgos cibernéticos asociados a la IA.",
-    "link": "https://expansion.mx/tecnologia/2026/12/01/openai-amazon-aws-alianza-ciberseguridad-creditos-empresas",
-    "source": "Expansión",
-    "published": "2026-12-01T16:30:17+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Apollo’s Grewal Stresses 'No-Walls' Approach to AI Investing",
-    "summary": "Apollo's Akila Grewal discusses financing the AI infrastructure boom as Moody's warns of growing lender risks. Apollo says it avoids equity-like exposure by focusing on sound collateral, investment-grade counterparties and understandable cash flows.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-01/apollo-s-grewal-stresses-no-walls-approach-to-ai-video",
-    "source": "Bloomberg",
-    "published": "2026-12-01T16:10:23+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Remesas crecen apenas 2.6% en octubre, reporta Banxico",
-    "summary": "Banxico reportó que las remesas a México crecieron apenas 2.6% en octubre. El modesto avance confirma la desaceleración de un flujo clave para el consumo de los hogares y la demanda de vivienda.",
-    "link": "https://expansion.mx/economia/2026/12/01/remesas-octubre-2026-banxico-crecen",
-    "source": "Expansión",
-    "published": "2026-12-01T15:36:34+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 72,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount",
-    "summary": "The 10-year Treasury yield climbed back above 5% as markets priced in more Fed rate hikes after stock gains, higher oil prices and a strong labor indicator. Higher US long rates add pressure on global funding costs, including for Mexican mortgage and credit markets.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains",
-    "source": "Bloomberg",
-    "published": "2026-12-01T14:54:01+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 70,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Pimco's Karoui Sees AI Driving IG Credit Divide",
-    "summary": "Pimco's Lotfi Karoui says permitting delays, higher capital costs and mixed signs on AI monetization could slow AI-related capital spending. He sees AI creating a divide within investment-grade credit.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-01/pimco-s-karoui-sees-ai-driving-ig-credit-divide-video",
-    "source": "Bloomberg",
-    "published": "2026-12-01T14:45:38+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Facebook Co-Founder Says ‘Not an Option’ to Skip AI Regulation",
-    "summary": "Facebook co-founder Chris Hughes says skipping AI regulation is 'not an option,' pointing to the lack of public policy around the technology. He warns AI poses risks to global social and financial systems.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-01/facebook-co-founder-no-ai-regulation-is-not-an-option-video",
-    "source": "Bloomberg",
-    "published": "2026-12-01T13:31:28+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 66,
     "language": "en",
     "light": true
   }
