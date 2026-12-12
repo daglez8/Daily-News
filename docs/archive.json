@@ -1,5 +1,38 @@
 [
   {
+    "title": "US consumers stockpile goods and cancel flights in response to tech mayhem",
+    "summary": "US companies report panic-buying and travel cancellations after weeks of computer outages. The episode shows how widespread tech disruption is spilling into consumer behavior.",
+    "link": "https://www.ft.com/content/1f100a85-7a43-4a9e-a6df-5ba83772e735?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-12T11:00:08+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Las seis tendencias que marcarán las oportunidades de inversión en 2027, según Janus Henderson",
+    "summary": "Janus Henderson identifica seis tendencias de inversión para 2027: desglobalización, IA, oportunidades fuera de EU, tasas de interés, fuentes de ingreso y concentración de índices bursátiles.",
+    "link": "https://www.bloomberglinea.com/mercados/las-seis-tendencias-que-marcaran-las-oportunidades-de-inversion-en-2027-segun-janus-henderson/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-12T11:00:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "AXA Identifies Unauthorized Access to Some HK, Macau Client Data",
+    "summary": "AXA's Hong Kong and Macau unit detected unauthorized access to personal data of some clients and financial consultants, according to a notice on its website.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-12/axa-identifies-unauthorized-access-to-some-hk-macau-client-data",
+    "source": "Bloomberg",
+    "published": "2026-12-12T07:09:50+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 68,
+    "language": "en",
+    "light": true
+  },
+  {
     "title": "How to tell whether AI is safe",
     "summary": "An FT essay on the limits of AI safety testing. Its key argument is that labs cannot simulate history in a lab, making it hard to know whether a model is truly safe before deployment.",
     "link": "https://www.ft.com/content/a237e137-e9b6-44a8-be74-fbe781fbfb52",
@@ -55,6 +88,17 @@
     "light": true
   },
   {
+    "title": "Iconiq Raises $5.66 Billion for Its Next Flagship Venture Fund",
+    "summary": "Iconiq, with more than $100B in AUM, raised $5.66B for its next flagship venture fund, according to securities filings.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-12/iconiq-raises-5-66-billion-for-its-next-flagship-venture-fund",
+    "source": "Bloomberg",
+    "published": "2026-12-12T00:45:29+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
     "title": "OpenAI Misses Product Revenue Goal by 42%, WSJ Says",
     "summary": "OpenAI fell short of fourth-quarter revenue goals across several key business lines, according to the Wall Street Journal. Its enterprise product reportedly missed its sales target by 42%.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
@@ -86,6 +130,39 @@
     "relevance_score": 68,
     "language": "es",
     "light": false
+  },
+  {
+    "title": "Former Sec Chair Warns of AI Bubble: Masters in Business with Gary Gensler",
+    "summary": "Barry Ritholtz interviews former SEC chair Gary Gensler, now at MIT, on his career, the 2008 crisis, and his concerns about an AI market bubble, crypto and prediction markets.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-11/masters-in-business-with-gary-gensler-video",
+    "source": "Bloomberg",
+    "published": "2026-12-11T22:11:37+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 64,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "SEC to Overhaul Short Seller, Securities Lending Reporting",
+    "summary": "The SEC proposed overhauling reporting rules for short sellers and securities lending, another deregulatory step under Chairman Paul Atkins.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/sec-moves-to-overhaul-short-seller-securities-lending-reporting",
+    "source": "Bloomberg",
+    "published": "2026-12-11T21:58:25+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 60,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Trump Signs Memo to Boost Use of AI to Protect Federal Networks",
+    "summary": "President Trump signed a memo to expand AI use in federal cyber defenses and require companies to share more information on hacking incidents. It signals tighter incident-disclosure expectations for the private sector.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/trump-signs-memo-to-boost-use-of-ai-to-protect-federal-networks",
+    "source": "Bloomberg",
+    "published": "2026-12-11T21:45:31+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 72,
+    "language": "en",
+    "light": true
   },
   {
     "title": "Las claves económicas de la semana (7 al 11 de diciembre): inflación en México y tasas de interés de EU",
@@ -130,6 +207,17 @@
     "relevance_score": 80,
     "language": "es",
     "light": false
+  },
+  {
+    "title": "Maryland Declares Emergency After Cyberattacks Hit States",
+    "summary": "Maryland declared a state of emergency after cyberattacks hit its unemployment insurance systems and those of several other states.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/maryland-declares-emergency-after-cybersecurity-attack-on-states",
+    "source": "Bloomberg",
+    "published": "2026-12-11T20:15:29+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
   },
   {
     "title": "Peso mexicano recupera terreno frente al dólar, pero aún pierde más de 10% en lo que va del año",
@@ -283,6 +371,17 @@
     "category": "Regulation / Governance / Risk",
     "relevance_score": 70,
     "language": "es",
+    "light": false
+  },
+  {
+    "title": "Refugio Calfuco / Tomás de Iruarrizaga",
+    "summary": "A ~50 m² holiday cabin in the Valdivian rainforest near the Chilean Pacific coast. The project reinterprets the traditional cabin typology.",
+    "link": "https://www.archdaily.com/1032188/refugio-calfuco-tomas-de-iruarrizaga",
+    "source": "ArchDaily",
+    "published": "2026-12-11T15:00:00+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 60,
+    "language": "en",
     "light": false
   },
   {
@@ -5397,105 +5496,6 @@
     "published": "2026-12-02T18:49:44+00:00",
     "category": "Real Estate & Foreign Buyers",
     "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Pentagon's Emil Michael on Nvidia, Anthropic and AI in Warfare",
-    "summary": "Emil Michael, subsecretario de Defensa de EU para investigación e ingeniería, habla sobre la creciente importancia de Nvidia para la seguridad nacional en medio del escrutinio por exportaciones de chips a China. También aborda la disputa del Pentágono con Anthropic, por qué el personal militar prefiere modelos de IA competidores, y sus opiniones sobre seguridad de IA y ciberseguridad.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-02/pentagon-s-emil-michael-on-nvidia-and-ai-in-warfare-video",
-    "source": "Bloomberg",
-    "published": "2026-12-02T18:46:34+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "CCE advierte de “graves consecuencias” si el Senado da vía rápida a la reforma de seguros de gastos médicos",
-    "summary": "El Consejo Coordinador Empresarial advierte de “graves consecuencias” si el Senado aprueba por vía rápida la reforma a los seguros de gastos médicos. El sector privado pide un análisis más amplio de la iniciativa.",
-    "link": "https://expansion.mx/economia/2026/12/02/cce-alerta-reforma-seguros-medicos-senado",
-    "source": "Expansión",
-    "published": "2026-12-02T18:41:14+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 68,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Acuerdo comercial entre México y EU ‘casi’ está cerrado: ¿Cuándo lo firmaría Trump y Sheinbaum?",
-    "summary": "Funcionarios comerciales de EU y México, encabezados por Jamieson Greer y Marcelo Ebrard, se reunieron para cerrar un acuerdo comercial provisional que esperan anunciar en la cumbre del G20 en Florida. México ha hecho concesiones importantes en sus políticas comerciales en los últimos meses.",
-    "link": "https://www.elfinanciero.com.mx/nacional/2026/12/02/acuerdo-comercial-entre-mexico-y-eu-casi-esta-cerrado-cuando-lo-firmaria-trump-y-sheinbaum/",
-    "source": "El Financiero",
-    "published": "2026-12-02T18:15:31+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Peso mexicano ‘se luce’ ante el dólar: Es la moneda que más gana en el mundo este miércoles",
-    "summary": "El peso mexicano fue la divisa más apreciada frente al dólar entre los principales cruces este miércoles, con un avance de 0.41%. Se beneficia de la cautela previa a datos laborales clave en EU y del alza en rendimientos del Tesoro.",
-    "link": "https://www.elfinanciero.com.mx/mercados/2026/12/02/peso-dolar-tipo-de-cambio-precio-hoy-2-de-diciembre-de-2026/",
-    "source": "El Financiero",
-    "published": "2026-12-02T17:37:24+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Nasdaq CEO Sees Busy 2027 After IPO Breather",
-    "summary": "Nasdaq CEO Adena Friedman expects a busy IPO calendar in 2027 after a breather. The interview comes amid IPO-market momentum following the blockbuster public debuts of Anthropic and SpaceX.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-02/nasdaq-ceo-sees-busy-2027-after-ipo-breather-video",
-    "source": "Bloomberg",
-    "published": "2026-12-02T17:10:17+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "De Nubank al real brasileño: por qué Warren Buffett no invirtió más en América Latina",
-    "summary": "Warren Buffett encontró oportunidades en América Latina en divisas, banca digital y telecomunicaciones, incluida su apuesta por Nubank. Sin embargo, las incursiones de Berkshire Hathaway en la región fueron limitadas frente a sus inversiones en EU.",
-    "link": "https://www.bloomberglinea.com/mercados/de-nubank-al-real-brasileno-por-que-warren-buffett-no-invirtio-mas-en-america-latina/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-02T16:57:52+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "CoreWeave Speeds $4.3 Billion Loan Sale as Orders Top $8 Billion",
-    "summary": "CoreWeave accelerated the deadline for its $4.3 billion loan sale after orders topped $8 billion. The demand shows the junk-rated firm can keep funding its AI buildout despite investor worries about its debt load.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-02/coreweave-speeds-4-3-billion-loan-sale-as-orders-top-8-billion",
-    "source": "Bloomberg",
-    "published": "2026-12-02T16:57:11+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "¿Freno a reforma de seguros de gastos médicos mayores? Sheinbaum pide reunión con aseguradoras",
-    "summary": "Sheinbaum informó que el secretario de Hacienda, Édgar Amador, y la consejera jurídica Luisa María Alcalde se reunirán con las aseguradoras para escuchar sus inquietudes sobre la reforma de seguros de gastos médicos mayores. La presidenta respalda la reforma, mientras el sector privado advierte consecuencias si el Senado la aprueba por vía rápida.",
-    "link": "https://www.elfinanciero.com.mx/nacional/2026/12/02/freno-a-reforma-de-seguros-de-gastos-medicos-mayores-sheinbaum-pide-reunion-con-aseguradoras/",
-    "source": "El Financiero",
-    "published": "2026-12-02T16:29:37+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 68,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Air Canada adelanta salida de Aeropuerto de Tulum por caída en viajes: ¿Cuándo dejará de volar?",
-    "summary": "Air Canada adelantará tres meses su salida del aeropuerto de Tulum ante la caída en viajes, dejando de operar sus vuelos desde Montreal y Toronto. Era una de las pocas aerolíneas con operaciones internacionales en la terminal, una señal de debilidad para el mercado turístico de la Riviera Maya.",
-    "link": "https://www.elfinanciero.com.mx/empresas/2026/12/02/air-canada-adelanta-salida-de-aeropuerto-de-tulum-cual-fue-el-motivo/",
-    "source": "El Financiero",
-    "published": "2026-12-02T15:41:46+00:00",
-    "category": "Real Estate & Foreign Buyers",
-    "relevance_score": 64,
     "language": "es",
     "light": false
   }
