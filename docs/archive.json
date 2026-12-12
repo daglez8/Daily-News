@@ -1,5 +1,71 @@
 [
   {
+    "title": "¿Nuevos aranceles para México? Gobierno de Trump considera medidas por exceso de producción",
+    "summary": "EU determinó que prácticas de México contribuyen al exceso estructural de capacidad y producción, lo que restringe el comercio estadounidense. La resolución podría derivar en nuevos aranceles y tensa la relación antes del G20.",
+    "link": "https://www.elfinanciero.com.mx/economia/2026/12/12/nuevos-aranceles-para-mexico-gobierno-de-trump-considera-medidas-por-exceso-de-produccion/",
+    "source": "El Financiero",
+    "published": "2026-12-12T17:49:18+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 66,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Ritholtz Sees Cybersecurity as a Major Market Risk",
+    "summary": "Barry Ritholtz flags AI-related cybersecurity threats as a major market risk, alongside Nvidia volatility and the Fed's latest rate hike. He also discusses how AI adoption on Wall Street could reduce entry-level hiring.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-12/ritholtz-sees-cybersecurity-as-a-major-market-risk-video",
+    "source": "Bloomberg",
+    "published": "2026-12-12T15:36:46+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 68,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Relevo en el Banxico: ¿Cuándo acaba el periodo de Jonathan Heath y cómo elegirán a su sucesor?",
+    "summary": "Jonathan Heath dejará la subgobernatura del Banxico el 31 de diciembre tras casi siete años en la Junta de Gobierno. La nota explica el proceso para designar a su sucesor, un relevo relevante para la orientación de la política monetaria.",
+    "link": "https://www.elfinanciero.com.mx/economia/2026/12/12/relevo-en-el-banxico-cuando-acaba-el-periodo-de-jonathan-heath-y-como-elegiran-a-su-sucesor/",
+    "source": "El Financiero",
+    "published": "2026-12-12T14:30:00+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 82,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Plunging US Bank Stocks Flash a Dangerous Sign for Markets",
+    "summary": "US bank stocks are plunging, which Bloomberg notes is often a warning sign for markets and the broader economy given banks' reach across consumers, businesses and policy.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-12/plunging-bank-stocks-are-a-dangerous-sign-for-market-and-economy",
+    "source": "Bloomberg",
+    "published": "2026-12-12T14:30:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 74,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Nasdaq CEO Pushes for Global Effort to Fight Fraud",
+    "summary": "Nasdaq CEO Adena Friedman explains how AI and data sharing across 2,800 banks are helping fight financial crime, and calls for a national fraud strategy that could go global. She also stresses CEO accountability and board-level succession planning.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-12/nasdaq-ceo-pushes-for-global-effort-to-fight-fraud-video",
+    "source": "Bloomberg",
+    "published": "2026-12-12T14:28:42+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 80,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Vence plazo para que bancos faciliten el uso de CoDi en sus apps",
+    "summary": "Vence el plazo para que los bancos integren y faciliten el uso de CoDi dentro de sus aplicaciones. El tema es relevante para la adopción de pagos digitales en la banca mexicana.",
+    "link": "https://expansion.mx/economia/2026/12/12/vence-plazo-para-que-bancos-faciliten-el-uso-de-codi-en-sus-apps",
+    "source": "Expansión",
+    "published": "2026-12-12T11:50:25+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 78,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "US consumers stockpile goods and cancel flights in response to tech mayhem",
     "summary": "US companies report panic-buying and travel cancellations after weeks of computer outages. The episode shows how widespread tech disruption is spilling into consumer behavior.",
     "link": "https://www.ft.com/content/1f100a85-7a43-4a9e-a6df-5ba83772e735?syn-25a6b1a6=1",
@@ -9,6 +75,17 @@
     "relevance_score": 62,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Ciberseguridad 2027: las tres amenazas que marcarán el próximo año con el avance de la inteligencia artificial",
+    "summary": "La IA está acelerando las capacidades de los ciberdelincuentes: tareas que antes tomaban días ahora se ejecutan en horas. La nota identifica las tres amenazas que marcarán 2027 para empresas, gobiernos y usuarios.",
+    "link": "https://www.eleconomista.com.mx/tecnologia/ciberseguridad-2027-tres-amenazas-marcaran-proximo-ano-avance-inteligencia-artificial-20261212-848566.html",
+    "source": "El Economista",
+    "published": "2026-12-12T11:00:00-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 74,
+    "language": "es",
+    "light": false
   },
   {
     "title": "Las seis tendencias que marcarán las oportunidades de inversión en 2027, según Janus Henderson",
@@ -22,6 +99,39 @@
     "light": false
   },
   {
+    "title": "¿Cuánto cuesta hoy la vivienda en México? El precio sube 4.4% anual",
+    "summary": "El precio promedio de la vivienda en México llegó a 32,788 pesos por metro cuadrado en noviembre de 2026, un alza anual de 4.4% según el indicador INBAPREVI de Banorte. En el mes el avance fue de 0.3%, señal de que los precios de oferta mantienen la tendencia al alza al cierre del año.",
+    "link": "https://www.eleconomista.com.mx/econohabitat/cuanto-cuesta-hoy-vivienda-mexico-precio-sube-4-4-anual-20261212-848664.html",
+    "source": "El Economista",
+    "published": "2026-12-12T10:41:31-06:00",
+    "category": "Mortgage / Housing Finance",
+    "relevance_score": 88,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Reforma a los seguros de gastos médicos: ¿Qué aprobó finalmente el Congreso?",
+    "summary": "El Congreso aprobó, con cambios del Senado, la reforma a los seguros de gastos médicos mayores para fortalecer los derechos de los asegurados. Obliga a las aseguradoras a informar con anticipación cambios en costos y facilita la cobertura de adultos mayores.",
+    "link": "https://www.eleconomista.com.mx/finanzaspersonales/reforma-seguros-gastos-medicos-aprobo-finalmente-congreso-20261212-848630.html",
+    "source": "El Economista",
+    "published": "2026-12-12T10:00:00-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 68,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Aguinaldo 2026: ¿qué deudas deberías pagar primero, según Profeco?",
+    "summary": "Profeco recomienda usar el aguinaldo para reducir deudas y empezar 2027 con menor carga financiera, priorizando las obligaciones más costosas. Ofrece pautas de administración responsable del ingreso extra.",
+    "link": "https://www.eleconomista.com.mx/finanzaspersonales/aguinaldo-2026-deudas-deberias-pagar-primero-profeco-20261212-848427.html",
+    "source": "El Economista",
+    "published": "2026-12-12T09:00:00-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "AXA Identifies Unauthorized Access to Some HK, Macau Client Data",
     "summary": "AXA's Hong Kong and Macau unit detected unauthorized access to personal data of some clients and financial consultants, according to a notice on its website.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-12/axa-identifies-unauthorized-access-to-some-hk-macau-client-data",
@@ -30,6 +140,17 @@
     "category": "Regulation / Governance / Risk",
     "relevance_score": 68,
     "language": "en",
+    "light": true
+  },
+  {
+    "title": "Destapa EU red de lavado de mexicanos y armenios",
+    "summary": "El gobierno de EU acusó a 18 ciudadanos de México y Armenia de operar una red de lavado de dinero del narcotráfico mediante criptomonedas. Relevante para riesgo PLD en el sistema financiero.",
+    "link": "https://www.reforma.com/destapa-eu-red-de-lavado-de-mexicanos-y-armenios/ar3331917",
+    "source": "Reforma",
+    "published": "2026-12-12T05:01:25-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 64,
+    "language": "es",
     "light": true
   },
   {
@@ -5377,126 +5498,5 @@
     "relevance_score": 74,
     "language": "en",
     "light": true
-  },
-  {
-    "title": "AI Chip Loan Worth $3.1 Billion Stalls Despite Nvidia Backstop",
-    "summary": "A $3.1 billion chip loan backed by Nvidia has hit roadblocks while being marketed to lenders. The delay affects the sell-down of debt that had been seen as relatively safe.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop",
-    "source": "Bloomberg",
-    "published": "2026-12-03T03:14:35+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Debilidad del peso mexicano ante el dólar se debe principalmente a decisiones de Banxico: Macquarie",
-    "summary": "Estrategas de Macquarie atribuyen la reciente depreciación del peso principalmente a que Banxico recortó tasas mientras la Reserva Federal las sube. Prevén que la moneda se mantenga débil durante la primera mitad del próximo año.",
-    "link": "https://www.elfinanciero.com.mx/economia/2026/12/02/debilidad-del-peso-mexicano-ante-el-dolar-se-debe-principalmente-a-decisiones-de-banxico-macquarie/",
-    "source": "El Financiero",
-    "published": "2026-12-03T02:37:14+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 80,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Patria concreta su mayor compra en Colombia y alista un plan de expansión en el sector salud",
-    "summary": "Patria Investments completó, a través de sus fondos, la compra de las operaciones de Banmédica en Colombia y Chile, su mayor transacción en el mercado colombiano. La gestora prevé seguir invirtiendo para expandir el negocio en el sector salud.",
-    "link": "https://www.bloomberglinea.com/latinoamerica/colombia/patria-concreta-su-mayor-compra-en-colombia-y-alista-un-plan-de-expansion-en-el-sector-salud/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-03T00:38:08+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 68,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Aseguradoras reconocen “sensibilidad” de Sheinbaum a escuchar preocupaciones sobre reforma a gastos médicos",
-    "summary": "Las aseguradoras reconocen “sensibilidad” de la presidenta Sheinbaum para escuchar sus preocupaciones sobre la reforma a gastos médicos. El tema sigue en discusión en el Senado.",
-    "link": "https://expansion.mx/economia/2026/12/02/aseguradoras-reconocen-sensibilidad-de-sheinbaum-a-escuchar-preocupaciones-sobre-reforma-a-gastos-medicos",
-    "source": "Expansión",
-    "published": "2026-12-03T00:32:16+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 63,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Leopold Aschenbrenner’s letter is wacky—and important",
-    "summary": "Leopold Aschenbrenner's letter is unusual but important, The Economist argues. It captures the diverging views of Silicon Valley and Wall Street on AI.",
-    "link": "https://www.economist.com/business/2026/12/02/leopold-aschenbrenners-letter-is-wacky-and-important",
-    "source": "The Economist",
-    "published": "2026-12-02T22:34:41+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Prevén debatir el lunes en Senado sobre aseguradoras",
-    "summary": "El Senado turnó a comisiones la minuta aprobada en Diputados que regula y controla abusos de aseguradoras en coberturas médicas. Se prevé debatirla el lunes.",
-    "link": "https://www.reforma.com/preven-debatir-el-lunes-en-senado-sobre-aseguradoras/ar3326256",
-    "source": "Reforma",
-    "published": "2026-12-02T20:44:09-06:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 65,
-    "language": "es",
-    "light": true
-  },
-  {
-    "title": "Ajustarán en Senado la ley a aseguradoras",
-    "summary": "La dictaminación de la minuta que regula los seguros de gastos médicos mayores, aprobada en la Cámara de Diputados, se enfrió y será ajustada en el Senado.",
-    "link": "https://www.reforma.com/ajustaran-en-senado-la-ley-a-aseguradoras/ar3326256",
-    "source": "Reforma",
-    "published": "2026-12-02T20:44:09-06:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 66,
-    "language": "es",
-    "light": true
-  },
-  {
-    "title": "Cambian reglas para procesar pagos con tarjetas en comercios",
-    "summary": "Banxico y la CNBV modificaron las reglas para el procesamiento de pagos con tarjeta en comercios. Los cambios buscan reducir los costos para los negocios y agilizar los depósitos de las ventas con tarjeta.",
-    "link": "https://www.reforma.com/cambian-reglas-para-procesar-pagos-con-tarjetas-en-comercios/ar3326205",
-    "source": "Reforma",
-    "published": "2026-12-02T19:41:56-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 88,
-    "language": "es",
-    "light": true
-  },
-  {
-    "title": "Inbursa concreta la escisión que da origen a INCA, la nueva empresa de Slim",
-    "summary": "Grupo Financiero Inbursa completó la escisión que da origen a INCA, una nueva empresa de Carlos Slim. Es un movimiento corporativo relevante dentro del sector financiero mexicano.",
-    "link": "https://expansion.mx/mercados/2026/12/02/inbursa-concreta-escision-inca-nueva-empresa-slim",
-    "source": "Expansión",
-    "published": "2026-12-02T19:18:18+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 78,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "AMIS estima alzas de más de 50% en precio de seguros de gastos médicos si se aprueba reforma en el Senado",
-    "summary": "La AMIS estima que los precios de los seguros de gastos médicos podrían subir más de 50% si el Senado aprueba la reforma. La iniciativa ya fue aprobada por Diputados.",
-    "link": "https://expansion.mx/economia/2026/12/02/aseguradoras-no-quieren-que-usuarios-escojan-hospital-ni-medico-para-atenderse-argumentan-alza-de-precios",
-    "source": "Expansión",
-    "published": "2026-12-02T19:05:08+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 73,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Estas aerolíneas todavía vuelan a Tulum en diciembre pese a la crisis turística y ofrecen descuentos",
-    "summary": "Varias aerolíneas mantienen vuelos a Tulum en diciembre y ofrecen descuentos pese a la crisis turística del destino. La situación refleja la presión sobre uno de los principales mercados turísticos y de segunda vivienda del Caribe mexicano.",
-    "link": "https://expansion.mx/empresas/2026/12/02/tulum-aerolineas-con-vuelos-en-diciembre-2026",
-    "source": "Expansión",
-    "published": "2026-12-02T18:49:44+00:00",
-    "category": "Real Estate & Foreign Buyers",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
   }
 ]
