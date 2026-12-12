@@ -1,5 +1,159 @@
 [
   {
+    "title": "How to tell whether AI is safe",
+    "summary": "An FT essay on the limits of AI safety testing. Its key argument is that labs cannot simulate history in a lab, making it hard to know whether a model is truly safe before deployment.",
+    "link": "https://www.ft.com/content/a237e137-e9b6-44a8-be74-fbe781fbfb52",
+    "source": "Financial Times",
+    "published": "2026-12-12T05:00:37+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 65,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Early Anthropic backer accuses AI labs of putting profits over safety",
+    "summary": "Jaan Tallinn, Skype co-founder and early Anthropic and DeepMind investor, accuses AI companies of prioritizing profits over safety. He warns the labs are walking humanity off a cliff.",
+    "link": "https://www.ft.com/content/d7447077-db41-4790-8a3f-ba792c1fad45?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-12T05:00:27+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 70,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "¿Puede perder México el grado de inversión?",
+    "summary": "S&P revisó al alza su estimación de crecimiento de México para 2026 a 1.8% y prevé una expansión promedio de 2% entre 2027 y 2029, apoyada por tasas más bajas e inversión pública. La columna de Víctor Piz analiza si, aun así, el país corre riesgo de perder el grado de inversión dado su bajo crecimiento per cápita.",
+    "link": "https://www.elfinanciero.com.mx/opinion/victor-piz/2026/12/11/puede-perder-mexico-el-grado-de-inversion/",
+    "source": "El Financiero",
+    "published": "2026-12-12T03:45:00+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 76,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "El balance que falta al cierre del año",
+    "summary": "Columna sobre la revisión de fin de año en las empresas: además de evaluar metas y cifras, suele quedar pendiente la evaluación del equipo de trabajo. Propone hacer ese balance del talento tanto si se cumplieron los objetivos como si no.",
+    "link": "https://www.elfinanciero.com.mx/opinion/alberto-tovar/2026/12/11/el-balance-que-falta-al-cierre-del-ano/",
+    "source": "El Financiero",
+    "published": "2026-12-12T03:30:00+00:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle",
+    "summary": "Anthropic and four other companies will join the Nasdaq 100 in the index's annual reconstitution, while CoreWeave exits. The inclusion marks Anthropic's arrival among the benchmark's largest listed names.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-12/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle",
+    "source": "Bloomberg",
+    "published": "2026-12-12T01:43:33+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 84,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "OpenAI Misses Product Revenue Goal by 42%, WSJ Says",
+    "summary": "OpenAI fell short of fourth-quarter revenue goals across several key business lines, according to the Wall Street Journal. Its enterprise product reportedly missed its sales target by 42%.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+    "source": "Bloomberg",
+    "published": "2026-12-11T23:53:57+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 80,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "CMBS Bondholders Suffer 100% Loss in Unprecedented Wipeout",
+    "summary": "Bondholders in a commercial mortgage-backed security tied to New York's largest mall suffered a 100% loss on their investment. It is an unprecedented blow for the CMBS asset class.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/cmbs-bondholders-suffer-100-loss-in-unprecedented-wipeout",
+    "source": "Bloomberg",
+    "published": "2026-12-11T23:36:40+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 74,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Banamex: Diferencial de tasas disparará al dólar a 20.84 pesos en 2027",
+    "summary": "Banamex proyecta que el diferencial de tasas de interés entre México y EU llevará el tipo de cambio a 20.84 pesos por dólar en 2027. El pronóstico implica una depreciación relevante del peso para el costo de fondeo y las tasas locales.",
+    "link": "https://expansion.mx/mercados/2026/12/11/peso-dolar-19-83-banamex-preve-menor-brecha-tasas-2027",
+    "source": "Expansión",
+    "published": "2026-12-11T23:21:29+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 68,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Las claves económicas de la semana (7 al 11 de diciembre): inflación en México y tasas de interés de EU",
+    "summary": "Resumen de la semana del 7 al 11 de diciembre: datos de empleo, inflación, actividad industrial y confianza del consumidor en México. En EU, los mercados se centraron en la decisión de política monetaria de la Fed y el índice de precios al consumidor.",
+    "link": "https://www.eleconomista.com.mx/economia/claves-economicas-semana-7-11-diciembre-20261211-848653.html",
+    "source": "El Economista",
+    "published": "2026-12-11T21:04:11-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 70,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "AI Boom to Fuel $1.9 Trillion in Debt Through 2029, KBRA Says",
+    "summary": "Kroll Bond Rating Agency expects global borrowing to fund the AI boom to reach $1.9 trillion over the next three years. AI-related construction should stay strong despite data-center moratoriums in some markets, as already-permitted projects move ahead.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-11/kbra-ai-boom-to-fuel-1-9-trillion-in-debt-through-2029-video",
+    "source": "Bloomberg",
+    "published": "2026-12-11T21:00:13+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 72,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Cyber security stocks soar as AI fears mount",
+    "summary": "Cybersecurity stocks rallied as investors poured money into the sector. The move reflects fears that artificial intelligence will turbocharge cyber threats.",
+    "link": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-11T21:00:06+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 66,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Valle de México pierde inventario de vivienda nueva",
+    "summary": "El inventario de vivienda nueva en el Valle de México se está reduciendo, según reporta El Economista. La menor oferta presiona precios y la asequibilidad en el principal mercado hipotecario del país.",
+    "link": "https://www.eleconomista.com.mx/videos/valle-mexico-pierde-inventario-vivienda-nueva-20261211-848647.html",
+    "source": "El Economista",
+    "published": "2026-12-11T20:31:58-06:00",
+    "category": "Mortgage / Housing Finance",
+    "relevance_score": 80,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Peso mexicano recupera terreno frente al dólar, pero aún pierde más de 10% en lo que va del año",
+    "summary": "El peso mexicano recuperó terreno frente al dólar en la sesión, aunque acumula una pérdida de más de 10% en lo que va del año.",
+    "link": "https://www.eleconomista.com.mx/videos/peso-mexicano-recupera-terreno-frente-dolar-aun-pierde-10-ano-20261211-848642.html",
+    "source": "El Economista",
+    "published": "2026-12-11T19:53:02-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 64,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Trump da 90 días a las agencias federales de EU para evaluar riesgos de ciberseguridad",
+    "summary": "Trump dio 90 días a las agencias federales de EU para evaluar los riesgos de ciberseguridad de sus sistemas expuestos a internet, tras intrusiones recientes en la CIA y el FBI. El memorando también impulsa el uso de IA en la ciberdefensa y obliga a las empresas a compartir más información sobre incidentes.",
+    "link": "https://www.eleconomista.com.mx/tecnologia/trump-da-90-dias-agencias-federales-eu-evaluar-riesgos-ciberseguridad-20261211-848638.html",
+    "source": "El Economista",
+    "published": "2026-12-11T19:15:38-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 72,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Jim Chanos Warns That AI-adjacent ‘Victims’ Are Coming",
     "summary": "Jim Chanos warns that many businesses claiming to be AI-adjacent or AI-benefitted will turn out to be AI victims.",
     "link": "https://www.bloomberg.com/news/videos/2026-12-11/jim-chanos-warns-that-ai-adjacent-victims-are-coming-video",
@@ -55,6 +209,17 @@
     "light": true
   },
   {
+    "title": "Broxel blinda la gobernanza de sus protocolos contra el fraude con la ISO 42001",
+    "summary": "La fintech mexicana Broxel obtuvo la certificación ISO 42001 para la gobernanza de sistemas de inteligencia artificial aplicada a sus protocolos contra el fraude. Es un referente de cómo una entidad financiera local formaliza la gestión de riesgos de IA.",
+    "link": "https://expansion.mx/bespoke-ad/2026/12/11/broxel-blinda-la-gobernanza-de-sus-protocolos-contra-el-fraude-con-la-iso-42001",
+    "source": "Expansión",
+    "published": "2026-12-11T17:24:39+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 82,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Goldman Eyes Junior Banker Hiring Cuts as AI Savings Take Hold",
     "summary": "Goldman Sachs is contemplating significant cuts to junior banker hiring as AI-driven productivity gains take hold. The move is seen as a bellwether for how Wall Street and other industries respond to AI.",
     "link": "https://www.bloomberg.com/news/videos/2026-12-11/goldman-eyes-junior-banker-hiring-cuts-video",
@@ -64,6 +229,17 @@
     "relevance_score": 84,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Goldman ve un nuevo riesgo para 2027 e identifica las monedas de América Latina más expuestas",
+    "summary": "Goldman Sachs identifica el debilitamiento de las expectativas de crecimiento como el principal riesgo para los activos de riesgo en 2027. Ese escenario podría favorecer al yen y presionar a algunas monedas latinoamericanas.",
+    "link": "https://www.bloomberglinea.com/mercados/goldman-ve-un-nuevo-riesgo-para-2027-e-identifica-las-monedas-de-america-latina-mas-expuestas/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-11T17:20:16+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 64,
+    "language": "es",
+    "light": false
   },
   {
     "title": "In the rough: small vendors burned by collapse of LIV golf league",
@@ -77,6 +253,17 @@
     "light": true
   },
   {
+    "title": "Praia Brava House / Studio Arthur Casas",
+    "summary": "Studio Arthur Casas' Bravíssima House sits on a steep plot between native vegetation and the ocean in Itajaí, Brazil. The residence follows the terrain and extends toward the horizon, connecting living spaces seamlessly to the outdoors.",
+    "link": "https://www.archdaily.com/1190117/praia-brava-house-studio-arthur-casas",
+    "source": "ArchDaily",
+    "published": "2026-12-11T17:00:00+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 60,
+    "language": "en",
+    "light": false
+  },
+  {
     "title": "The Big Problem with the Next Leg of AI funding",
     "summary": "The next leg of AI funding faces a problem: 'private credit 2.0' may not be enough to finance it.",
     "link": "https://www.bloomberg.com/news/newsletters/2026-12-11/the-big-problem-with-the-next-leg-of-ai-funding",
@@ -86,6 +273,17 @@
     "relevance_score": 66,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Bill Gates revela amenaza que traerá la IA en 2027 con ciberataques cada semana y 7 medidas para frenarlos en 100 días",
+    "summary": "Bill Gates advierte que la IA traerá en 2027 ciberataques con frecuencia semanal. Propone siete medidas para contener la amenaza en un plazo de 100 días.",
+    "link": "https://expansion.mx/tecnologia/2026/12/11/ciberataques-con-ia-seran-semanales-en-2027-bill-gates",
+    "source": "Expansión",
+    "published": "2026-12-11T15:56:46+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 70,
+    "language": "es",
+    "light": false
   },
   {
     "title": "La impactante caída de Oracle: -70% en sus acciones, ¿qué tiene que ver la IA en el derrumbe?",
@@ -140,6 +338,17 @@
     "category": "Regulation / Governance / Risk",
     "relevance_score": 74,
     "language": "es",
+    "light": false
+  },
+  {
+    "title": "Lantern House / Leckie Studio Architecture + Design",
+    "summary": "Leckie Studio's Lantern House sits on a large urban lot in Vancouver's Westside beneath mature oak trees. The family home is an architecture of restraint, built around filtered light, shadow and quiet between volumes.",
+    "link": "https://www.archdaily.com/1190121/lantern-house-leckie-studio-architecture-plus-design",
+    "source": "ArchDaily",
+    "published": "2026-12-11T12:00:00+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 62,
+    "language": "en",
     "light": false
   },
   {
@@ -304,6 +513,17 @@
     "published": "2026-12-11T07:30:00+00:00",
     "category": "Personal Interest Watchlist",
     "relevance_score": 60,
+    "language": "en",
+    "light": false
+  },
+  {
+    "title": "How AI Gives Architects More Room to Explore with a Flexible Design Workspace",
+    "summary": "ArchDaily looks at how AI image generation tools create inconsistencies in design reviews, such as altered proportions when only materials should change. It argues for flexible design workspaces that give architects more controlled room to explore options with AI.",
+    "link": "https://www.archdaily.com/1190139/how-ai-gives-architects-more-room-to-explore-with-a-flexible-design-workspace",
+    "source": "ArchDaily",
+    "published": "2026-12-11T06:45:00+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 62,
     "language": "en",
     "light": false
   },
@@ -5278,225 +5498,5 @@
     "relevance_score": 64,
     "language": "es",
     "light": false
-  },
-  {
-    "title": "Ex-Google AI Scientist Jeff Dean Raises $1.2 Billion for Startup",
-    "summary": "Jeff Dean, Google's former chief scientist, said his new startup Discovery Loop has raised $1.2 billion. It ranks among the largest seed rounds ever, underscoring investor appetite for frontier AI ventures.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-02/former-google-ai-scientist-dean-raises-1-2-billion-ft-says",
-    "source": "Bloomberg",
-    "published": "2026-12-02T15:24:36+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 70,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Mercado Pago podrá operar como banco en Argentina: qué cambia y qué servicios podrá ofrecer",
-    "summary": "Mercado Pago obtuvo la aprobación del BCRA para operar como banco digital en Argentina, lo que le permitirá ampliar sus servicios financieros, incluido el pago de salarios y jubilaciones. La autorización no implica cambios inmediatos para los usuarios, pero refuerza la expansión bancaria de MercadoLibre en la región.",
-    "link": "https://www.bloomberglinea.com/latinoamerica/argentina/mercado-pago-podra-operar-como-banco-en-argentina-que-cambia-y-que-servicios-podra-ofrecer/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-02T15:09:26+00:00",
-    "category": "HIR / Creditaria Competitive Intel",
-    "relevance_score": 74,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Mareas Homes / K10 Studio",
-    "summary": "Mareas Homes, by K10 Studio, sits in Hacienda Pinilla on Costa Rica's north Pacific coast. The project reinterprets traditional colonial architecture with a contemporary approach to tropical living.",
-    "link": "https://www.archdaily.com/1189660/mareas-homes-k10-studio",
-    "source": "ArchDaily",
-    "published": "2026-12-02T15:00:00+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 60,
-    "language": "en",
-    "light": false
-  },
-  {
-    "title": "Lawmakers Press Nvidia’s Top Lawyer Over Chip Curbs Compliance",
-    "summary": "Nvidia General Counsel Tim Teter faced a closed-door briefing with House lawmakers demanding answers on export-control compliance. It came a day after CEO Jensen Huang acknowledged some of its chips had been diverted to China.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-02/nvidia-s-top-lawyer-heads-into-lawmakers-grilling-on-compliance",
-    "source": "Bloomberg",
-    "published": "2026-12-02T13:47:59+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 63,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Revolut backer Glade Brook raises fresh funds to capitalise on AI ‘shake-out’",
-    "summary": "Glade Brook, an early Revolut backer, has raised fresh funds to invest through an expected AI 'shake-out'. The firm expects rising infrastructure spending combined with higher interest rates to create opportunities.",
-    "link": "https://www.ft.com/content/0a5bd700-31c4-43a3-9dbb-b2a6ee0dfcfb?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-02T13:00:08+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 68,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Revolut Backer Balderton Seeks to Raise $1.5 Billion for Funds",
-    "summary": "Balderton, the UK venture firm that was an early investor in Revolut, is in talks to raise $1.5 billion across two funds. The raise signals continued appetite for funds with European fintech exposure.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-02/revolut-backer-balderton-seeks-to-raise-1-5-billion-for-funds",
-    "source": "Bloomberg",
-    "published": "2026-12-02T12:54:17+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 68,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Meta penalizará a creadores que no etiqueten contenidos realistas generados con IA en Instagram y Facebook",
-    "summary": "Meta empezará a reducir la visibilidad de cuentas de Facebook e Instagram que no etiqueten contenido realista generado con IA. La actualización de políticas también refuerza las advertencias sobre este tipo de contenido.",
-    "link": "https://www.eleconomista.com.mx/tecnologia/meta-penalizara-creadores-etiqueten-contenidos-realistas-generados-ia-instagram-facebook-20261202-846946.html",
-    "source": "El Economista",
-    "published": "2026-12-02T12:48:36-06:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "México 2027: crecer más allá del ciclo",
-    "summary": "El Financiero estima que el PIB de México pasará de crecer 1.7% en 2026 a 2.2% en 2027, impulsado principalmente por exportaciones e integración con Norteamérica. La mejora es real pero modesta, y la pregunta es si puede convertirse en crecimiento duradero tras años de inversión débil.",
-    "link": "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/02/mexico-2027-crecer-mas-alla-del-ciclo/",
-    "source": "El Financiero",
-    "published": "2026-12-02T12:37:21+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 70,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Por qué los altos rendimientos de la deuda no amenazan a las bolsas",
-    "summary": "La columna sostiene que el alza en los rendimientos de los bonos no representa una amenaza estructural para las bolsas, ni siquiera en México, donde los bonos M a diez años pagan tasas de dos dígitos. Rebate la idea de que la deuda sea más atractiva que las acciones para la próxima década.",
-    "link": "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/02/por-que-los-altos-rendimientos-de-la-deuda-no-amenazan-a-las-bolsas/",
-    "source": "El Financiero",
-    "published": "2026-12-02T12:28:53+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 63,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Boata: Penciled Three Fed Hikes Before 2027 End",
-    "summary": "Allianz Trade's Ana Boata has penciled in three Fed hikes before the end of 2027, describing a K-shaped economy. She warns that any strong correction in the AI trade would push the Fed to cut instead.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-02/boata-penciled-three-fed-hikes-before-2027-end-video",
-    "source": "Bloomberg",
-    "published": "2026-12-02T12:13:47+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "EU no cree que avances en IA supongan una \"amenaza inmediata\" para la encriptación",
-    "summary": "Funcionarios de EU afirmaron que los avances recientes en inteligencia artificial no representan una \"amenaza inmediata y generalizada\" para la información encriptada. La aclaración llega tras días de especulación sobre posibles vulnerabilidades graves en algoritmos criptográficos de uso común detectadas con IA, en un debate en el que figura Anthropic.",
-    "link": "https://www.eleconomista.com.mx/tecnologia/eu-cree-avances-ia-supongan-amenaza-inmediata-encriptacion-20261202-846938.html",
-    "source": "El Economista",
-    "published": "2026-12-02T11:53:29-06:00",
-    "category": "AI & Agents",
-    "relevance_score": 82,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "México discute aumento del salario mínimo 2027 con pronósticos de empleo a la baja",
-    "summary": "México discute el aumento al salario mínimo de 2027 mientras los pronósticos de empleo formal se deterioran y el año podría cerrar con la menor generación de puestos en dos décadas. El gobierno de Sheinbaum sostiene que los incrementos de doble dígito no han tenido efectos negativos significativos sobre el empleo.",
-    "link": "https://www.bloomberglinea.com/latinoamerica/mexico/mexico-discute-aumento-del-salario-minimo-2027-con-pronosticos-de-empleo-a-la-baja/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-02T11:52:45+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 72,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Goldman’s Kaplan Says Credit Spreads Widening Is Healthy Sign",
-    "summary": "Goldman Sachs' Rob Kaplan says widening credit spreads, especially in junk debt, are a healthy sign. Investors are repricing risks from AI disruption and rising leverage.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-02/goldman-s-kaplan-says-credit-spreads-widening-is-healthy-sign",
-    "source": "Bloomberg",
-    "published": "2026-12-02T11:42:11+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Warren Buffett, ‘Oracle’ of Omaha, Dies at 96",
-    "summary": "Warren Buffett has died at 96, Berkshire Hathaway said. His disciplined approach and eye for underappreciated companies made him a billionaire many times over and a folk hero to stock pickers.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffett-oracle-of-omaha-dies-at-96-video",
-    "source": "Bloomberg",
-    "published": "2026-12-02T11:38:17+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "AI Shows More Signs of Upending Banks’ Back Offices in Places Like India",
-    "summary": "Eager to validate their AI investments, banks are cutting support-staff costs in places like India. It's another sign AI is beginning to reshape bank back-office operations.",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-12-02/ai-shows-more-signs-of-upending-banks-back-offices-in-places-like-india",
-    "source": "Bloomberg",
-    "published": "2026-12-02T11:30:01+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 85,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Los agentes inteligentes que pueden ayudarnos a ponernos de acuerdo",
-    "summary": "La columna describe cómo en 2026 los sistemas agénticos pasaron de demos a plataformas productivas, con agentes operando en entornos aislados y con permisos acotados. Detalla la propuesta de NVIDIA (OpenShell, NemoClaw y OpenClaw) para runtime seguro, custodia de credenciales y orquestación de agentes.",
-    "link": "https://www.elfinanciero.com.mx/opinion/alberto-munoz/2026/12/02/los-agentes-inteligentes-que-pueden-ayudarnos-a-ponernos-de-acuerdo/",
-    "source": "El Financiero",
-    "published": "2026-12-02T11:00:00+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 78,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Fraganter Youth Hut / Imgang Architekten",
-    "summary": "Imgang Architekten renovated and extended the Austrian Alpine Club's Fraganter self-catering hut at around 1,800 meters in the Goldberg group. The single-storey addition supports courses for children and teenagers in a remote mountain setting.",
-    "link": "https://www.archdaily.com/1013370/fraganter-youth-hut-imgang-architekten",
-    "source": "ArchDaily",
-    "published": "2026-12-02T11:00:00+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 61,
-    "language": "en",
-    "light": false
-  },
-  {
-    "title": "UK Homebuilder Slump Deepens as Bad News Piles Up for Sector",
-    "summary": "UK homebuilder shares are headed for one of their worst years in decades after a punishing few days. The slump reflects a weakening British housing market.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-02/uk-homebuilder-slump-sends-sector-toward-worst-year-in-decades",
-    "source": "Bloomberg",
-    "published": "2026-12-02T09:42:12+00:00",
-    "category": "Mortgage / Housing Finance",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Sin sueño de la casa propia: calculan que Argentina perdió un millón de propietarios entre 2010 y 2022",
-    "summary": "Un informe privado estima que Argentina perdió un millón de propietarios de vivienda entre 2010 y 2022. La falta de crédito hipotecario por la inflación de tres dígitos y la escasez de fondeo de largo plazo empujó a muchos hogares al alquiler.",
-    "link": "https://www.bloomberglinea.com/latinoamerica/argentina/sin-sueno-de-la-casa-propia-calculan-que-argentina-perdio-un-millon-de-propietarios-entre-2010-y-2022/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-02T08:30:00+00:00",
-    "category": "Mortgage / Housing Finance",
-    "relevance_score": 74,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "KKR-Backed Data Center Firm’s $2.4 Billion Loan Sale Faces Delay",
-    "summary": "Syndication of a $2.4 billion loan for KKR-backed Singapore data center operator STT GDC is taking longer than expected. Banks are scrutinizing AI-related financing deals more closely.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-02/kkr-backed-data-center-firm-s-2-4-billion-loan-sale-faces-delay",
-    "source": "Bloomberg",
-    "published": "2026-12-02T08:19:48+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 65,
-    "language": "en",
-    "light": true
   }
 ]
