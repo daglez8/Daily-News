@@ -1,5 +1,82 @@
 [
   {
+    "title": "Microsoft President Calls on Congress to Move Faster on AI Rules",
+    "summary": "Microsoft President Brad Smith urged the incoming Democratic-led Congress to speed up AI regulation. He argued legal guardrails are needed to give Americans confidence that AI can be a force for good.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-13/microsoft-president-calls-on-congress-to-move-faster-on-ai-rules",
+    "source": "Bloomberg",
+    "published": "2026-12-13T18:25:35+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 76,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Tech Turbulence Is Set to Fuel More Volatility Spikes in 2027",
+    "summary": "Tension between fear of missing out on AI and concern about profitability is set to persist into 2027. That should keep broad equity markets relatively calm even as individual stocks swing wildly.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-13/tech-turbulence-is-set-to-fuel-more-volatility-spikes-in-2027",
+    "source": "Bloomberg",
+    "published": "2026-12-13T15:00:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 60,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Ley de Economía Digital: Hacienda quiere que pagues con tarjeta… pero clonan más de 100 por hora",
+    "summary": "Tras la aprobación de la Ley de Economía Digital, Hacienda impulsa pagos electrónicos en gasolineras y casetas para avanzar la inclusión financiera. Especialistas advierten que la digitalización también abre la puerta a la clonación de tarjetas, delito que se comete hasta 100 veces por hora según datos oficiales.",
+    "link": "https://www.elfinanciero.com.mx/mis-finanzas/2026/12/13/ley-de-economia-digital-hacienda-quiere-que-pagues-con-tarjeta-pero-clonan-mas-de-100-por-hora/",
+    "source": "El Financiero",
+    "published": "2026-12-13T14:30:09+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 74,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami",
+    "summary": "US-China talks on AI have stalled ahead of the Xi-Trump meeting in Miami. Washington's chip-access rules and the Nvidia scandal are complicating the dialogue.",
+    "link": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-13T14:00:07+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "San Francisco Rents Surge 22% Amid AI Boom",
+    "summary": "Median San Francisco rents are up 22% year on year as the AI wealth boom, fueled in part by Anthropic's IPO, reshapes the housing market. Tenants face steep increases and landlord buyouts across the Bay Area.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-13/san-francisco-rents-surge-22-amid-ai-boom-video",
+    "source": "Bloomberg",
+    "published": "2026-12-13T13:22:03+00:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 61,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Emerging-Market Rally Has Room to Run, Wall Street Banks Say",
+    "summary": "Emerging-market bonds are on track to beat developed-market peers for a sixth straight year. Several big Wall Street banks forecast double-digit returns from local-currency EM debt in 2027.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-13/emerging-market-rally-has-room-to-run-wall-street-banks-say",
+    "source": "Bloomberg",
+    "published": "2026-12-13T13:00:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 64,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Van más de 30 clausuras en Quintana Roo contra desarrollos inmobiliarios ilegales",
+    "summary": "Profepa reporta 32 predios clausurados en Quintana Roo por cambio de uso de suelo sin permiso, dentro de un operativo que cerró 83 predios en la Península de Yucatán. Se presentaron denuncias penales y se ordenaron medidas de reparación del daño, un riesgo creciente para desarrollos turísticos e inmobiliarios en la región.",
+    "link": "https://www.eleconomista.com.mx/estados/30-clausuras-quintana-roo-desarrollos-inmobiliarios-ilegales-20261213-848727.html",
+    "source": "El Economista",
+    "published": "2026-12-13T12:54:24-06:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 70,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Fermat Gains 10% as Bets on Catastrophe Bonds Defy Market Turmoil",
     "summary": "Fermat, the largest hedge-fund manager in insurance-linked securities, is up more than 10% this year as catastrophe bonds prove resilient to market turmoil driven by AI-investment anxiety.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-13/fermat-gains-10-as-bets-on-catastrophe-bonds-defy-market-turmoil",
@@ -11,6 +88,17 @@
     "light": true
   },
   {
+    "title": "¿Vas a enviar dinero? La nueva forma de hacer transferencias bancarias desde el 14 de diciembre",
+    "summary": "A partir del 14 de diciembre, Banxico pone en marcha nuevas disposiciones para transferencias bancarias desde el celular. Será posible enviar dinero con el número de celular o un código QR, sin conocer la CLABE ni el número de cuenta, y se uniformará el proceso en apps bancarias y no bancarias.",
+    "link": "https://www.eleconomista.com.mx/finanzaspersonales/vas-enviar-dinero-nueva-forma-transferencias-bancarias-14-diciembre-20261213-848592.html",
+    "source": "El Economista",
+    "published": "2026-12-13T12:07:26-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 86,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "European banks lack continental scale. Can they bulk up?",
     "summary": "European banks still lack continental scale: consolidation is under way, but only country by country rather than across borders. The piece asks whether the sector can bulk up.",
     "link": "https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up",
@@ -20,6 +108,61 @@
     "relevance_score": 72,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Organizaciones populares, movimientos de vivienda y colectivos ciudadanos respaldan el PGD y la Ley de Rentas Justas",
+    "summary": "Organizaciones de vivienda, colectivos y académicos respaldaron el Plan General de Desarrollo 2027-2047 de la CDMX y la Ley de Rentas Justas. Piden al Congreso capitalino garantizar el derecho al arraigo y combatir la gentrificación, con implicaciones para el mercado de renta en la ciudad.",
+    "link": "https://www.eleconomista.com.mx/politica/organizaciones-populares-movimientos-vivienda-colectivos-ciudadanos-respaldan-pgd-ley-rentas-justas-20261213-848720.html",
+    "source": "El Economista",
+    "published": "2026-12-13T11:04:18-06:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 68,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Dónde invertir en 2027: SURA Investments apuesta por el S&P 500 y la deuda de América Latina",
+    "summary": "SURA Investments mantiene su apuesta por acciones de EU ligadas al ciclo de inversión en IA y ve en la deuda soberana latinoamericana una de las principales oportunidades de 2027. Anticipa retornos de dos dígitos para el S&P 500 y rendimientos en dólares cercanos a 7.7% en renta fija de la región.",
+    "link": "https://www.bloomberglinea.com/mercados/donde-invertir-en-2027-sura-investments-apuesta-por-el-sp-500-y-la-deuda-de-america-latina/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-13T11:00:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Kashkari no ve indicios de que el sector de la Inteligencia Artificial sea una burbuja",
+    "summary": "Neel Kashkari, presidente de la Fed de Minneapolis, dijo en CBS que por ahora no ve indicios de que el sector de inteligencia artificial sea una 'burbuja total'.",
+    "link": "https://www.eleconomista.com.mx/economia/kashkari-ve-indicios-sector-inteligencia-artificial-sea-burbuja-20261213-848718.html",
+    "source": "El Economista",
+    "published": "2026-12-13T10:45:57-06:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Las 5 tendencias tecnológicas que marcarán el 2027",
+    "summary": "El informe TechnoVision de Capgemini prevé que en 2027 la IA pase de asistente a tecnología capaz de decidir y ejecutar acciones de forma autónoma. Las empresas buscarán más autonomía en procesos y operaciones, lo que abrirá retos de gobernanza, seguridad y responsabilidad.",
+    "link": "https://www.eleconomista.com.mx/tecnologia/5-tendencias-tecnologicas-marcaran-20261213-848605.html",
+    "source": "El Economista",
+    "published": "2026-12-13T10:00:00-06:00",
+    "category": "AI & Agents",
+    "relevance_score": 78,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "¿Cómo funcionará la nueva Clave Única Catastral en México?",
+    "summary": "Desde el 1 de enero de 2027 las autoridades catastrales deberán asignar una Clave Única Catastral a predios y unidades inmobiliarias, según lineamientos de Sedatu y la Agencia de Transformación Digital. Busca homologar la identificación de inmuebles y vincular los catastros con los registros públicos de la propiedad, algo relevante para la originación y garantía hipotecaria.",
+    "link": "https://www.eleconomista.com.mx/econohabitat/funcionara-nueva-clave-unica-catastral-mexico-20261213-848666.html",
+    "source": "El Economista",
+    "published": "2026-12-13T09:00:00-06:00",
+    "category": "Mortgage / Housing Finance",
+    "relevance_score": 76,
+    "language": "es",
+    "light": false
   },
   {
     "title": "Saudi Billionaire Offers to Buy Wealth Fund Stake in Riyad Bank",
@@ -5353,149 +5496,6 @@
     "published": "2026-12-03T16:41:50+00:00",
     "category": "AI & Agents",
     "relevance_score": 70,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "JPMorgan Signals Qualtrics Loan to Stay ‘Hung’ After Low Bids",
-    "summary": "JPMorgan paused a bond deal for software firm Qualtrics after investor talks broke down over pricing, signaling the loan will stay 'hung' on its books.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-03/jpmorgan-signals-qualtrics-loan-to-stay-hung-after-low-bids",
-    "source": "Bloomberg",
-    "published": "2026-12-03T16:41:46+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Cliffwater Caps Fund for Fourth Straight Quarter as 15% Want Out",
-    "summary": "Cliffwater's flagship private credit fund capped redemptions for a fourth straight quarter after investors sought to pull about 15% of shares — another sign of liquidity strain in private credit.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-03/cliffwater-caps-fund-for-fourth-straight-quarter-as-15-want-out",
-    "source": "Bloomberg",
-    "published": "2026-12-03T16:12:21+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "MiniMax Unveils New AI Model Built to Run on Chinese Chips",
-    "summary": "MiniMax launched its latest foundation model, built to run on Chinese chips. It is the first major upgrade from a Chinese lab since the US imposed new curbs on access to cutting-edge AI accelerators.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips",
-    "source": "Bloomberg",
-    "published": "2026-12-03T15:52:13+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Bank of America CEO Says Cybersecurity Is Top Priority",
-    "summary": "Bank of America CEO Brian Moynihan said cybersecurity in the age of AI is top of mind for the bank. He spoke with Wall Street Week host David Westin.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-03/bank-of-america-ceo-says-cybersecurity-is-top-priority-video",
-    "source": "Bloomberg",
-    "published": "2026-12-03T15:50:45+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "DeepSeek May Limit Open-Source Releases Citing Safety Issues",
-    "summary": "DeepSeek said it may no longer make all of its models open source, citing safety concerns including cyberattacks.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues",
-    "source": "Bloomberg",
-    "published": "2026-12-03T15:29:15+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "What Bill Gates expects from AI",
-    "summary": "The Economist interviews Microsoft co-founder Bill Gates on what he expects from artificial intelligence.",
-    "link": "https://www.economist.com/business/2026/12/03/what-bill-gates-expects-from-ai",
-    "source": "The Economist",
-    "published": "2026-12-03T13:57:54+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 70,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Marketers are rethinking advertising for the AI age",
-    "summary": "Marketers are rethinking advertising for the AI age, and Silicon Valley is well placed to cash in.",
-    "link": "https://www.economist.com/business/2026/12/03/marketers-are-rethinking-advertising-for-the-ai-age",
-    "source": "The Economist",
-    "published": "2026-12-03T13:57:54+00:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Lessons for boards from Nvidia and Berkshire Hathaway",
-    "summary": "The Economist draws board lessons from Nvidia and Berkshire Hathaway. It argues that structure, tenure and liability can all shore up directors' independent-mindedness.",
-    "link": "https://www.economist.com/business/2026/12/03/lessons-for-boards-from-nvidia-and-berkshire-hathaway",
-    "source": "The Economist",
-    "published": "2026-12-03T13:57:54+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 74,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Salario mínimo en México castiga la experiencia laboral de profesionistas y técnicos",
-    "summary": "El aumento acelerado del salario mínimo en México ha sacado a millones de la pobreza, pero ha compactado los tabuladores salariales. Esto castiga la experiencia laboral de profesionistas y técnicos.",
-    "link": "https://www.bloomberglinea.com/latinoamerica/mexico/salario-minimo-en-mexico-castiga-la-experiencia-laboral-de-profesionistas-y-tecnicos/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-03T13:45:38+00:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Mexico Startups (Rintin, Aviva, Stori) Chase 55 Million Without Access to Credit",
-    "summary": "A new generation of Mexican microcredit startups — including Rintin, Aviva and Stori — is targeting the roughly 55 million people without access to credit. They aim at socioeconomic segments long considered too hard for traditional banks to reach, such as informal merchants and cash-based shops.",
-    "link": "https://www.bloomberg.com/news/features/2026-12-03/mexico-startups-rintin-aviva-stori-chase-55-million-without-access-to-credit",
-    "source": "Bloomberg",
-    "published": "2026-12-03T12:30:18+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 90,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Anthropic to Open AI Lab in India to Work With Government",
-    "summary": "Anthropic will set up an AI lab in India to work with state agencies and research institutes. The goal is to bring the technology closer to consumers in the world's most populous country.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-to-open-ai-lab-in-india-to-work-with-government",
-    "source": "Bloomberg",
-    "published": "2026-12-03T12:25:08+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 82,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "¿Por qué la prisa para proteger el cifrado frente a la IA y a las computadoras cuánticas?",
-    "summary": "Agencias de ciberseguridad, bancos y tecnológicas instan a sustituir los sistemas de clave que protegen la banca en línea, la mensajería y las actualizaciones de software. Advierten que las computadoras cuánticas podrían descifrarlos y que los avances en IA han agravado la preocupación.",
-    "link": "https://www.eleconomista.com.mx/tecnologia/prisa-proteger-cifrado-frente-ia-computadoras-cuanticas-20261203-847158.html",
-    "source": "El Economista",
-    "published": "2026-12-03T12:23:09-06:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 74,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Is AI to blame for the graduate recession?",
-    "summary": "The Economist asks whether AI is behind the weak job market for new graduates. Its analysis suggests the trouble may have started earlier, with the shift to remote work in the Zoom era rather than ChatGPT.",
-    "link": "https://www.economist.com/finance-and-economics/2026/12/03/is-ai-to-blame-for-the-graduate-recession",
-    "source": "The Economist",
-    "published": "2026-12-03T12:15:43+00:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 72,
     "language": "en",
     "light": true
   }
