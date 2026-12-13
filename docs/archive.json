@@ -1,5 +1,38 @@
 [
   {
+    "title": "Fermat Gains 10% as Bets on Catastrophe Bonds Defy Market Turmoil",
+    "summary": "Fermat, the largest hedge-fund manager in insurance-linked securities, is up more than 10% this year as catastrophe bonds prove resilient to market turmoil driven by AI-investment anxiety.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-13/fermat-gains-10-as-bets-on-catastrophe-bonds-defy-market-turmoil",
+    "source": "Bloomberg",
+    "published": "2026-12-13T12:15:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 60,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "European banks lack continental scale. Can they bulk up?",
+    "summary": "European banks still lack continental scale: consolidation is under way, but only country by country rather than across borders. The piece asks whether the sector can bulk up.",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up",
+    "source": "The Economist",
+    "published": "2026-12-13T11:27:47+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 72,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Saudi Billionaire Offers to Buy Wealth Fund Stake in Riyad Bank",
+    "summary": "Prince Alwaleed Bin Talal's investment company offered to buy a stake in Riyad Bank, one of Saudi Arabia's largest lenders, from the Public Investment Fund for 14.3 billion riyals ($3.8 billion).",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-13/kingdom-holding-in-pact-to-buy-riyad-bank-stake-from-wealth-fund",
+    "source": "Bloomberg",
+    "published": "2026-12-13T06:38:15+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 66,
+    "language": "en",
+    "light": true
+  },
+  {
     "title": "Kremlin-backed fintech laundered $10bn using Tether",
     "summary": "A Kremlin-backed scheme called A7 laundered about $10bn using the USDT stablecoin to help Russian businesses pay for imports despite western sanctions. The case highlights stablecoins' role in sanctions evasion.",
     "link": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1",
@@ -29,6 +62,17 @@
     "published": "2026-12-13T05:00:09+00:00",
     "category": "Leadership & Future of Work",
     "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "How AI is helping bosses hack Christmas",
+    "summary": "Senior executives share how they use AI tools to sift emails, manage festive rotas and handle holiday shopping, a snapshot of everyday AI adoption among leaders.",
+    "link": "https://www.ft.com/content/39f01a38-644d-4765-bfff-d9949eb7c6a6?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-13T05:00:09+00:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 66,
     "language": "en",
     "light": true
   },
@@ -143,6 +187,17 @@
     "light": true
   },
   {
+    "title": "De Itaú a Cielo: las mejores empresas financieras para trabajar en Brasil, según GPTW",
+    "summary": "Itaú Unibanco, Banco BV, MAG Seguros, Sicoob Metropolitano y Cielo encabezan el ranking GPTW de mejores instituciones financieras para trabajar en Brasil; 60 de 386 participantes fueron reconocidas.",
+    "link": "https://www.bloomberglinea.com/negocios/de-itau-a-cielo-las-mejores-empresas-financieras-para-trabajar-en-brasil-segun-gptw/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-12T14:53:30+00:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 60,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "AI Boom Spurs ‘Revenge of the Physical World’",
     "summary": "I Squared Capital's Sadek Wahba sees long-term opportunity in AI-driven demand for power, data centers and physical infrastructure. His firm favors smaller data center projects as investors grow more selective.",
     "link": "https://www.bloomberg.com/news/videos/2026-12-12/ai-boom-spurs-revenge-of-the-physical-world-video",
@@ -185,6 +240,17 @@
     "relevance_score": 80,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "YM House / Leo Romano",
+    "summary": "YM House in Goiânia, Brazil, uses vertical louvers, a vegetated roof and a translucent volume to filter the street while opening fully to the garden, balancing privacy with light and landscape.",
+    "link": "https://www.archdaily.com/1189731/ym-house-leo-romano",
+    "source": "ArchDaily",
+    "published": "2026-12-12T13:00:00+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 60,
+    "language": "en",
+    "light": false
   },
   {
     "title": "Nvidia’s Business Model Faces Major Overhaul",
@@ -5430,72 +5496,6 @@
     "published": "2026-12-03T12:15:43+00:00",
     "category": "Leadership & Future of Work",
     "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "The AI dilemma: should I speed or should I slow?",
-    "summary": "The FT examines whether companies should accelerate or slow their AI investment. Investors and tech companies themselves appear confused about the right answer.",
-    "link": "https://www.ft.com/content/5446ea55-b028-4ce4-b1c6-67fc35aa2b1c?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-03T12:10:27+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Andreessen Horowitz Leads $50 Million Funding for AI Detection Startup Pangram",
-    "summary": "Pangram Labs, which develops AI-generated content detection technology, raised $50 million in a Series A round led by Andreessen Horowitz.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-03/andreessen-horowitz-leads-50-million-funding-for-ai-detection-startup-pangram",
-    "source": "Bloomberg",
-    "published": "2026-12-03T12:00:03+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Fiebre por IA y última milla aceleran nueva expansión industrial",
-    "summary": "La demanda impulsada por la inteligencia artificial y la logística de última milla está acelerando una nueva ola de expansión del sector inmobiliario industrial en México. La columna repasa cifras de la AMPIP y la continuidad de inversiones y proyectos en los grandes centros de consumo.",
-    "link": "https://www.elfinanciero.com.mx/opinion/claudia-olguin/2026/12/03/fiebre-por-ia-y-ultima-milla-aceleran-nueva-expansion-industrial/",
-    "source": "El Financiero",
-    "published": "2026-12-03T12:00:00+00:00",
-    "category": "Real Estate & Foreign Buyers",
-    "relevance_score": 72,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "AI Firms Push Agents But Banks, Companies Warn of Risks",
-    "summary": "AI companies are pushing ahead with releases of autonomous digital agents, while banks and corporates warn about the risks. A central open question is who bears liability when an agent's actions go wrong.",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-12-03/ai-firms-push-agents-but-banks-companies-warn-of-risks",
-    "source": "Bloomberg",
-    "published": "2026-12-03T11:36:02+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 88,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Global Bonds Rally as Bitcoin Plunge Spurs Demand for Havens",
-    "summary": "Global government bonds extended gains after AI-related security concerns triggered a steep selloff in Bitcoin and banking stocks. Investors moved into safer assets amid the risk-off mood.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-03/global-bonds-rally-as-bitcoin-plunge-spurs-demand-for-havens",
-    "source": "Bloomberg",
-    "published": "2026-12-03T11:18:39+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "EU Escalates Meta Probe Over AI Scams on Facebook, Instagram",
-    "summary": "Preliminary EU findings say Meta failed to crack down on AI-generated advertising scams on Facebook and Instagram. The escalated probe could lead to a significant fine for the company.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-03/eu-escalates-meta-probe-over-ai-scams-on-facebook-instagram",
-    "source": "Bloomberg",
-    "published": "2026-12-03T11:00:00+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 74,
     "language": "en",
     "light": true
   }
