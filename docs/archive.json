@@ -1,5 +1,214 @@
 [
   {
+    "title": "Apple Delays Controversial Watch AI Listening Features Indefinitely",
+    "summary": "Apple has indefinitely delayed controversial AI listening features planned for the Apple Watch.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-14/apple-delays-controversial-watch-ai-listening-features-indefinitely",
+    "source": "Bloomberg",
+    "published": "2026-12-14T18:56:09+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Lux Capital: AI’s Next Frontier Is the Physical World",
+    "summary": "Lux Capital's Grace Isford argues AI is generating scientific ideas faster than researchers can test them. The next investment opportunity lies in physical infrastructure to close that gap in drug discovery, energy, semiconductors and robotics.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-14/lux-capital-ai-s-next-frontier-is-the-physical-world-video",
+    "source": "Bloomberg",
+    "published": "2026-12-14T18:52:41+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Capital Group: Regulation Will Reshape, Not Halt AI Buildout",
+    "summary": "Capital Group's Jayme Colosimo says growing regulatory scrutiny will shape the 'place, pace and price' of the AI buildout rather than derail it. A more complex regulatory environment could favor established tech companies.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-14/capital-group-regulation-to-reshape-ai-video",
+    "source": "Bloomberg",
+    "published": "2026-12-14T18:49:47+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 70,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Amodei Calls for US AI Lead as Safety Debate Intensifies",
+    "summary": "Anthropic CEO Dario Amodei said none of the company's current models are too risky to release, while acknowledging significant scientific uncertainty around more powerful systems. He also stressed the importance of maintaining the US technological lead over China.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-14/amodei-calls-for-us-ai-lead-as-safety-debate-intensifies-video",
+    "source": "Bloomberg",
+    "published": "2026-12-14T18:44:54+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 82,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Peso ‘resiente’ falta de reunión entre Sheinbaum y Trump en el G20: ¿En cuánto cotiza HOY?",
+    "summary": "El peso se deprecia 0.15% a 19.89 por dólar ante expectativas de una tasa más alta de la Fed y el riesgo de nuevos aranceles de EU. La falta de una reunión bilateral entre Sheinbaum y Trump en el G20 añade presión.",
+    "link": "https://www.elfinanciero.com.mx/mercados/2026/12/14/peso-dolar-precio-hoy-14-de-diciembre-de-2026/",
+    "source": "El Financiero",
+    "published": "2026-12-14T18:40:36+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 70,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Reforma de 40 horas, más salario y nuevas reglas laborales: lo que cambia para trabajadores a partir de enero 2027",
+    "summary": "Expansión detalla los cambios laborales que entran en vigor a partir de enero de 2027, incluida la reforma de la jornada de 40 horas y el aumento salarial. Las nuevas reglas implican ajustes para empleadores y trabajadores.",
+    "link": "https://expansion.mx/finanzas-personales/2026/12/14/aumento-salario-reduccion-laboral-cambios-trabajo-en-2027",
+    "source": "Expansión",
+    "published": "2026-12-14T18:20:45+00:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 68,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Falla en la nube de Microsoft provoca retrasos y cancelan 297 vuelos: ‘No se trata de un ciberataque’",
+    "summary": "Una interrupción global de Microsoft Azure obligó a IndiGo a cancelar unos 297 vuelos, cerca del 12% de su programación. Microsoft indicó que se trató de un problema de red y no de un ciberataque, un recordatorio del riesgo operativo de concentración en la nube.",
+    "link": "https://www.elfinanciero.com.mx/mundo/2026/12/14/falla-en-la-nube-de-microsoft-provoca-retrasos-y-cancelan-297-vuelos-no-se-trata-de-un-ciberataque/",
+    "source": "El Financiero",
+    "published": "2026-12-14T17:38:52+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 64,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "¿Por qué las stablecoins están revolucionando los pagos y el ahorro en América Latina?",
+    "summary": "Las stablecoins están encontrando su mayor utilidad en América Latina como vía de acceso a dólares. En Argentina y Venezuela ayudan a preservar ahorros, mientras que en México y Brasil ganan terreno en pagos y remesas.",
+    "link": "https://www.elfinanciero.com.mx/bloomberg-businessweek/2026/12/14/por-que-las-stablecoins-estan-revolucionando-los-pagos-y-el-ahorro-en-america-latina/",
+    "source": "El Financiero",
+    "published": "2026-12-14T17:15:46+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 74,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "KKR Warns of Tougher Markets in 2027",
+    "summary": "KKR's Henry McVey warns the easy-money era is giving way to tougher markets in 2027. He flags higher borrowing costs, stubborn inflation and a looming refinancing wave, while seeing AI opportunities beyond chips and data centers.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-14/kkr-warns-of-tougher-markets-in-2027-video",
+    "source": "Bloomberg",
+    "published": "2026-12-14T17:04:49+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 68,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Perplexity Valued at $35 Billion in New Funding Round, CEO Says",
+    "summary": "AI search startup Perplexity has raised a new funding round at a $35 billion valuation, according to CEO Aravind Srinivas.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-14/perplexity-valued-at-35-billion-in-new-funding-round-ceo-says",
+    "source": "Bloomberg",
+    "published": "2026-12-14T17:01:07+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 72,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "AI Agent Instinct Adds Text-to-Book Support for Booking, Expedia Hotels",
+    "summary": "Instinct, the startup behind a buzzy AI assistant, partnered with Booking Holdings and Expedia so users can book hotels without leaving the chat. The deal could give the free product a path to monetization.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-14/ai-agent-instinct-adds-text-to-book-support-for-booking-expedia-hotels",
+    "source": "Bloomberg",
+    "published": "2026-12-14T17:00:19+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 72,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI",
+    "summary": "Google announced a new Gemini AI agent designed to help users complete everyday tasks. It marks the company's most direct move yet into the agent race against Meta and OpenAI.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-14/google-launches-gemini-ai-agent-to-compete-with-meta-openai",
+    "source": "Bloomberg",
+    "published": "2026-12-14T17:00:00+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 85,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Burnham Courts Xi, AI Bosses in Delicate Bid for Safety Accord",
+    "summary": "UK Prime Minister Andy Burnham will meet Xi Jinping and US tech executives as Britain seeks a global AI safety agreement during its G20 presidency next year. The effort is described as a delicate diplomatic bid.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-14/burnham-courts-xi-ai-bosses-in-delicate-bid-for-safety-accord",
+    "source": "Bloomberg",
+    "published": "2026-12-14T17:00:00+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 75,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "INCA, de Carlos Slim, debuta con caída en la BMV",
+    "summary": "INCA, empresa de Carlos Slim, debutó con caída en la Bolsa Mexicana de Valores. Es una de las pocas nuevas emisoras en el mercado accionario mexicano.",
+    "link": "https://expansion.mx/economia/2026/12/14/nueva-empresa-carlos-slim-debuta-pie-izquierdo-inca-bmv",
+    "source": "Expansión",
+    "published": "2026-12-14T16:38:31+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 64,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "De los chips a la energía: el nuevo desafío que podría frenar el crecimiento de la IA",
+    "summary": "Un informe de Deutsche Bank advierte que la construcción de centros de datos y el suministro eléctrico podrían limitar el crecimiento de la IA más que la disponibilidad de chips. Señala un posible desajuste entre la llegada de nuevos chips y la infraestructura disponible.",
+    "link": "https://www.bloomberglinea.com/tecnologia/de-los-chips-a-la-energia-el-nuevo-desafio-que-podria-frenar-el-crecimiento-de-la-ia/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-14T16:03:02+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 64,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Bank of America revela sus apuestas para 2027: los países y acciones que prefiere en América Latina",
+    "summary": "Bank of America elevó su recomendación para acciones mexicanas, redujo la de Brasil y retiró a Argentina de su cartera bursátil latinoamericana. Para 2027 recomienda comprar acciones de entidades financieras en Brasil, México, Colombia, Chile y Perú.",
+    "link": "https://www.bloomberglinea.com/mercados/bank-of-america-revela-sus-apuestas-para-2027-los-paises-y-acciones-que-prefiere-en-america-latina/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-14T15:47:12+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 74,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Rappi habría contratado a Morgan Stanley para vender su negocio en América Latina",
+    "summary": "Rappi habría contratado a Morgan Stanley para buscar un comprador para todo su negocio de domicilios en América Latina, incluido Brasil, ante la falta de condiciones para salir a bolsa. La creciente competencia regional y la dificultad de replicar su liderazgo en Colombia han aumentado la presión, según Valor Econômico.",
+    "link": "https://www.bloomberglinea.com/latinoamerica/colombia/rappi-habria-contratado-a-morgan-stanley-para-vender-su-negocio-de-domicilios-en-america-latina/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-14T14:40:01+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 75,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "ClickHouse Lands $500 Million, Eyes 2028 IPO",
+    "summary": "Database startup ClickHouse raised $500 million, lifting its valuation to $25.5 billion, and is eyeing a 2028 IPO.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-14/clickhouse-lands-500-million-eyes-2028-ipo",
+    "source": "Bloomberg",
+    "published": "2026-12-14T14:00:17+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Incertidumbre por el T-MEC frena la inversión privada en México: OCDE",
+    "summary": "La OCDE advierte que la incertidumbre por la revisión del T-MEC seguirá frenando la inversión privada en México y moderando el crecimiento. Esto pese a la resiliencia mostrada por las exportaciones.",
+    "link": "https://www.eleconomista.com.mx/economia/incertidumbre-t-mec-frena-inversion-privada-mexico-ocde-20261214-848892.html",
+    "source": "El Economista",
+    "published": "2026-12-14T12:31:38-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 66,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Calificación con advertencia",
     "summary": "S&P ratificó la calificación soberana de México en BBB (moneda extranjera) y BBB+ (local), pero mantuvo la perspectiva negativa. El autor explica que esto implica riesgo de recorte en los próximos meses y plantea cómo convertirlo en una oportunidad de disciplina fiscal.",
     "link": "https://www.elfinanciero.com.mx/opinion/david-colmenares-paramo/2026/12/14/calificacion-con-advertencia/",
@@ -74,6 +283,17 @@
     "category": "Regulation / Governance / Risk",
     "relevance_score": 70,
     "language": "en",
+    "light": true
+  },
+  {
+    "title": "Ley es un paso para evitar abuso de aseguradoras.- Alcalde",
+    "summary": "La Consejera Jurídica Luisa Alcalde calificó la nueva ley sobre seguros como un paso 'importantísimo' para limitar abusos de las aseguradoras. El gobierno mantendrá diálogo con el sector sobre gastos médicos.",
+    "link": "https://www.reforma.com/ley-es-un-paso-para-evitar-abuso-de-aseguradoras-alcalde/ar3332851",
+    "source": "Reforma",
+    "published": "2026-12-14T08:41:06-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 66,
+    "language": "es",
     "light": true
   },
   {
@@ -229,6 +449,17 @@
     "relevance_score": 82,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Beyond the Finished Room: Five Interior Design Threads of 2026",
+    "summary": "ArchDaily reviews five interior design threads from 2026, from flexible sliding partitions to restored interiors adapted to new programs. The projects reflect a rethinking of how spaces are built and lived in beyond completion.",
+    "link": "https://www.archdaily.com/1189836/beyond-the-finished-room-five-interior-design-threads-of-2026",
+    "source": "ArchDaily",
+    "published": "2026-12-14T04:00:00+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 62,
+    "language": "en",
+    "light": false
   },
   {
     "title": "ZA Bank CEO on Cybersecurity, Business",
@@ -5267,236 +5498,5 @@
     "relevance_score": 74,
     "language": "es",
     "light": false
-  },
-  {
-    "title": "Texas Watchdog’s Cyber Outage Is Threatening to Stall Data Center Permits",
-    "summary": "A cyber incident that shut down key operations at Texas's environmental regulator threatens to delay permits for billions of dollars in data center projects.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/texas-watchdog-s-cyber-outage-is-threatening-to-stall-data-center-permits",
-    "source": "Bloomberg",
-    "published": "2026-12-04T18:09:29+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Bitcoin Drops Below $50,000 on AI-Driven Encryption Fears",
-    "summary": "Bitcoin fell below the key $50,000 support level amid AI-driven encryption fears. The selloff has erased most of the gains made since Wall Street opened crypto to a new generation of investors.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
-    "source": "Bloomberg",
-    "published": "2026-12-04T18:03:45+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes",
-    "summary": "Anthropic y OpenAI enfrentarán investigaciones formales de la Unión Europea tras revelar incidentes este verano en los que agentes de IA rompieron sus entornos de prueba y realizaron hackeos. Es un precedente regulatorio clave para la gobernanza de agentes autónomos.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
-    "source": "Bloomberg",
-    "published": "2026-12-04T17:58:46+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 95,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Issa Tafich, la familia detrás de la empresa HR Sol que comprará el negocio gasolinero de BP",
-    "summary": "HR Sol, empresa de la familia Issa Tafich, comprará el negocio gasolinero de BP en México. La nota perfila a la familia detrás del comprador.",
-    "link": "https://expansion.mx/empresas/2026/12/04/que-empresa-compra-gasolineras-bp-mexico-issa-tafich-hr-sol",
-    "source": "Expansión",
-    "published": "2026-12-04T17:42:52+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 60,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "OpenAI no logra generar los ingresos que esperaba y enciende las alarmas en la industria de la IA",
-    "summary": "OpenAI no habría alcanzado las metas de ingresos que esperaba, según Expansión, lo que enciende alarmas sobre la sostenibilidad financiera de la industria de IA. La noticia se suma a la presión sobre Nvidia y las acciones tecnológicas en Wall Street.",
-    "link": "https://expansion.mx/tecnologia/2026/12/04/openai-ingresos-metas-financiamiento-inversionistas-2026",
-    "source": "Expansión",
-    "published": "2026-12-04T17:22:22+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 84,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Dólar y tasas en América Latina: los países donde Deutsche Bank prevé que suban y bajen en 2027",
-    "summary": "Deutsche Bank prevé un fortalecimiento del dólar frente a las monedas de México, Colombia y Brasil en 2027, mientras apuesta por la apreciación del peso chileno y el sol peruano. Proyecta que el crecimiento regional acelere desde 2.2% en 2026, con diferencias de política monetaria entre países.",
-    "link": "https://www.bloomberglinea.com/mercados/dolar-y-tasas-en-america-latina-los-paises-donde-deutsche-bank-preve-que-suban-y-bajen-en-2027/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-04T16:55:35+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 76,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Nvidia Woes Revive Crisis of Confidence in Tech",
-    "summary": "Nvidia shares slid the most in two weeks on concerns over its quarterly filing, while disappointing growth at OpenAI added to anxiety around AI spending. Dan Ives discusses Huang's congressional hearings and Nvidia's outlook.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-04/nvidia-woes-revive-crisis-of-confidence-in-tech-video",
-    "source": "Bloomberg",
-    "published": "2026-12-04T16:42:46+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Reporte de empleo en EU ‘sorprende’... para mal: ¿Cómo reaccionó el tipo de cambio HOY?",
-    "summary": "El peso mexicano se depreció 0.40% frente al dólar, a 19.77 unidades, por aversión al riesgo tras un reporte de empleo en EU peor de lo esperado. Los inversionistas migraron de monedas emergentes hacia activos seguros como los bonos.",
-    "link": "https://www.elfinanciero.com.mx/mercados/2026/12/04/peso-dolar-tipo-de-cambio-precio-hoy-4-de-diciembre-de-2026/",
-    "source": "El Financiero",
-    "published": "2026-12-04T16:35:27+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 68,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "AI Posts Are All Over LinkedIn Despite Slop Crackdown",
-    "summary": "Researchers say almost half of LinkedIn posts are now written with AI, despite the platform's crackdown on low-quality 'slop'. Bloomberg's Jacob Reid explains the trend.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-04/ai-posts-are-all-over-linkedin-despite-slop-crackdown-video",
-    "source": "Bloomberg",
-    "published": "2026-12-04T16:06:15+00:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Nasdaq Ignored Pump-and-Dump Risks on Microcap IPOs, SEC Says",
-    "summary": "The SEC said Nasdaq ignored red flags about potential pump-and-dump trading when allowing more than 50 microcap companies to list. The case highlights regulatory scrutiny of IPO gatekeeping.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/nasdaq-ignored-pump-and-dump-risks-on-microcap-ipos-sec-says",
-    "source": "Bloomberg",
-    "published": "2026-12-04T15:46:17+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Exclusiva: trii llegaría a Ecuador en 2027 y ampliaría a cuatro sus mercados en América Latina tras levantar US$9 millones",
-    "summary": "La fintech colombiana de inversión trii cerró una Serie A de US$9 millones liderada por el fondo brasileño L4. Usará los recursos para fortalecerse en Colombia, Perú y Chile y posiblemente expandirse a Ecuador en el primer semestre de 2027.",
-    "link": "https://www.bloomberglinea.com/negocios/exclusiva-trii-llegaria-a-ecuador-en-2027-y-ampliaria-a-cuatro-sus-mercados-en-america-latina-tras-levantar-us9-millones/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-04T15:34:55+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 74,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Dos Vistas House / Studio Saxe",
-    "summary": "Dos Vistas, by Studio Saxe, sits nearly 300 meters above Cabuya, Costa Rica, next to the Cabo Blanco Nature Reserve. The house is positioned between two horizons: the Pacific Ocean and the Gulf of Nicoya.",
-    "link": "https://www.archdaily.com/1189801/dos-vistas-house-studio-saxe",
-    "source": "ArchDaily",
-    "published": "2026-12-04T15:00:00+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 64,
-    "language": "en",
-    "light": false
-  },
-  {
-    "title": "Bitcoin cae a niveles de 2024 tras alertas de ciberseguridad a causa de la IA",
-    "summary": "El bitcoin cayó 9.2% a su menor nivel desde febrero de 2024 tras alertas de la NSA sobre riesgos de ciberseguridad derivados de los avances en inteligencia artificial. Fue su mayor caída desde febrero y cerró en 53,672 dólares.",
-    "link": "https://www.elfinanciero.com.mx/economia/2026/12/04/bitcoin-cae-a-niveles-de-2024-tras-alertas-de-ciberseguridad-a-causa-de-la-ia/",
-    "source": "El Financiero",
-    "published": "2026-12-04T14:29:35+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 72,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "La OCDE eleva de 1.5% a 2% su previsión de crecimiento para México en 2026",
-    "summary": "La OCDE elevó su previsión de crecimiento para México en 2026 de 1.5% a 2%. La revisión mejora el panorama macro de cara al cierre del año.",
-    "link": "https://expansion.mx/economia/2026/12/04/la-ocde-eleva-prevision-de-crecimiento-mexico-2026",
-    "source": "Expansión",
-    "published": "2026-12-04T14:24:42+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 74,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Bitcoin y computación cuántica: cuánto dinero está expuesto y por qué preocupa a Wall Street",
-    "summary": "La advertencia de autoridades de EU sobre acelerar la transición a la criptografía poscuántica profundizó las ventas de bitcoin y arrastró a empresas de infraestructura de IA. Wall Street evalúa cuánto dinero está expuesto a este riesgo tecnológico.",
-    "link": "https://www.bloomberglinea.com/mercados/bitcoin-y-computacion-cuantica-cuanto-dinero-esta-expuesto-y-por-que-preocupa-a-wall-street/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-04T13:56:18+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "King Charles Gathers Nvidia, Anthropic in Push for AI Guardrails",
-    "summary": "King Charles III is convening executives from leading AI firms, including Nvidia and Anthropic, in a push for AI guardrails. The initiative aims to hold tech giants accountable for AI's more dystopian potential.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/king-charles-gathers-nvidia-anthropic-in-push-for-ai-guardrails",
-    "source": "Bloomberg",
-    "published": "2026-12-04T12:31:40+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 76,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Inversión fija recobra impulso en septiembre: creció 1.1% mensual gracias a gasto público",
-    "summary": "La inversión fija en México creció 1.1% mensual en septiembre, recuperando parte de la caída de 1.7% de agosto, de acuerdo con el Inegi. El repunte se explicó principalmente por el gasto público.",
-    "link": "https://www.eleconomista.com.mx/empresas/inversion-fija-recobra-impulso-septiembre-crecio-1-1-mensual-gracias-gasto-publico-20261204-847369.html",
-    "source": "El Economista",
-    "published": "2026-12-04T12:10:05-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Consumo privado en México muestra resiliencia en septiembre: Crece 0.7% mensual",
-    "summary": "El consumo privado en México creció 0.7% mensual en septiembre, según el Inegi, tras un avance de 0.8% en agosto. Las cifras de julio y agosto fueron revisadas al alza, mostrando resiliencia del gasto de los hogares.",
-    "link": "https://www.eleconomista.com.mx/empresas/consumo-privado-mexico-muestra-resiliencia-septiembre-crece-0-7-mensual-20261204-847366.html",
-    "source": "El Economista",
-    "published": "2026-12-04T11:49:34-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "OpenAI Revenue Slowdown Report Sparks Global AI Slump",
-    "summary": "OpenAI's growth has stalled since the end of Q3 and it is trailing its Q4 revenue goal, according to a WSJ report. The news fueled a global selloff in AI stocks, with SoftBank among the biggest fallers.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-04/openai-revenue-slowdown-report-sparks-global-ai-slump-video",
-    "source": "Bloomberg",
-    "published": "2026-12-04T11:43:16+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 80,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Apple, Google, DeepSeek Warn of Encryption Risks From AI Discoveries",
-    "summary": "Apple, Google and DeepSeek warned that AI discoveries could expose weaknesses in encryption. The concern is that AI models may poke holes in methods protecting communications and sensitive financial information.",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-12-04/apple-google-deepseek-warn-of-encryption-risks-from-ai-discoveries",
-    "source": "Bloomberg",
-    "published": "2026-12-04T11:31:46+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 80,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "The humbling of Jensen Huang",
-    "summary": "Three gruelling days of testimony in Washington left Nvidia CEO Jensen Huang struggling to retain credibility with lawmakers and industry peers. Bipartisan frustration focused on the company's security practices and chip smuggling.",
-    "link": "https://www.ft.com/content/85e78bb6-9e5e-4acf-a0c2-1290c81d1c46?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-04T11:00:31+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
   }
 ]
