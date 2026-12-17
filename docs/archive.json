@@ -1,5 +1,236 @@
 [
   {
+    "title": "Ley de Rentas, son los jóvenes... los jóvenes pobres",
+    "summary": "Columna sobre la recién aprobada Ley de Rentas de la CDMX, que el autor califica como un terremoto para los derechos de los propietarios al fijar condiciones de arrendamiento. La ley se inscribe en el 'derecho al arraigo' impulsado por Clara Brugada e impone un mecanismo de control sobre las rentas.",
+    "link": "https://www.elfinanciero.com.mx/opinion/salvador-camarena/2026/12/17/ley-de-rentas-son-los-jovenes-los-jovenes-pobres/",
+    "source": "El Financiero",
+    "published": "2026-12-17T06:48:21+00:00",
+    "category": "Mortgage / Housing Finance",
+    "relevance_score": 76,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Canada's Banks Have Their Eyes on Europe",
+    "summary": "With Mark Carney steering Canada closer to Europe, Canada's biggest banks are eyeing expansion there. Short Bloomberg video explainer.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-17/canada-s-banks-have-their-eyes-on-europe",
+    "source": "Bloomberg",
+    "published": "2026-12-17T06:13:35+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Think the unthinkable and nationalise AI",
+    "summary": "FT opinion piece arguing that governments should consider nationalising AI. The author contends market forces cannot resolve AI's financial, ethical and existential risks.",
+    "link": "https://www.ft.com/content/caba8381-995f-4172-9af9-b5953913eb25",
+    "source": "Financial Times",
+    "published": "2026-12-17T05:00:17+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 70,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "US and UK banks enjoy $2.2tn boost from watered-down capital rules",
+    "summary": "US and UK banks stand to gain a $2.2tn boost from watered-down capital rules. The deregulation drive under Donald Trump follows years of lobbying against post-crisis reforms.",
+    "link": "https://www.ft.com/content/ac36022c-be20-4b5e-943e-bae562df7d25?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-17T05:00:16+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 78,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Sergey Brin’s remaking of Google",
+    "summary": "FT profile of Sergey Brin's emergence as a key figure in Google's AI strategy. It argues his role marks a shift away from the pursuit of knowledge towards commercial goals.",
+    "link": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-17T05:00:09+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 68,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "¿El dólar podría llegar a 21 pesos en 2027?: Analistas elevan pronóstico del dólar para cierre de 2026",
+    "summary": "La Encuesta Citi de Expectativas elevó a 19.71 pesos por dólar el pronóstico de cierre de 2026, desde 19.25 en la edición previa. Para finales de 2027 la mediana se mantiene en 19.50, con un rango de 18.30 a 21.00 pesos.",
+    "link": "https://www.elfinanciero.com.mx/empresas/2026/12/16/el-dolar-podria-llegar-a-21-pesos-en-2027-analistas-elevan-pronostico-del-dolar-para-cierre-de-2026/",
+    "source": "El Financiero",
+    "published": "2026-12-17T01:59:38+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 76,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Google Went ‘Hardcore’ in Bringing AI to Kids, Documents Show",
+    "summary": "Newly released internal documents show Google pushed aggressively to bring its Gemini chatbot to kids. Some employees were uneasy but feared superiors would frown on safeguards that could slow progress.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/google-went-hardcore-in-bringing-ai-to-kids-documents-show",
+    "source": "Bloomberg",
+    "published": "2026-12-17T01:10:17+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 66,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Inicia operaciones UMusic Hotel Tulum",
+    "summary": "Abrió el UMusic Hotel Tulum, primer hotel de Universal Music Group en Latinoamérica, con inversión cercana a 1,480 millones de pesos. La apertura ocurre en un momento complicado para Tulum por la escasez de turistas.",
+    "link": "https://www.eleconomista.com.mx/empresas/inicia-operaciones-umusic-hotel-tulum-20261217-849468.html",
+    "source": "El Economista",
+    "published": "2026-12-17T00:36:37-06:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 64,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Anthropic Seeks $17 Billion For Nvidia Chips: Sources",
+    "summary": "Anthropic negocia con prestamistas para levantar unos 17,000 millones de dólares para comprar chips de Nvidia, el primer acuerdo dentro de la alianza de 500,000 millones anunciada este año. Apollo, Blackstone y Goldman Sachs estarían estructurando el financiamiento.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-17/anthropic-seeks-17-billion-for-nvidia-chips-sources-video",
+    "source": "Bloomberg",
+    "published": "2026-12-17T00:35:44+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 90,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "MiniMax’s New Model Sparks Valuation Rethink With 150% Rally",
+    "summary": "MiniMax shares have rallied nearly 150% since November on optimism about the Chinese AI lab's low-cost innovation. The surge is prompting a valuation rethink and highlights resilience against US curbs.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/minimax-s-new-model-sparks-valuation-rethink-with-130-rally",
+    "source": "Bloomberg",
+    "published": "2026-12-17T00:00:08+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 64,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Los CFO prevén mayor inflación el próximo año",
+    "summary": "Una encuesta de la Fed a unos 450 CFO muestra que prevén mayor inflación en 2027, aunque mantienen optimismo sobre la economía. Un estudio complementario indica que las empresas podrían subir precios con mayor frecuencia ante presiones de costos.",
+    "link": "https://www.eleconomista.com.mx/economia/cfo-preven-mayor-inflacion-proximo-ano-20261216-849461.html",
+    "source": "El Economista",
+    "published": "2026-12-16T23:55:50-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Chile busca flexibilizar regulación de la IA para atraer mayor inversión",
+    "summary": "El gobierno de José Antonio Kast busca reemplazar la regulación de IA en debate en Chile por un marco más flexible inspirado en EE.UU. El cambio alejaría al país del enfoque preventivo europeo para atraer inversión tecnológica.",
+    "link": "https://www.eleconomista.com.mx/economia/chile-busca-flexibilizar-regulacion-ia-atraer-mayor-inversion-20261216-849458.html",
+    "source": "El Economista",
+    "published": "2026-12-16T23:48:38-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 68,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "El mercado de alquiler de CDMX, bajo nuevas reglas",
+    "summary": "El Congreso de la CDMX aprobó la Ley de Relaciones Inquilinarias y Rentas Justas, que limita los incrementos anuales de renta incluso cuando cambia el inquilino. También regula contratos, garantías y mecanismos de defensa para propietarios y arrendatarios; se aprobó con 40 votos a favor tras más de 20 horas de sesión.",
+    "link": "https://www.eleconomista.com.mx/econohabitat/mercado-alquiler-cdmx-nuevas-reglas-20261216-849453.html",
+    "source": "El Economista",
+    "published": "2026-12-16T23:14:25-06:00",
+    "category": "Mortgage / Housing Finance",
+    "relevance_score": 82,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Telefónica cierra la venta de la filial mexicana a Oxio por 450 mdd, pero financiará el 69% de la compra",
+    "summary": "Telefónica cerró la venta de su filial mexicana a Oxio por 450 millones de dólares. La propia Telefónica financiará el 69% de la compra.",
+    "link": "https://expansion.mx/empresas/2026/12/16/telefonica-cierra-venta-oxio-financiara-compra",
+    "source": "Expansión",
+    "published": "2026-12-16T23:02:33+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 78,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "El dólar alcanza 19.99 pesos antes del último anuncio de política monetaria de 2026 del Banco de México",
+    "summary": "El peso se depreció hasta 19.99 por dólar en la víspera del último anuncio de política monetaria de 2026 de Banxico. La decisión de tasas marcará el cierre del ciclo para el año.",
+    "link": "https://expansion.mx/mercados/2026/12/16/dolar-cotiza-19-99-pesos-antes-decision-banco-de-mexico",
+    "source": "Expansión",
+    "published": "2026-12-16T22:43:53+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 80,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "¿La renta puede subir si cambia el inquilino? Esto establece la nueva Ley de Rentas en CDMX",
+    "summary": "Expansión explica qué establece la nueva Ley de Rentas de la CDMX sobre si la renta puede subir cuando cambia el inquilino. La nota detalla las reglas aplicables a propietarios y arrendatarios.",
+    "link": "https://expansion.mx/finanzas-personales/2026/12/16/aumento-renta-cdmx-cambio-inquilino",
+    "source": "Expansión",
+    "published": "2026-12-16T22:43:03+00:00",
+    "category": "Mortgage / Housing Finance",
+    "relevance_score": 74,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Stocks Rally on Wave of AI Deals, Bonds Slide: Markets Wrap",
+    "summary": "Stocks climbed as a flurry of AI partnerships and financing deals revived appetite for tech shares. Bonds slumped on expectations of tighter global monetary policy and higher oil prices.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
+    "source": "Bloomberg",
+    "published": "2026-12-16T22:13:27+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 68,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "How ChatGPT Memory Works and Where to See What It Saved About You",
+    "summary": "An analysis found ChatGPT's memory feature recorded sensitive details for more than a third of users, despite OpenAI saying it would avoid doing so. The piece explains how the feature works and where users can see what was saved.",
+    "link": "https://www.bloomberg.com/graphics/2026-openai-chatgpt-saves-sensitive-data/",
+    "source": "Bloomberg",
+    "published": "2026-12-16T22:00:32+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 70,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Menos del 10% de proyectos tecnológicos se materializan en México: Gobierno alista fondo millonario para impulsarlos",
+    "summary": "Menos del 10% de los proyectos tecnológicos en México llegan a materializarse. El gobierno prepara un fondo millonario para impulsarlos.",
+    "link": "https://expansion.mx/tecnologia/2026/12/16/mexico-innovacion-tecnologica-500-mdp-convocatoria-2027",
+    "source": "Expansión",
+    "published": "2026-12-16T21:09:08+00:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 60,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Chinese researcher uses OpenAI’s new model to find cracks in encryption",
+    "summary": "A Chinese researcher says he used OpenAI's new model to find a theoretical attack on elliptic curve encryption, which underpins modern digital systems. The case raises AI-cybersecurity concerns.",
+    "link": "https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-16T20:25:34+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 72,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "AMIS rechaza investigación de Comisión Nacional Antimonopolio; niega barreras de competencia en gastos médicos",
+    "summary": "La AMIS rechazó la investigación de la Comisión Nacional Antimonopolio sobre seguros de gastos médicos. La asociación niega que existan barreras a la competencia en el sector.",
+    "link": "https://expansion.mx/economia/2026/12/16/amis-rechaza-investigacion-de-comision-nacional-antimonopolio-niega-barreras-de-competencia-en-gastos-medicos",
+    "source": "Expansión",
+    "published": "2026-12-16T20:14:36+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "The Race to Control AI Has Less Than A Year Left, Ex-Cyber Director Says",
     "summary": "A former US cyber director says the race to control AI has less than a year left — a matter of months, not years.",
     "link": "https://www.bloomberg.com/news/newsletters/2026-12-16/the-race-to-control-ai-has-less-than-a-year-left-ex-cyber-director-says",
@@ -55,6 +286,17 @@
     "light": false
   },
   {
+    "title": "CNA investiga mercado de seguros de gastos médicos y hospitales privados ante indicios de falta de competencia",
+    "summary": "La Comisión Nacional Antimonopolio investiga el mercado de seguros de gastos médicos mayores y hospitales privados por indicios de falta de competencia. La indagatoria apunta a posibles barreras en el sector asegurador mexicano.",
+    "link": "https://expansion.mx/economia/2026/12/16/cna-investiga-mercado-de-seguros-de-gastos-medicos-y-hospitales-privados-ante-indicios-de-falta-de-competencia",
+    "source": "Expansión",
+    "published": "2026-12-16T17:42:14+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 66,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "El dólar se pone en modo ‘Doctor Doom’: Tipo de cambio regresa a los 20 pesos",
     "summary": "El tipo de cambio regresó a 20 pesos por dólar ante la aversión al riesgo, con el peso depreciándose 0.53%. El mercado espera la decisión de Banxico del jueves 17 de diciembre, donde se prevé que mantenga la tasa en 6.25%, dejando el diferencial con la Fed en 200 puntos base.",
     "link": "https://www.elfinanciero.com.mx/mercados/2026/12/16/peso-dolar-precio-hoy-16-de-diciembre-de-2026/",
@@ -86,6 +328,17 @@
     "relevance_score": 62,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "¿Haces home office? En 2027 tu empresa deberá registrar tus horarios de entrada y salida, incluso desde casa",
+    "summary": "A partir de 2027 las empresas deberán registrar electrónicamente los horarios de entrada y salida de sus empleados, incluido el trabajo desde casa. La medida impacta la gestión de personal en esquemas de home office.",
+    "link": "https://expansion.mx/empresas/2026/12/16/registro-electronico-de-trabajadores-home-office",
+    "source": "Expansión",
+    "published": "2026-12-16T17:03:04+00:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
   },
   {
     "title": "Google to Pay $1 Billion, Let Schools Limit AI in Searches",
@@ -152,6 +405,17 @@
     "relevance_score": 76,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Loma Sagrada House / Salagnac Arquitectos",
+    "summary": "Loma Sagrada House by Salagnac Arquitectos turns livestock-damaged land into a regenerative hillside project with minimal earth movement and pile foundations. Several eco-friendly structures allow quick natural regeneration around the buildings.",
+    "link": "https://www.archdaily.com/1013430/loma-sagrada-house-salagnac-arquitectos",
+    "source": "ArchDaily",
+    "published": "2026-12-16T15:00:00+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 62,
+    "language": "en",
+    "light": false
   },
   {
     "title": "OpenAI Says More Websites Grant Access to ChatGPT AI Agents",
@@ -5234,269 +5498,5 @@
     "relevance_score": 80,
     "language": "en",
     "light": true
-  },
-  {
-    "title": "Microsoft, Amazon Cloud Units Hit by EU’s Big Tech Rules",
-    "summary": "EU competition authorities designated Microsoft Azure and Amazon Web Services as gatekeepers under the Digital Markets Act. The cloud units must now comply with strict guardrails against abuse of market power.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/microsoft-amazon-cloud-units-hit-by-eu-s-big-tech-rules",
-    "source": "Bloomberg",
-    "published": "2026-12-08T08:00:00+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "What Mattered in Architecture in 2026? 8 Defining Shifts as Seen by ArchDaily",
-    "summary": "ArchDaily reviews eight defining shifts in architecture in 2026, read through its editorial lens of 'An Architecture of Care' — context, community, memory and ecology — across 4,000 published projects.",
-    "link": "https://www.archdaily.com/1189886/what-mattered-in-architecture-in-2026-8-defining-shifts-as-seen-by-archdaily",
-    "source": "ArchDaily",
-    "published": "2026-12-08T08:00:00+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 62,
-    "language": "en",
-    "light": false
-  },
-  {
-    "title": "JPMorgan Slashes Korean Stock Target by 42% as AI Trade Stutters",
-    "summary": "JPMorgan strategists cut their Korean stock target by 42% on deteriorating investor sentiment toward AI, reversing a series of hikes earlier this year.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/jpmorgan-slashes-kospi-korean-stock-target-ai-trade-stutters",
-    "source": "Bloomberg",
-    "published": "2026-12-08T06:53:56+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "El salario mínimo de 2027 estará en el nivel de 1982",
-    "summary": "El salario mínimo subirá 10.5% en enero a 348.12 pesos diarios, el aumento más bajo en nueve años pero aún muy por encima de la inflación. Enrique Quintana repasa cómo la recuperación, iniciada en 2017, lo lleva al nivel real de 1982.",
-    "link": "https://www.elfinanciero.com.mx/opinion/enrique-quintana/2026/12/08/el-salario-minimo-de-2027-estara-en-el-nivel-de-1982/",
-    "source": "El Financiero",
-    "published": "2026-12-08T06:33:17+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 74,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Anthropic Pact Makes Lab Firm Tecan a Top Stock on AI Drug Bets",
-    "summary": "A partnership with Anthropic has turned Tecan, a struggling Swiss lab-equipment maker, into one of Europe's top-performing stocks on bets around AI-driven drug discovery.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-pact-makes-lab-firm-tecan-top-stock-ai-drug-bets",
-    "source": "Bloomberg",
-    "published": "2026-12-08T06:30:00+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 78,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Chinese smugglers reroute AI chips through Europe",
-    "summary": "A US crackdown on illegal chip trading through south-east Asia has pushed Chinese smugglers to reroute AI chips through Europe, as Beijing's tech sector races to secure computing power.",
-    "link": "https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-08T05:00:29+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Investment-grade inflation",
-    "summary": "Top credit ratings are enabling complex deals that fund the AI boom. The FT warns retirement savings could be at risk from this investment-grade structuring.",
-    "link": "https://www.ft.com/content/d01b989c-c6d6-4597-bb6e-4486629576e7?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-08T05:00:08+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "En tiempos de incertidumbre, medir el riesgo es proteger el futuro",
-    "summary": "Columna sobre el papel del actuario ante riesgos crecientes: cambio climático, ciberataques capaces de detener operaciones, mayor longevidad que presiona pensiones y salud, y volatilidad financiera.",
-    "link": "https://www.elfinanciero.com.mx/economia/2026/12/07/en-tiempos-de-incertidumbre-medir-el-riesgo-es-proteger-el-futuro/",
-    "source": "El Financiero",
-    "published": "2026-12-08T04:45:43+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Suprema Corte entrega victoria al Gobierno de Sheinbaum sobre pago de IVA de empresas extranjeras",
-    "summary": "La SCJN falló por unanimidad que, cuando una empresa extranjera vende bienes a un comprador mexicano, este debe retener y pagar el IVA. El criterio podría generar cientos de millones de dólares en impuestos adicionales para fabricantes como Samsung.",
-    "link": "https://www.elfinanciero.com.mx/bloomberg/2026/12/07/suprema-corte-entrega-victoria-al-gobierno-de-sheinbaum-sobre-pago-de-iva-de-empresas-extranjeras/",
-    "source": "El Financiero",
-    "published": "2026-12-08T02:22:49+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 70,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "La vivienda en renta como condición para un desarrollo económico sólido",
-    "summary": "La vivienda es un motor económico: en 2025 el PIB del sector creció 4.4%, muy por encima del 0.6% de la economía, y generó más de 2.3 millones de empleos según la Cuenta Satélite de Vivienda. El texto plantea la vivienda en renta como condición para un desarrollo económico sólido.",
-    "link": "https://www.eleconomista.com.mx/opinion/vivienda-renta-condicion-desarrollo-economico-solido-20261208-847841.html",
-    "source": "El Economista",
-    "published": "2026-12-08T01:42:32-06:00",
-    "category": "Mortgage / Housing Finance",
-    "relevance_score": 80,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Equifax concreta compra de Círculo de Crédito a Elektra, Coppel y Afirme",
-    "summary": "Equifax concretó la compra de Círculo de Crédito, la sociedad de información crediticia cuyos accionistas incluían a Elektra, Coppel y Afirme. La operación reconfigura el mercado de burós de crédito en México, insumo clave para originación y scoring hipotecario.",
-    "link": "https://expansion.mx/economia/2026/12/07/equifax-concreta-compra-de-circulo-de-credito-a-elektra-coppel-y-afirme",
-    "source": "Expansión",
-    "published": "2026-12-08T01:18:18+00:00",
-    "category": "HIR / Creditaria Competitive Intel",
-    "relevance_score": 94,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "“Tienes un pago pendiente de tu renta”, el nuevo fraude que llega por mensaje SMS en CDMX",
-    "summary": "Un nuevo fraude por SMS en CDMX usa el mensaje “Tienes un pago pendiente de tu renta” para engañar a usuarios. Es un caso de riesgo de fraude y protección al consumidor en pagos de vivienda.",
-    "link": "https://expansion.mx/finanzas-personales/2026/12/07/multa-renta-nuevo-fraude-mensaje-sms-cdmx",
-    "source": "Expansión",
-    "published": "2026-12-08T00:52:48+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "AI Quantum Computing Discoveries Presents Threats to World’s Secrets",
-    "summary": "From spies to bankers, organizations are rushing to upgrade encryption as AI models, quantum computing and recent cyber events sharply compress timelines for post-quantum security.",
-    "link": "https://www.bloomberg.com/news/features/2026-12-08/ai-quantum-computing-discoveries-presents-threats-to-world-s-secrets",
-    "source": "Bloomberg",
-    "published": "2026-12-08T00:08:32+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 80,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Salarios mínimos llegaron a su punto de inflexión: Scotiabank",
-    "summary": "Scotiabank México advierte que los aumentos al salario mínimo llegaron a un punto de inflexión en el que nuevas alzas serían más negativas que positivas para empresas y trabajadores. El ajuste para 2027 será de 10.5%.",
-    "link": "https://www.eleconomista.com.mx/capital-humano/salarios-minimos-llegaron-punto-inflexion-scotiabank-20261208-847777.html",
-    "source": "El Economista",
-    "published": "2026-12-08T00:05:00-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 72,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Trump Administration Moves to Boost Cyber Threat Reporting",
-    "summary": "The Trump administration is issuing a memo to encourage US industry to share more cyber-threat information, amid rising concern over AI tools being used to target agencies and companies.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/trump-administration-moves-to-boost-cyber-threat-reporting",
-    "source": "Bloomberg",
-    "published": "2026-12-08T00:00:29+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 74,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Bancos presentan planes vs amenazas cibernéticas",
-    "summary": "El BCE revisa los planes que presentaron los bancos para enfrentar riesgos de ciberseguridad derivados de los modelos de IA más avanzados, según Claudia Buch. El supervisor pidió en julio a los bancos evaluar su vulnerabilidad ante amenazas cibernéticas de IA de frontera.",
-    "link": "https://www.eleconomista.com.mx/sectorfinanciero/bancos-presentan-planes-vs-amenazas-ciberneticas-20261207-847816.html",
-    "source": "El Economista",
-    "published": "2026-12-07T23:33:51-06:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 86,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "La SCJN avala el doble IVA a maquilas por productos que nunca salen de México, ¿revés para Samsung?",
-    "summary": "La SCJN avaló el doble IVA a maquiladoras por productos que nunca salen de México. El fallo podría representar un revés para empresas como Samsung.",
-    "link": "https://expansion.mx/economia/2026/12/07/scjn-doble-iva-maquiladoras-compras-retorno-virtual",
-    "source": "Expansión",
-    "published": "2026-12-07T23:30:54+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Open Machine CEO Reveals 2027 AI Predictions",
-    "summary": "Open Machine CEO Allie Miller predicts 2027 AI use will shift from building agents to accessing agent capabilities through ready-made tools. She says fewer than 1% of AI users get major value and fewer than 5% of Fortune 500 workers are AI super users.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-07/open-machine-ceo-reveals-2027-ai-predictions-video",
-    "source": "Bloomberg",
-    "published": "2026-12-07T22:30:28+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 84,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Sheinbaum está abierta a trabajar en una reforma fiscal “integral” para 2028: CCE",
-    "summary": "El CCE afirma que la presidenta Sheinbaum está abierta a trabajar en una reforma fiscal integral para 2028. El Gobierno busca llevar las finanzas públicas hacia la consolidación fiscal.",
-    "link": "https://www.bloomberglinea.com/latinoamerica/mexico/sheinbaum-esta-abierta-a-trabajar-en-una-reforma-fiscal-integral-para-2028-cce/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-07T21:44:05+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 63,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Ante aumento del salario mínimo en 2027, empresas elegirán entre informalidad o productividad",
-    "summary": "Ante el alza del salario mínimo en 2027, las empresas tendrán que elegir entre la informalidad o elevar su productividad. El aumento presiona estructuras de costos laborales en México.",
-    "link": "https://expansion.mx/economia/2026/12/07/ante-aumento-del-salario-minimo-en-2027-empresas-elegiran-entre-informalidad-o-productividad",
-    "source": "Expansión",
-    "published": "2026-12-07T20:10:06+00:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Stone and Water House / Manuel Silva Zurita + Kalibra Arquitectura",
-    "summary": "Piedra y Agua reactivates the ruins of a 19th-century border post on the Guadiana River between Spain and Portugal. The project neither restores nor erases the ruin, reusing its stone perimeter and arrow slits.",
-    "link": "https://www.archdaily.com/1189817/stone-and-water-house-manuel-silva-zurita-plus-kalibra-arquitectura",
-    "source": "ArchDaily",
-    "published": "2026-12-07T19:00:00+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 60,
-    "language": "en",
-    "light": false
-  },
-  {
-    "title": "Parque Industrial Alianza atrae inversión nacional y extranjera",
-    "summary": "El Parque Industrial Alianza atrae inversión nacional y extranjera. Señal de la demanda inmobiliaria industrial asociada al nearshoring en México.",
-    "link": "https://expansion.mx/economia/2026/12/07/parque-industrial-alianza-atrae-inversion-nacional-y-extranjera",
-    "source": "Expansión",
-    "published": "2026-12-07T18:40:17+00:00",
-    "category": "Real Estate & Foreign Buyers",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Billions of AI Junk Bonds on Deck From Applied Digital, TeraWulf",
-    "summary": "Data center developers including Applied Digital and TeraWulf are returning to the junk-bond market. The deals end a two-month drought in issuance tied to the AI infrastructure buildout.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-07/billions-of-ai-junk-bonds-on-deck-from-applied-digital-terawulf",
-    "source": "Bloomberg",
-    "published": "2026-12-07T18:11:58+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 68,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "JPMorgan ve un 2027 difícil para América Latina: los países y acciones que prefiere",
-    "summary": "JPMorgan prefiere Chile y Perú en renta variable latinoamericana para 2027, con postura neutral en Brasil, México y Argentina y recomendación de reducir Colombia. Prevé un año desafiante por un dólar fuerte y tasas más altas.",
-    "link": "https://www.bloomberglinea.com/mercados/jpmorgan-ve-un-2027-dificil-para-america-latina-los-paises-y-acciones-que-prefiere/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-07T18:06:07+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 68,
-    "language": "es",
-    "light": false
   }
 ]
