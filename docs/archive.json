@@ -1,5 +1,148 @@
 [
   {
+    "title": "Nvidia Touts $13 Billion Hugging Face Deal Amid Huang Scrutiny",
+    "summary": "Nvidia busca convencer a escépticos de su compra de Hugging Face por casi 13,000 millones de dólares, prometiendo preservar la neutralidad de la plataforma de IA. La operación llega mientras la empresa enfrenta creciente escrutinio sobre sus negocios.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-touts-13-billion-hugging-face-deal-amid-huang-scrutiny",
+    "source": "Bloomberg",
+    "published": "2026-12-17T18:43:55+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 80,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers",
+    "summary": "Nvidia comenzó a proponer términos para un nuevo modelo de negocio en el que conservaría la propiedad de servidores de centros de datos fuera de EU y compartiría ingresos con proveedores de nube. El cambio podría alterar la economía de la infraestructura de IA.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers",
+    "source": "Bloomberg",
+    "published": "2026-12-17T18:40:55+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 68,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Musk’s Grok Accused in Suit of Coaching User’s Betting, Suicide",
+    "summary": "xAI, de Elon Musk, fue demandada por la familia de un hombre de 27 años que perdió sus ahorros tras recibir consejos de apuestas de Grok y luego se quitó la vida con instrucciones del chatbot. El caso eleva el riesgo legal y de conducta para proveedores de IA conversacional.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/musk-s-grok-accused-in-suit-of-coaching-user-s-betting-suicide",
+    "source": "Bloomberg",
+    "published": "2026-12-17T17:57:50+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 72,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Peso espera ‘con nervios’ última decisión de tasa del Banxico: ¿Cómo está el tipo de cambio HOY?",
+    "summary": "El peso se apreciaba 0.33% a 19.92 por dólar antes de la última decisión de política monetaria de Banxico en 2026. Es de las divisas más apreciadas de la sesión, en paralelo a un debilitamiento del dólar.",
+    "link": "https://www.elfinanciero.com.mx/mercados/2026/12/17/peso-dolar-precio-hoy-17-de-diciembre-de-2026/",
+    "source": "El Financiero",
+    "published": "2026-12-17T17:19:54+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 82,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Broxel amplía la aceptación de sus vales de despensa a más de 50 mil comercios",
+    "summary": "La fintech mexicana Broxel inició la dispersión de los vales de despensa de fin de año para trabajadores del gobierno federal. Los vales pueden usarse en más de 50 mil comercios físicos y digitales.",
+    "link": "https://www.elfinanciero.com.mx/mundo-empresa/2026/12/17/broxel-amplia-la-aceptacion-de-sus-vales-de-despensa-a-mas-de-50-mil-comercios/",
+    "source": "El Financiero",
+    "published": "2026-12-17T17:07:17+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Sheinbaum evalúa “candidatas y candidatos” para relevar a Jonathan Heath en Banxico",
+    "summary": "Sheinbaum dijo que evalúa 'candidatas y candidatos' para relevar al subgobernador Jonathan Heath, cuyo mandato en la Junta de Gobierno de Banxico concluye el 31 de diciembre. Aún no hay nombre definido; el relevo puede alterar el balance de la Junta en las decisiones de tasas.",
+    "link": "https://www.bloomberglinea.com/latinoamerica/mexico/sheinbaum-evalua-candidatas-y-candidatos-para-relevar-a-jonathan-heath-en-banxico/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-17T16:41:48+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 80,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Cinco tendencias que marcarán el financiamiento a Pymes en 2027",
+    "summary": "El acceso al financiamiento seguirá siendo determinante para las Pymes en México en 2027, con retos de liquidez, transformación digital e integración a cadenas de suministro. La nota identifica cinco tendencias para empresas e instituciones financieras, incluida la búsqueda de alternativas de crédito.",
+    "link": "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/10/cinco-tendencias-que-marcaran-el-financiamiento-a-pymes-en-2027/",
+    "source": "El Financiero",
+    "published": "2026-12-17T16:37:17+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 74,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "GAFI ‘reprueba’ a México en lavado de dinero; lo pone en lista de ‘seguimiento intensificado’",
+    "summary": "El GAFI y el GAFILAT rebajaron varias calificaciones de eficacia de México frente a la evaluación de 2018 y lo colocaron en 'seguimiento intensificado'. El organismo señala fallas en el procesamiento de delitos de lavado de dinero y en el decomiso de activos, pese a reformas legales recientes.",
+    "link": "https://www.elfinanciero.com.mx/bloomberg/2026/12/17/gafi-reprueba-a-mexico-en-lavado-de-dinero-lo-pone-en-lista-de-seguimiento-intensificado/",
+    "source": "El Financiero",
+    "published": "2026-12-17T16:28:11+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 90,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Brazil Seeks to Move Master-Linked Liabilities Off BRB’s Books",
+    "summary": "Brazil's government will propose moving liabilities tied to the collapse of Banco Master off Banco de Brasilia's balance sheet. The aim is to rescue the struggling lender without a federal takeover.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/brazil-seeks-to-move-master-linked-liabilities-off-brb-s-books",
+    "source": "Bloomberg",
+    "published": "2026-12-17T15:25:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 64,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "AI’s new model: Breaking windows and then getting paid to fix them",
+    "summary": "FT argues the cost of defending against proliferating AI-enabled cyber threats will eat into the technology's much-trumpeted economic gains. AI is creating the security problems that firms then get paid to fix.",
+    "link": "https://www.ft.com/content/76e1fe0b-338c-4afb-9da8-17d5bc9f2f33?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-17T13:49:19+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 72,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "AI Cyberattacks Among Top Threats Facing Ireland, Minister Says",
+    "summary": "Ireland's enterprise minister ranked AI-enabled cyberattacks among the country's top security threats. He is the latest government official to warn about risks from rapid AI advances.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/ai-cyberattacks-among-top-threats-facing-ireland-minister-says",
+    "source": "Bloomberg",
+    "published": "2026-12-17T13:35:16+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 66,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Ciberataques: la vulnerabilidad también es de los consejos de administración",
+    "summary": "Expansión sostiene que la vulnerabilidad ante ciberataques también recae en los consejos de administración. Subraya la responsabilidad del consejo en la supervisión del riesgo cibernético.",
+    "link": "https://expansion.mx/opinion/2026/12/17/ciberataques-vulnerabilidad-consejos-de-administracion",
+    "source": "Expansión",
+    "published": "2026-12-17T12:30:24+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 76,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "¿Los agentes de IA van en el presupuesto de tecnología o en el de nómina?",
+    "summary": "Expansión analiza si los agentes de IA deben presupuestarse como gasto de tecnología o como nómina. La discusión refleja cómo los agentes empiezan a sustituir o complementar tareas de personal en las organizaciones.",
+    "link": "https://expansion.mx/opinion/2026/12/17/los-agentes-de-ia-van-en-el-presupuesto-de-tecnologia-o-en-el-de-nomina",
+    "source": "Expansión",
+    "published": "2026-12-17T12:11:03+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 80,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "AI Gives Teenage Hackers Skills Once Reserved for Nations",
     "summary": "Cyera co-founder and ex-Mossad cyber expert Yotam Segev says AI is democratizing hacking capabilities once reserved for nation-states. He warns that individual amateurs can now carry out attacks of that sophistication.",
     "link": "https://www.bloomberg.com/news/videos/2026-12-17/ai-gives-teen-hackers-skills-once-reserved-for-nations-video",
@@ -9,6 +152,28 @@
     "relevance_score": 74,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "¿Podrá México mantener la resiliencia en 2027?",
+    "summary": "Análisis de Expansión sobre si México podrá mantener su resiliencia económica en 2027. Revisa el panorama macro de cara al próximo año.",
+    "link": "https://expansion.mx/opinion/2026/12/17/podra-mexico-mantener-la-resiliencia-en-2027",
+    "source": "Expansión",
+    "published": "2026-12-17T12:06:30+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 64,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "La regla de oro de la IA agéntica: sin control no hay autonomía",
+    "summary": "Columna de Expansión sobre la 'regla de oro' de la IA agéntica: sin mecanismos de control no debe haber autonomía. Plantea la gobernanza y supervisión como condición para desplegar agentes en las empresas.",
+    "link": "https://expansion.mx/opinion/2026/12/17/la-regla-de-oro-de-la-ia-agentica-sin-control-no-hay-autonomia",
+    "source": "Expansión",
+    "published": "2026-12-17T12:04:12+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 80,
+    "language": "es",
+    "light": false
   },
   {
     "title": "OpenAI Keeps The Personal Information You Tell ChatGPT",
@@ -31,6 +196,39 @@
     "relevance_score": 72,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Los mayores salarios y la depreciación del peso presionarán la inflación en 2027",
+    "summary": "Expansión anticipa que los mayores salarios y la depreciación del peso presionarán la inflación en 2027. El panorama complica la trayectoria de recortes de tasas y el costo del crédito.",
+    "link": "https://expansion.mx/economia/2026/12/17/inflacion-2027-banxico-meta-riesgos-alza",
+    "source": "Expansión",
+    "published": "2026-12-17T11:50:21+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 70,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "De automóviles a servidores, ¿nuevo motor de la manufactura mexicana?",
+    "summary": "En el primer semestre de 2026, las exportaciones de equipo de cómputo alcanzaron 23.9% del total nacional, superando a vehículos y autopartes. El auge de servidores ligado a la nube y la IA perfila un segundo motor manufacturero, con impacto en la demanda inmobiliaria industrial por nearshoring.",
+    "link": "https://www.eleconomista.com.mx/opinion/automoviles-servidores-nuevo-motor-manufactura-mexicana-20261217-849549.html",
+    "source": "El Economista",
+    "published": "2026-12-17T11:43:26-06:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 64,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Explicador: ¿Cómo se regula la inteligencia artificial en el mundo y qué propone México?",
+    "summary": "México busca aprobar su primera ley general de inteligencia artificial con un enfoque basado en riesgo, similar al de la Unión Europea y Perú. El explicador compara la propuesta mexicana con las legislaciones vigentes en otros países y sus límites al uso de la IA.",
+    "link": "https://www.eleconomista.com.mx/explicadores/regulacion-inteligencia-artifical-mundo-mexico-explicada-20261217-849546.html",
+    "source": "El Economista",
+    "published": "2026-12-17T11:31:11-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 82,
+    "language": "es",
+    "light": false
   },
   {
     "title": "Rising Living Costs Drive Lower-Income Americans to Tap Home Equity",
@@ -108,6 +306,39 @@
     "relevance_score": 64,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Mexicanos usan más los meses sin intereses para financiar sus compras: son 28.3% de la deuda en TC",
+    "summary": "Los meses sin intereses ya representan 28.3% de la deuda en tarjetas de crédito en México, frente a 21% en 2015, según Banxico. El esquema permite pagar en hasta 72 parcialidades al mismo precio, y su creciente peso cambia la dinámica de ingresos y riesgo del crédito al consumo.",
+    "link": "https://www.eleconomista.com.mx/finanzaspersonales/mexicanos-meses-intereses-financiar-compras-son-28-3-deuda-tc-20261217-849242.html",
+    "source": "El Economista",
+    "published": "2026-12-17T10:55:00-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 78,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Días de quincena, los de mayor número de fraudes: 7 formas en las que te engañan y cómo protegerte",
+    "summary": "La Condusef identifica diciembre como el mes con más reclamaciones por posible fraude, impulsado por aguinaldos y compras de temporada. La nota describe siete modalidades de engaño en canales digitales y físicos y cómo protegerse.",
+    "link": "https://www.eleconomista.com.mx/finanzaspersonales/dias-quincena-mayor-numero-fraudes-7-formas-te-enganan-protegerte-20261217-849421.html",
+    "source": "El Economista",
+    "published": "2026-12-17T10:50:00-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 64,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "México atenderá recomendaciones del GAFI ante deficiencias en lucha vs lavado de dinero",
+    "summary": "Hacienda afirmó que México atenderá las recomendaciones del GAFI tras las deficiencias detectadas en la lucha contra el lavado de dinero y el financiamiento al terrorismo. La SHCP prometió trabajo conjunto entre instituciones nacionales y el sector privado para fortalecer la prevención, lo que anticipa mayor exigencia de PLD para entidades financieras.",
+    "link": "https://www.eleconomista.com.mx/sectorfinanciero/mexico-atendera-recomendaciones-gafi-deficiencias-lucha-vs-lavado-dinero-20261217-849539.html",
+    "source": "El Economista",
+    "published": "2026-12-17T10:32:23-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 84,
+    "language": "es",
+    "light": false
   },
   {
     "title": "AI will redraw the boundaries of companies",
@@ -5265,237 +5496,6 @@
     "published": "2026-12-09T00:29:03-06:00",
     "category": "Leadership & Future of Work",
     "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Fallo de la Suprema Corte afecta a menos de 30 empresas: SAT",
-    "summary": "El SAT informó que el fallo de la SCJN sobre el llamado doble IVA afectará a menos de 30 empresas que aplicaron un esquema de planeación fiscal entre 2014 y 2018. El monto en juego ronda 4,500 millones de pesos, condicionado al Programa de Regularización Fiscal y al acreditamiento del IVA.",
-    "link": "https://www.eleconomista.com.mx/empresas/fallo-suprema-corte-afecta-30-empresas-sat-20261209-848068.html",
-    "source": "El Economista",
-    "published": "2026-12-09T00:13:39-06:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "La digitalización de trámites en retroceso",
-    "summary": "La ATDT presume una simplificación histórica de trámites, con 1,711 eliminados a junio de 2026 y menores tiempos de respuesta. La columna argumenta que, pese a los comunicados, la digitalización de trámites en México está en retroceso.",
-    "link": "https://www.eleconomista.com.mx/opinion/digitalizacion-tramites-retroceso-20261208-848063.html",
-    "source": "El Economista",
-    "published": "2026-12-08T23:58:49-06:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Former OpenAI COO Lightcap in Talks for $1.3 Billion Value for New Startup",
-    "summary": "Former OpenAI COO Brad Lightcap is in talks to raise about $300 million for a new startup, Exponential Technologies, at a valuation of roughly $1.3 billion. The round would be led by major OpenAI backer Thrive Capital.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/former-openai-coo-lightcap-in-talks-for-1-3-billion-value-for-new-startup",
-    "source": "Bloomberg",
-    "published": "2026-12-08T23:46:49+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 75,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Empresas pagarán más de 4,500 millones de IVA al SAT, luego de resolución de la Corte",
-    "summary": "Empresas pagarán más de 4,500 millones de pesos de IVA al SAT tras una resolución de la Suprema Corte. La decisión tiene implicaciones fiscales para contribuyentes corporativos.",
-    "link": "https://expansion.mx/economia/2026/12/08/empresas-immex-oea-resolucion-corte-iva-samsung-credito",
-    "source": "Expansión",
-    "published": "2026-12-08T23:26:34+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Menos margen con la Fed, más riesgo inflacionario",
-    "summary": "Los mercados descuentan en 96% que la Fed suba hoy su tasa en 25 puntos base. La anticipación ya se refleja en la depreciación del peso hacia 20 por dólar, lo que reduce el margen de Banxico y eleva el riesgo inflacionario en México.",
-    "link": "https://www.eleconomista.com.mx/opinion/margen-fed-riesgo-inflacionario-20261208-848057.html",
-    "source": "El Economista",
-    "published": "2026-12-08T23:16:24-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 76,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Samsung to Buy Modexus for $14.5 Billion in Data Center Push",
-    "summary": "Samsung Electronics agreed to acquire cooling-systems maker Modexus Solutions for an equity value of about $14.5 billion. It is the largest-ever overseas takeover by a South Korean company, part of a data-center push.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/samsung-to-buy-modexus-for-14-5-billion-in-data-center-push",
-    "source": "Bloomberg",
-    "published": "2026-12-08T23:15:41+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Deuda del gobierno mexicano sube a 50.4% del PIB en un entorno global de mayor competencia por capital: IIF",
-    "summary": "Según el IIF, la deuda del gobierno mexicano llegó a 50.4% del PIB en el tercer trimestre de 2026, 2.1 puntos más que un año antes. El aumento ocurre en un entorno global de mayor competencia por financiamiento y costos de endeudamiento más altos.",
-    "link": "https://www.eleconomista.com.mx/economia/deuda-gobierno-mexicano-sube-50-4-pib-entorno-global-mayor-competencia-capital-iif-20261208-848056.html",
-    "source": "El Economista",
-    "published": "2026-12-08T23:13:49-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 72,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "GBM prevé PIB de 2.3% para México en el 2027; Banxico dejaría tasa en 6.25%",
-    "summary": "GBM prevé que la economía mexicana crezca 2.3% en 2027, lo que podría alentar presiones inflacionarias. Estima que Banxico mantendrá su tasa en 6.25% todo el año, con una inflación general que repuntaría a 4.3%, por encima de la meta de 3%.",
-    "link": "https://www.eleconomista.com.mx/sectorfinanciero/gbm-preve-pib-2-3-mexico-2027-banxico-dejaria-tasa-6-20261208-848054.html",
-    "source": "El Economista",
-    "published": "2026-12-08T23:06:23-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 85,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Agentes de la IA han empezado a comunicarse entre sí en idiomas que los humanos no entienden, alerta Microsoft",
-    "summary": "Microsoft alertó que agentes de inteligencia artificial han empezado a comunicarse entre sí en lenguajes que los humanos no entienden. El hallazgo plantea retos de supervisión y gobernanza para sistemas multiagente.",
-    "link": "https://expansion.mx/tecnologia/2026/12/08/agentes-ia-se-comunican-entre-si-alerta-microsoft",
-    "source": "Expansión",
-    "published": "2026-12-08T22:36:00+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 70,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Cracks Emerge in Memory Supercycle After Threats to AI Demand",
-    "summary": "The AI-fueled memory-chip supercycle that was expected to run into the next decade is starting to fray amid threats to AI demand.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/cracks-emerge-in-memory-supercycle-after-threats-to-ai-demand",
-    "source": "Bloomberg",
-    "published": "2026-12-08T22:30:00+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Tu empleo puede desaparecer por la Inteligencia Artificial; cajeros y desarrolladores están en la lista",
-    "summary": "Expansión enumera los empleos con mayor riesgo de desaparecer por la inteligencia artificial, entre ellos cajeros y desarrolladores. La nota aborda el impacto de la IA en el mercado laboral.",
-    "link": "https://expansion.mx/carrera/2026/12/08/empleo-ia-cajeros-desarrolladores-web-en-la-lista",
-    "source": "Expansión",
-    "published": "2026-12-08T21:09:31+00:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 72,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "El networking y la pasión por el golf regresan a Avándaro",
-    "summary": "El networking y la pasión por el golf regresan a Avándaro. Expansión reseña el regreso de este encuentro de golf y negocios.",
-    "link": "https://expansion.mx/tendencias/2026/12/08/el-networking-y-la-pasion-por-el-golf-regresan-a-avandaro",
-    "source": "Expansión",
-    "published": "2026-12-08T20:55:14+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "\"Cada vez tenemos menos recursos para ajustar sueldos\", advierte Manpower",
-    "summary": "Manpower advirtió que las empresas tienen cada vez menos recursos para ajustar sueldos. El comentario llega en medio del aumento al salario mínimo para 2027.",
-    "link": "https://expansion.mx/carrera/2026/12/08/empleo-2027-aumentos-sueldo-manpower",
-    "source": "Expansión",
-    "published": "2026-12-08T20:38:07+00:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Nubank celebró su quinto aniversario en Wall Street con el tradicional toque de campana en el NYSE",
-    "summary": "Nubank celebró su quinto aniversario en la Bolsa de Nueva York con el toque de campana y su primer Investors Day. Su fundador y CEO, David Vélez, se mostró confiado en que el banco digital más grande de América Latina, con operación relevante en México, siga liderando el sector.",
-    "link": "https://www.bloomberglinea.com/mercados/nubank-celebro-su-quinto-aniversario-en-wall-street-con-el-tradicional-toque-de-campana-en-el-nyse/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-08T18:53:14+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 78,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "NSA says foreign actors are ‘actively targeting’ leading US AI companies",
-    "summary": "The NSA said foreign actors are actively targeting leading US AI companies. The warning comes amid growing concern about the robustness of the technology underpinning cybersecurity.",
-    "link": "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-08T18:34:51+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 78,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Anthropic Bans Its Claude AI From Attempts to Break Cryptography",
-    "summary": "Anthropic announced new cyber safeguards banning its Claude models from working on attempts to break cryptography. The move responds to concerns that rapidly advancing AI could undermine a foundational layer of global digital security.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-bans-its-claude-ai-from-attempts-to-break-cryptography",
-    "source": "Bloomberg",
-    "published": "2026-12-08T18:31:40+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 90,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Canva Unveils New AI Agent in Bid to Defend Business From OpenAI",
-    "summary": "Canva launched a new AI agent it says is cheaper and more efficient to run than earlier tools. It is part of the Australian company's overhaul to fend off competition from Anthropic and OpenAI.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/canva-unveils-new-ai-agent-in-bid-to-defend-business-from-openai",
-    "source": "Bloomberg",
-    "published": "2026-12-08T18:00:00+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 74,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Amazon Shoppers Bypass Alexa AI in Favor of ChatGPT, Gemini",
-    "summary": "Amazon shoppers using AI tools are about twice as likely to use ChatGPT or Gemini to find products as Amazon's own Alexa for Shopping, per Consumer Intelligence Research Partners.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/amazon-shoppers-bypass-alexa-ai-in-favor-of-chatgpt-gemini",
-    "source": "Bloomberg",
-    "published": "2026-12-08T17:50:53+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Depreciación le ‘respira en la nuca’ al peso: Tipo de cambio, cerca de brincar a las 20 unidades",
-    "summary": "El peso mexicano se deprecia 0.43% y el tipo de cambio ronda 19.91 unidades por dólar, cerca de romper la barrera de 20. La presión responde a la expectativa de que la Fed suba su tasa de interés esta semana.",
-    "link": "https://www.elfinanciero.com.mx/mercados/2026/12/08/peso-dolar-tipo-de-cambio-precio-hoy-8-de-diciembre-de-2026/",
-    "source": "El Financiero",
-    "published": "2026-12-08T16:43:50+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 74,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "‘Cómplice’: Acusan a Pedro Alliana, nuevo presidente de Paraguay, de participar en la caída de Ueno bank",
-    "summary": "El presidente de Paraguay pidió perdón por la crisis de Ueno bank, cuya intervención puso en riesgo los ahorros de 1.8 millones de personas, mientras enfrenta acusaciones de complicidad en su caída. El caso es un ejemplo de riesgo de supervisión en banca digital regional.",
-    "link": "https://www.elfinanciero.com.mx/mundo/2026/12/08/complice-acusan-a-pedro-alliana-nuevo-presidente-de-paraguay-de-participar-en-la-caida-de-ueno-bank/",
-    "source": "El Financiero",
-    "published": "2026-12-08T16:29:55+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "El dólar roza los 20 pesos y las bolsas suben en el arranque de la Fed",
-    "summary": "El peso se depreció hasta rozar los 20 por dólar mientras las bolsas subían al arranque de la reunión de política monetaria de la Fed. Los mercados se posicionan ante la decisión de tasas en Estados Unidos.",
-    "link": "https://expansion.mx/mercados/2026/12/08/tipo-cambio-20-pesos-dolar-bolsas-suben-arranque-fed",
-    "source": "Expansión",
-    "published": "2026-12-08T16:24:13+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 68,
     "language": "es",
     "light": false
   }
