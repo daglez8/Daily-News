@@ -1,5 +1,159 @@
 [
   {
+    "title": "AI Gives Teenage Hackers Skills Once Reserved for Nations",
+    "summary": "Cyera co-founder and ex-Mossad cyber expert Yotam Segev says AI is democratizing hacking capabilities once reserved for nation-states. He warns that individual amateurs can now carry out attacks of that sophistication.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-17/ai-gives-teen-hackers-skills-once-reserved-for-nations-video",
+    "source": "Bloomberg",
+    "published": "2026-12-17T12:08:45+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 74,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "OpenAI Keeps The Personal Information You Tell ChatGPT",
+    "summary": "OpenAI's ChatGPT retains more sensitive personal information from users than many realize. The piece raises privacy and data-governance questions about consumer AI assistants.",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-17/openai-keeps-the-personal-information-you-tell-chatgpt",
+    "source": "Bloomberg",
+    "published": "2026-12-17T12:02:01+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 72,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Israeli Spyware Firm Used AI to Hack WeChat Users, Report Says",
+    "summary": "Researchers found Israeli spyware firm Candiru used AI tools to exploit a vulnerability in Tencent's WeChat. It is one of the first known cases of spyware companies deploying artificial intelligence in attacks.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/israeli-spyware-firm-used-ai-to-hack-wechat-users-report-says",
+    "source": "Bloomberg",
+    "published": "2026-12-17T12:00:00+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 72,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Rising Living Costs Drive Lower-Income Americans to Tap Home Equity",
+    "summary": "Lower-income Americans are tapping their home equity significantly faster than wealthier homeowners. The borrowing is helping them cope with rising living costs.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/rising-living-costs-drive-lower-income-americans-to-tap-home-equity",
+    "source": "Bloomberg",
+    "published": "2026-12-17T11:30:00+00:00",
+    "category": "Mortgage / Housing Finance",
+    "relevance_score": 72,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "How Chipotle Is Using AI to Make Fast Food Faster",
+    "summary": "Chipotle, like its rivals, is deploying AI to speed up operations and improve margins. A case study in applied enterprise AI for operations.",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-17/how-chipotle-is-using-ai-to-make-fast-food-faster",
+    "source": "Bloomberg",
+    "published": "2026-12-17T11:28:01+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 66,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "CDMX busca más vivienda: Brugada y empresarios preparan nueva ley para atraer inversión",
+    "summary": "El Consejo Coordinador Empresarial y el Gobierno de la CDMX trabajarán en una nueva Ley de Fomento a la Inversión en Vivienda para ampliar la oferta habitacional y dar certeza a la inversión. José Medina Mora (CCE) planteó el objetivo de más inversión, mayor oferta y vivienda asequible.",
+    "link": "https://www.elfinanciero.com.mx/economia/2026/12/17/cdmx-busca-mas-vivienda-brugada-y-empresarios-preparan-nueva-ley-para-atraer-inversion/",
+    "source": "El Financiero",
+    "published": "2026-12-17T11:16:42+00:00",
+    "category": "Mortgage / Housing Finance",
+    "relevance_score": 80,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Falta de vivienda en CDMX: culpa de todos",
+    "summary": "Columna que critica la nueva Ley de Rentas Justas de la CDMX: advierte que traerá muchas leyes y poca vivienda nueva. Sostiene que ampliar la oferta, sobre todo de interés social, requiere mucho más que nuevos marcos legales.",
+    "link": "https://www.elfinanciero.com.mx/opinion/jeanette-leyva/2026/12/17/falta-de-vivienda-en-cdmx-culpa-de-todos/",
+    "source": "El Financiero",
+    "published": "2026-12-17T11:09:57+00:00",
+    "category": "Mortgage / Housing Finance",
+    "relevance_score": 72,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Inteligencia artificial: gigantes tecnológicos sacuden Wall Street",
+    "summary": "En uno de los mayores ciclos de inversión de la historia de EE.UU., la demanda de capital de las tecnológicas para IA está abriendo una nueva era de volatilidad en Wall Street.",
+    "link": "https://www.bloomberg.com/news/features/2026-12-17/inteligencia-artificial-gigantes-tecnologicos-sacuden-wall-street",
+    "source": "Bloomberg",
+    "published": "2026-12-17T11:00:27+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 66,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "¿Rentas justas?",
+    "summary": "Columna sobre la aprobación de la Ley de Rentas Justas en la CDMX, que limita los incrementos anuales de alquiler a la inflación. El gobierno la presenta como medida contra la gentrificación y el desplazamiento.",
+    "link": "https://www.elfinanciero.com.mx/opinion/claudia-olguin/2026/12/17/rentas-justas/",
+    "source": "El Financiero",
+    "published": "2026-12-17T11:00:00+00:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 70,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Europe Fines TikTok Record €1.9 Billion for Addictive Design",
+    "summary": "The EU fined ByteDance's TikTok a record €1.91 billion ($2 billion) for addictive features that keep users hooked. It is the largest fine yet under the bloc's online content rulebook.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/europe-fines-tiktok-record-1-9-billion-for-addictive-design",
+    "source": "Bloomberg",
+    "published": "2026-12-17T11:00:00+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 64,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "AI will redraw the boundaries of companies",
+    "summary": "The Economist argues AI will reshape where companies draw their boundaries — what they do in-house versus buy or outsource — while asking how exactly that will play out. Headline/blurb only.",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-boundaries-of-companies",
+    "source": "The Economist",
+    "published": "2026-12-17T10:26:02+00:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 78,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Rentas justas, ¿para quién?",
+    "summary": "El Congreso de la CDMX aprobó tras más de 20 horas de sesión la Ley de Rentas Justas, que limita el aumento anual de los alquileres a la inflación del año anterior. Lo novedoso es que el tope aplica incluso cuando cambia el inquilino; la columna cuestiona que el debate se reduzca a si topar rentas funciona o no.",
+    "link": "https://www.elfinanciero.com.mx/opinion/raquel-lopez-portillo-maltos/2026/12/17/rentas-justas-para-quien/",
+    "source": "El Financiero",
+    "published": "2026-12-17T09:30:00+00:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 76,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Why Australia Is an Attractive Target for Hackers",
+    "summary": "Hackers accessed data on over 14 million people in about a week and wiped billions off the value of Australia's largest retailer. Bloomberg explains why Australia has become an attractive target and the lessons for other countries.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-17/why-australia-is-an-attractive-target-for-hackers-video",
+    "source": "Bloomberg",
+    "published": "2026-12-17T09:17:57+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 66,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Así cerró la inflación de noviembre 2026 en América Latina, de México a Argentina",
+    "summary": "La inflación ha subido gradualmente en la mayoría de las grandes economías latinoamericanas en noviembre de 2026, impulsada por los combustibles. Venezuela, pese a cerrar en 306.8% anual, muestra una desaceleración importante.",
+    "link": "https://www.bloomberglinea.com/latinoamerica/asi-cerro-la-inflacion-de-noviembre-2026-en-america-latina-de-mexico-a-argentina/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-17T09:00:00+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 68,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Ley de Rentas, son los jóvenes... los jóvenes pobres",
     "summary": "Columna sobre la recién aprobada Ley de Rentas de la CDMX, que el autor califica como un terremoto para los derechos de los propietarios al fijar condiciones de arrendamiento. La ley se inscribe en el 'derecho al arraigo' impulsado por Clara Brugada e impone un mecanismo de control sobre las rentas.",
     "link": "https://www.elfinanciero.com.mx/opinion/salvador-camarena/2026/12/17/ley-de-rentas-son-los-jovenes-los-jovenes-pobres/",
@@ -7,6 +161,28 @@
     "published": "2026-12-17T06:48:21+00:00",
     "category": "Mortgage / Housing Finance",
     "relevance_score": 76,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Anthropic suspende su colaboración con Mercor tras un ciberataque",
+    "summary": "Anthropic suspendió su colaboración con Mercor, startup que provee datos para entrenar modelos de IA, después de que ésta sufriera un ciberataque, según Forbes. Un portavoz de Anthropic dijo que no hay pruebas de que el ataque haya permitido acceder a sus modelos o a datos de clientes.",
+    "link": "https://www.eleconomista.com.mx/tecnologia/anthropic-suspende-colaboracion-mercor-ciberataque-20261217-849498.html",
+    "source": "El Economista",
+    "published": "2026-12-17T06:22:08-06:00",
+    "category": "AI & Agents",
+    "relevance_score": 85,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Trump dice que Amazon y Microsoft podrán suscribir Acuerdo de la Casa Blanca sobre Superinteligencia",
+    "summary": "Trump dijo que Amazon y Microsoft firmarán el Acuerdo de la Casa Blanca sobre Superinteligencia, ya suscrito por Nvidia y OpenAI. El acuerdo no es jurídicamente vinculante, aunque Trump lo describe como 'moralmente vinculante' y busca coordinar a las empresas con la llamada Fuerza de Superinteligencia.",
+    "link": "https://www.eleconomista.com.mx/internacionales/trump-dice-amazon-microsoft-podran-suscribir-acuerdo-casa-blanca-sobre-superinteligencia-20261217-849497.html",
+    "source": "El Economista",
+    "published": "2026-12-17T06:15:58-06:00",
+    "category": "AI & Agents",
+    "relevance_score": 78,
     "language": "es",
     "light": false
   },
@@ -19,6 +195,17 @@
     "category": "Capital Markets & M&A",
     "relevance_score": 62,
     "language": "en",
+    "light": true
+  },
+  {
+    "title": "Se suma MC a Morena a control de las rentas",
+    "summary": "Con el voto de Movimiento Ciudadano, Morena y aliados aprobaron en el Congreso de la CDMX una legislación para controlar las rentas en la ciudad.",
+    "link": "https://www.reforma.com/se-suma-mc-a-morena-a-control-de-las-rentas/ar3334679",
+    "source": "Reforma",
+    "published": "2026-12-17T05:00:37-06:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 64,
+    "language": "es",
     "light": true
   },
   {
@@ -53,6 +240,17 @@
     "relevance_score": 68,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "“Somos líderes, pero hay margen para seguir con crecimiento en el país”: BBVA México",
+    "summary": "José Luis Elechiguerra, director general de BBVA México desde septiembre, afirmó que aunque el banco lidera el sistema aún hay amplio margen de crecimiento en el país. Al cierre de septiembre, la cartera total de la institución creció 12.0%.",
+    "link": "https://www.eleconomista.com.mx/sectorfinanciero/lideres-hay-margen-seguir-crecimiento-pais-bbva-mexico-20261217-849491.html",
+    "source": "El Economista",
+    "published": "2026-12-17T02:24:05-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 84,
+    "language": "es",
+    "light": false
   },
   {
     "title": "¿El dólar podría llegar a 21 pesos en 2027?: Analistas elevan pronóstico del dólar para cierre de 2026",
@@ -154,6 +352,17 @@
     "light": false
   },
   {
+    "title": "Slim salió de compras en 2026, fue por empresas en Brasil y Perú y lanzó una apuesta millonaria por el petróleo mexicano",
+    "summary": "Carlos Slim realizó compras en 2026 de empresas en Brasil y Perú. Además lanzó una apuesta millonaria por el petróleo mexicano.",
+    "link": "https://expansion.mx/empresas/2026/12/16/carlos-slim-compras-empresas-petroleo-mexico-2026",
+    "source": "Expansión",
+    "published": "2026-12-16T22:47:26+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 66,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "El dólar alcanza 19.99 pesos antes del último anuncio de política monetaria de 2026 del Banco de México",
     "summary": "El peso se depreció hasta 19.99 por dólar en la víspera del último anuncio de política monetaria de 2026 de Banxico. La decisión de tasas marcará el cierre del ciclo para el año.",
     "link": "https://expansion.mx/mercados/2026/12/16/dolar-cotiza-19-99-pesos-antes-decision-banco-de-mexico",
@@ -172,6 +381,17 @@
     "published": "2026-12-16T22:43:03+00:00",
     "category": "Mortgage / Housing Finance",
     "relevance_score": 74,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "La IA ya adivina la contraseña del teléfono con solo ver los dedos: esto es lo que hace GPT-6.3 Astra de OpenAI",
+    "summary": "Expansión reporta que GPT-6.3 Astra de OpenAI puede adivinar la contraseña de un teléfono con solo observar el movimiento de los dedos. La capacidad plantea nuevas preocupaciones de seguridad.",
+    "link": "https://expansion.mx/tecnologia/2026/12/16/ia-adivina-la-contrasena-del-telefono-gpt-6-3-astra",
+    "source": "Expansión",
+    "published": "2026-12-16T22:31:57+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 66,
     "language": "es",
     "light": false
   },
@@ -5278,225 +5498,5 @@
     "relevance_score": 68,
     "language": "es",
     "light": false
-  },
-  {
-    "title": "AI Agents Nearing Super-Forecaster Accuracy, Says Mauboussin",
-    "summary": "Morgan Stanley's Michael Mauboussin says AI agents are nearing super-forecaster accuracy. In a Bloomberg interview he also discussed prediction-market behavior and his new book on investing principles.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-08/ai-agents-near-superforecaster-accuracy-says-mauboussin-video",
-    "source": "Bloomberg",
-    "published": "2026-12-08T16:20:48+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 80,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "JPMorgan Sees ‘No Evidence’ of Data Breach After Stock Drop",
-    "summary": "JPMorgan shares pared losses after the bank said it found no evidence of a data breach rumored on social media. The episode shows how quickly unverified cyber claims can move bank stocks.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/jpmorgan-shares-quickly-fall-to-session-low-leading-banks-lower",
-    "source": "Bloomberg",
-    "published": "2026-12-08T16:07:35+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 75,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "SEC Proposes Tweaks for Brokers to Custody More Cryptoassets",
-    "summary": "The SEC proposed changes that would let broker-dealers more easily custody tokenized securities, stablecoins and digital assets like Bitcoin and Ether.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/sec-proposes-tweaks-for-brokers-to-custody-more-cryptoassets",
-    "source": "Bloomberg",
-    "published": "2026-12-08T16:03:51+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 61,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Meta Says Model Muse Ember Is Now Better at Business Tasks",
-    "summary": "Meta said a new version of Muse Ember, its smallest AI model, is now better at basic business tasks.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/meta-says-model-muse-ember-is-now-better-at-business-tasks",
-    "source": "Bloomberg",
-    "published": "2026-12-08T16:00:00+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Deuda global crece y la IA presiona cada vez más: los países más endeudados de América Latina",
-    "summary": "La deuda global alcanzó un máximo histórico de US$372 billones tras crecer más de US$16 billones en los primeros nueve meses de 2026, según el IIF. Los gobiernos enfrentan mayor competencia por capital y costos de financiamiento más altos, con presión adicional de las inversiones en IA.",
-    "link": "https://www.bloomberglinea.com/mercados/deuda-global-crece-y-la-ia-presiona-cada-vez-mas-los-paises-mas-endeudados-de-america-latina/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-08T15:30:00+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "New York Times Sues SpaceX AI Unit for Copyright Violations",
-    "summary": "The New York Times sued SpaceX's AI unit, accusing it of using the paper's articles to train the Grok chatbot without permission.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/new-york-times-sues-spacex-s-ai-unit-for-copyright-infringement",
-    "source": "Bloomberg",
-    "published": "2026-12-08T15:07:25+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 63,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Making second homes great again for billionaires",
-    "summary": "The US Justice Department is challenging New York's proposed pied-à-terre tax on luxury second homes. The FT argues the attack carries risks for millions of ordinary homeowners.",
-    "link": "https://www.ft.com/content/3934371e-5af1-456f-9e84-25d351251ac6?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-08T14:21:37+00:00",
-    "category": "Real Estate & Foreign Buyers",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Diferencia de precios por pagar con tarjeta: ¿cuánto cuesta el sobreprecio frente al efectivo?",
-    "summary": "Cadenas como Costco, Sam's Club y Tiendas 3B aplican un sobreprecio de alrededor de 2% a quien paga con tarjeta de crédito frente a efectivo, débito o CoDi. La práctica convive con la reciente entrada en vigor de la Ley de Economía Digital.",
-    "link": "https://www.eleconomista.com.mx/finanzaspersonales/diferencia-precios-pagar-tarjeta-cuanto-cuesta-sobreprecio-frente-efectivo-20261208-847890.html",
-    "source": "El Economista",
-    "published": "2026-12-08T13:00:00-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 70,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Urgen diputados a Senado no congelar reforma sobre seguros",
-    "summary": "Los coordinadores de los seis grupos parlamentarios en la Cámara de Diputados urgieron al Senado a no congelar la minuta de reforma sobre aseguradoras. El Senado había pospuesto la discusión al menos hasta febrero de 2027.",
-    "link": "https://www.reforma.com/urgen-diputados-a-senado-no-congelar-reforma-sobre-seguros/ar3329322",
-    "source": "Reforma",
-    "published": "2026-12-08T12:53:46-06:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 72,
-    "language": "es",
-    "light": true
-  },
-  {
-    "title": "JPM’s Herr Watching for Dissents in FOMC Rate Decision",
-    "summary": "JPMorgan Asset Management's Kay Herr expects a 25 basis-point Fed rate hike this week. She is watching for dissents amid debate over the size of the move.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-08/jpm-s-herr-watching-for-dissents-in-fomc-rate-decision-video",
-    "source": "Bloomberg",
-    "published": "2026-12-08T12:51:30+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Creación de empleo formal en México se triplicó en noviembre; se generaron 158,564 plazas",
-    "summary": "México generó 158,564 empleos formales en noviembre de 2026, más del triple que un año antes, según el IMSS. El avance, de 0.7% mensual, fue liderado por la contratación permanente, un soporte para la demanda de crédito.",
-    "link": "https://www.eleconomista.com.mx/empresas/creacion-empleo-formal-mexico-triplico-noviembre-generaron-158-564-plazas-20261208-847900.html",
-    "source": "El Economista",
-    "published": "2026-12-08T12:25:02-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Microsoft Seeks Limits on ‘Most Dangerous’ AI Capabilities",
-    "summary": "Microsoft pidió a los gobiernos controlar el desarrollo de los modelos de IA más avanzados, incluida la prohibición de lanzar tecnología capaz de romper el cifrado. La postura se suma a un coro creciente que exige regulación más estricta de la IA de frontera.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/microsoft-seeks-legal-limits-on-most-dangerous-ai-capabilities",
-    "source": "Bloomberg",
-    "published": "2026-12-08T12:17:43+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 82,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Orbia vende gigante israelí de irrigación",
-    "summary": "Orbia firmó un acuerdo vinculante para vender su participación de 80% en Netafim, su negocio israelí de agricultura de precisión que aporta cerca de 13% de sus ingresos. La operación ocurre en medio del debate legal y geopolítico sobre empresas israelíes.",
-    "link": "https://www.elfinanciero.com.mx/opinion/de-jefes/2026/12/08/orbia-vende-gigante-israeli-de-irrigacion/",
-    "source": "El Financiero",
-    "published": "2026-12-08T12:07:37+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 70,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "US lawmakers sleepwalking into AI ‘catastrophe’, Microsoft president says",
-    "summary": "Microsoft president Brad Smith warns US lawmakers are sleepwalking into an AI 'catastrophe'. He says the technology poses serious risk to food, water and electricity systems if left unchecked.",
-    "link": "https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-08T12:00:04+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 76,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "IA para los que ya están dentro",
-    "summary": "La gran mayoría de las transacciones en mercados y comercios de México siguen haciéndose en efectivo. La columna cuestiona si la inteligencia artificial beneficiará solo a quienes ya están dentro del sistema formal y financiero.",
-    "link": "https://www.elfinanciero.com.mx/opinion/leon-palafox1/2026/12/08/ia-para-los-que-ya-estan-dentro/",
-    "source": "El Financiero",
-    "published": "2026-12-08T12:00:00+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 72,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Senado aplaza a febrero de 2027 la aprobación de la reforma de seguros de gastos médicos mayores",
-    "summary": "El Senado aplazó a febrero de 2027 la votación de la reforma a seguros de gastos médicos mayores, que modifica la Ley de Instituciones de Seguros, la Ley sobre el Contrato de Seguro y la ley de protección al usuario de servicios financieros, entre otras.",
-    "link": "https://www.eleconomista.com.mx/politica/senado-aplaza-febrero-2027-aprobacion-reforma-seguros-gastos-medicos-mayores-20261208-847893.html",
-    "source": "El Economista",
-    "published": "2026-12-08T11:54:54-06:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "La Fed arranca su última reunión de política monetaria del 2026 y el mercado espera subida de tasas",
-    "summary": "La Reserva Federal inició su última reunión de política monetaria de 2026, en la que el mercado prevé una subida de un cuarto de punto en la tasa de referencia para frenar la inflación. La decisión impacta directamente el costo del dinero y el tipo de cambio en México.",
-    "link": "https://www.eleconomista.com.mx/sectorfinanciero/fed-arranca-ultima-reunion-politica-monetaria-2026-mercado-espera-subida-tasas-20261208-847886.html",
-    "source": "El Economista",
-    "published": "2026-12-08T11:22:58-06:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 76,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "BofA’s Raedler Says Market Is Starting to Sense AI Boom’s Peak",
-    "summary": "BofA strategist Sebastian Raedler says the market is starting to sense the AI capex cycle may peak sooner than expected. He recommends rotating into beaten-down defensive stocks.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/bofa-s-raedler-says-market-is-starting-to-sense-ai-boom-s-peak",
-    "source": "Bloomberg",
-    "published": "2026-12-08T11:06:33+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 65,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "El relevo de Jonathan Heath pone a prueba el equilibrio en Banxico ante perfiles de Hacienda",
-    "summary": "La salida de Jonathan Heath de la Junta de Gobierno de Banxico abre un relevo que pondrá a prueba el equilibrio del banco central. Los perfiles que se perfilan provienen de Hacienda, lo que plantea dudas sobre la independencia y el rumbo de la política monetaria.",
-    "link": "https://expansion.mx/economia/2026/12/08/relevo-jonathan-heath-prueba-banxico-frente-a-hacienda",
-    "source": "Expansión",
-    "published": "2026-12-08T11:05:38+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 82,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Standard Chartered CEO Winters Speaks on Cyber Risks",
-    "summary": "Standard Chartered CEO Bill Winters says AI lets attackers identify vulnerabilities much faster, pushing banks into a constant cybersecurity arms race. The bank temporarily shut its mobile app after attempted cyberattacks disrupted services this week.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-08/standard-chartered-ceo-winters-speaks-on-cyber-risks-video",
-    "source": "Bloomberg",
-    "published": "2026-12-08T08:12:49+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 80,
-    "language": "en",
-    "light": true
   }
 ]
