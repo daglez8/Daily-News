@@ -1,5 +1,170 @@
 [
   {
+    "title": "US to Build Platform to Warn of AI Supply Chain Disruptions",
+    "summary": "The Trump administration plans to build a platform to help the US and allied governments anticipate and overcome disruptions in the AI supply chain. Details beyond the announcement were not in the blurb.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/us-to-build-platform-to-warn-of-ai-supply-chain-disruptions",
+    "source": "Bloomberg",
+    "published": "2026-12-18T12:46:46+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 64,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Ley de rentas y una CDMX muy disfuncional",
+    "summary": "Columna crítica sobre la nueva ley de rentas que pretende el gobierno de la Ciudad de México, enmarcada en la disfuncionalidad administrativa de la capital. El autor ilustra con la experiencia de constructores ante la Secretaría de Gestión Integral del Agua, relevante para desarrolladores e inversionistas inmobiliarios.",
+    "link": "https://www.elfinanciero.com.mx/opinion/salvador-camarena/2026/12/18/ley-de-rentas-y-una-cdmx-muy-disfuncional/",
+    "source": "El Financiero",
+    "published": "2026-12-18T12:19:48+00:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 74,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "No automatices lo roto, el error que más le está costando a las empresas con IA",
+    "summary": "Expansión advierte que el error más costoso de las empresas al adoptar IA es automatizar procesos que ya están rotos. El mensaje: rediseñar el proceso antes de aplicar la tecnología para capturar valor real.",
+    "link": "https://expansion.mx/opinion/2026/12/18/no-automatices-lo-roto-el-error-que-mas-le-esta-costando-a-las-empresas-con-ia",
+    "source": "Expansión",
+    "published": "2026-12-18T12:11:16+00:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 74,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "El lavado de dinero, la deuda pendiente",
+    "summary": "El sistema financiero mexicano ha concentrado sus esfuerzos de los últimos dos años en prevención de lavado de dinero y ciberseguridad, tras las acusaciones contra tres instituciones que derivaron en su cierre. La columna advierte que, pese al cumplimiento de las disposiciones PLD, el combate al lavado sigue siendo una deuda pendiente.",
+    "link": "https://www.elfinanciero.com.mx/opinion/jeanette-leyva/2026/12/18/el-lavado-de-dinero-la-deuda-pendiente/",
+    "source": "El Financiero",
+    "published": "2026-12-18T11:02:58+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 82,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Nuevo régimen para personas morales y comparación con el RESICO de personas físicas",
+    "summary": "A partir de 2027, el nuevo régimen para personas morales permitirá que sociedades con ingresos de hasta mil millones de pesos paguen alrededor de 1% de ISR sobre ingresos, similar al RESICO de personas físicas. El artículo compara ambos esquemas y sus condiciones.",
+    "link": "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/18/nuevo-regimen-para-personas-morales-y-comparacion-con-el-resico-de-personas-fisicas/",
+    "source": "El Financiero",
+    "published": "2026-12-18T11:00:00+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Oura Rival Whoop Plans New AI Features to Predict Health, Optimize Fitness",
+    "summary": "Whoop, Oura's rival, plans new AI features to predict health outcomes and optimize fitness. The wearable maker is betting on AI to become a bigger player in healthcare.",
+    "link": "https://www.bloomberg.com/news/features/2026-12-18/oura-rival-whoop-plans-new-ai-features-to-predict-health-optimize-fitness",
+    "source": "Bloomberg",
+    "published": "2026-12-18T10:45:09+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 72,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Anthropic’s UK Workers Averaged About £1.2 Million in Pay",
+    "summary": "Anthropic's UK staff earned about £1.2 million ($1.5 million) on average in 2025, more than double the prior year. The figure highlights the extraordinary compensation in the AI talent market.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/anthropic-s-uk-workers-averaged-about-1-2-million-in-pay",
+    "source": "Bloomberg",
+    "published": "2026-12-18T10:10:40+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 70,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "SaaSpocalypse Risk Returns as Huge Debt Wall Meets Higher Rates",
+    "summary": "A $270 billion software debt maturity wall combined with higher borrowing costs is adding pressure on SaaS firms already facing an existential threat from AI. Bloomberg warns of a return of the 'SaaSpocalypse' that roiled markets earlier this year.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/saaspocalypse-risk-returns-as-huge-debt-wall-meets-higher-rates",
+    "source": "Bloomberg",
+    "published": "2026-12-18T10:00:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 72,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Cyber Threats Emerge As 2027 Market Risk: Market Snapshot",
+    "summary": "Una ola de ciberataques y caídas tecnológicas perfila el riesgo digital como un tema clave de mercado para 2027. La adopción acelerada de IA está armando a una nueva generación de delincuentes, con presión creciente sobre el sector financiero y las aseguradoras.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-18/cyber-threats-emerge-as-2027-market-risk-market-snapshot-video",
+    "source": "Bloomberg",
+    "published": "2026-12-18T09:47:24+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 76,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Tusk Says AI Is Increasingly Used in Cyber Attacks on Poland",
+    "summary": "El primer ministro polaco Donald Tusk dijo que la inteligencia artificial se usa cada vez más en la escalada de ciberataques contra Polonia. Es otra señal del uso de IA en ataques a nivel estatal.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/tusk-says-ai-is-increasingly-used-in-cyber-attacks-on-poland",
+    "source": "Bloomberg",
+    "published": "2026-12-18T09:29:50+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 61,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "India Readies Bill to Raise Foreign Ownership in State Banks",
+    "summary": "India is preparing a bill to raise foreign ownership limits in state-owned banks to attract foreign capital without ceding government control. The reform could open new FIG investment opportunities.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/india-readies-bill-to-raise-foreign-stake-in-state-run-banks",
+    "source": "Bloomberg",
+    "published": "2026-12-18T08:49:13+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Banxico ve pausa prolongada en tasas de interés: 6.25 por ciento se mantendrá",
+    "summary": "La Junta de Gobierno de Banxico mantuvo la tasa objetivo en 6.25% en su última decisión del año, con votación dividida 4 a 1. El banco central reiteró que conservará el referencial en ese nivel por un periodo prolongado y se mantendrá vigilante de la inflación, en línea con lo que descontaban los analistas.",
+    "link": "https://www.elfinanciero.com.mx/economia/2026/12/18/banxico-ve-pausa-prolongada-en-tasas-de-interes-625-por-ciento-se-mantendra/",
+    "source": "El Financiero",
+    "published": "2026-12-18T08:48:29+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 93,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "The Most Anticipated Architecture Projects of 2027",
+    "summary": "ArchDaily previews the most anticipated architecture projects of 2027, from cultural institutions to large-scale urban developments. The list follows its 100 Best Architectural Projects of 2026.",
+    "link": "https://www.archdaily.com/1190188/the-most-anticipated-architecture-projects-of-2027",
+    "source": "ArchDaily",
+    "published": "2026-12-18T07:30:00+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 60,
+    "language": "en",
+    "light": false
+  },
+  {
+    "title": "Día Internacional del Migrante: ¿qué peso tienen las remesas en la economía de las familias mexicanas?",
+    "summary": "Con motivo del Día Internacional del Migrante, El Economista revisa el peso de las remesas en el ingreso de las familias mexicanas. Los recursos cubren gastos de alimentación, salud, educación y vivienda de millones de hogares.",
+    "link": "https://www.eleconomista.com.mx/politica/dia-internacional-migrante-peso-remesas-economia-familias-mexicanas-20261218-849400.html",
+    "source": "El Economista",
+    "published": "2026-12-18T07:00:00-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 61,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Actividad económica de México habría crecido 2.8% en noviembre: IOAE",
+    "summary": "El Indicador Oportuno de la Actividad Económica del INEGI estima que la economía mexicana creció 2.8% anual en noviembre. Frente al mes previo, la actividad habría retrocedido 0.1%.",
+    "link": "https://www.eleconomista.com.mx/economia/actividad-economica-mexico-habria-crecido-2-8-noviembre-ioae-20261218-849714.html",
+    "source": "El Economista",
+    "published": "2026-12-18T06:52:49-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 68,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Singapore Banks Suffer $44 Billion Rout as AI Lending Fears Grow",
     "summary": "Singapore's top banks have lost $44 billion in market value since the US tightened chip export curbs in mid-November. Investors fear their loan exposure to Southeast Asian data-center developers tied to the AI build-out.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-18/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow",
@@ -51,6 +216,17 @@
     "published": "2026-12-18T02:36:02+00:00",
     "category": "Financial Services Mexico",
     "relevance_score": 90,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Combate al lavado de dinero, ¿cómo va México?",
+    "summary": "La columna atribuye a la llegada de Omar Reyes a la UIF, en lugar de Pablo Gómez, que México evitara la lista gris del GAFI. El país quedó en vigilancia reforzada en vez de ser listado junto a Venezuela, Bolivia y otros 16 países, lo que dio credibilidad al gobierno ante el organismo.",
+    "link": "https://www.eleconomista.com.mx/opinion/combate-lavado-dinero-mexico-20261218-849700.html",
+    "source": "El Economista",
+    "published": "2026-12-18T01:37:34-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 79,
     "language": "es",
     "light": false
   },
@@ -187,6 +363,28 @@
     "light": true
   },
   {
+    "title": "Tomás Milmo iguala la oferta de Flō Networks para recuperar el control de Axtel",
+    "summary": "Tomás Milmo igualó la oferta de Flō Networks para recuperar el control de Axtel. La disputa marca una de las operaciones corporativas más relevantes del cierre de año en México.",
+    "link": "https://expansion.mx/empresas/2026/12/17/tomas-milmo-iguala-oferta-flo-networks-axtel",
+    "source": "Expansión",
+    "published": "2026-12-17T22:35:54+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 68,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Los 3 documentos oficiales más buscados por los estafadores, y no son los datos de las tarjetas bancarias",
+    "summary": "Expansión identifica los tres documentos oficiales más buscados por estafadores, por encima de los datos de tarjetas bancarias. El tema es relevante para la prevención de fraude por suplantación de identidad en servicios financieros.",
+    "link": "https://expansion.mx/finanzas-personales/2026/12/17/documentos-oficiales-estafadores-datos-tarjetas-bancarias",
+    "source": "Expansión",
+    "published": "2026-12-17T22:01:58+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "‘Acquihire’ Deals Must Face Antitrust Scrutiny, US Agencies Say",
     "summary": "US antitrust agencies said 'acquihire' deals that take only a startup's employees and technology must still be notified and face mandatory review. The policy change is likely to constrain how AI companies absorb talent from startups.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-17/-acquihire-deals-must-face-antitrust-scrutiny-us-agencies-say",
@@ -205,6 +403,17 @@
     "published": "2026-12-17T21:03:04+00:00",
     "category": "Capital Markets & M&A",
     "relevance_score": 64,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "First Majestic compra Endeavour por 2,600 mdd y busca convertirse en el mayor productor de plata de México",
+    "summary": "First Majestic acordó comprar Endeavour por 2,600 millones de dólares con el objetivo de convertirse en el mayor productor de plata de México. Es una de las mayores operaciones de M&A del sector minero en el país este año.",
+    "link": "https://expansion.mx/empresas/2026/12/17/first-majestic-compra-endeavour-mayor-productor-plata-mexico",
+    "source": "Expansión",
+    "published": "2026-12-17T20:51:19+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
     "language": "es",
     "light": false
   },
@@ -5289,214 +5498,5 @@
     "relevance_score": 64,
     "language": "en",
     "light": true
-  },
-  {
-    "title": "Meta Investigated Over Curbs on AI Rivals’ WhatsApp Access",
-    "summary": "Meta is being investigated for allegedly abusing its dominant position by blocking rival AI assistants and agents from WhatsApp. The probe is a key test of competition rules for AI agent distribution.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-09/meta-investigated-over-curbs-on-ai-rivals-whatsapp-access",
-    "source": "Bloomberg",
-    "published": "2026-12-09T15:36:33+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Casa Black / Garton Group Architecture",
-    "summary": "Casa Black, by Garton Group Architecture, is a private residence in Playa Grande on Costa Rica's Pacific coast shaped by the tropical dry forest. Spaces unfold in a carefully paced sequence to balance connection to nature with privacy and retreat.",
-    "link": "https://www.archdaily.com/1189849/casa-black-garton-group-architecture",
-    "source": "ArchDaily",
-    "published": "2026-12-09T15:00:00+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 63,
-    "language": "en",
-    "light": false
-  },
-  {
-    "title": "Crisis de Nvidia está lejos de terminar: JPMorgan anticipa meses de presión y matiza paralelo con Enron",
-    "summary": "JPMorgan advierte que la crisis de Nvidia está lejos de terminar, con presión en acciones y bonos por investigaciones sobre prácticas contables, controles de exportación y gobierno corporativo. El banco matiza el paralelo con Enron.",
-    "link": "https://www.bloomberglinea.com/mercados/crisis-de-nvidia-esta-lejos-de-terminar-jpmorgan-anticipa-meses-de-presion-y-matiza-paralelo-con-enron/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-09T13:49:59+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "AI Risks Spread Across Asset Classes, Finance Leaders Say at London Event",
-    "summary": "Finance chiefs grappling with mounting AI-related risks are diversifying across asset classes. A difficult year for private markets has left them with few straightforward options.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-09/finance-chiefs-see-ai-peril-everywhere-with-no-easy-escape-route",
-    "source": "Bloomberg",
-    "published": "2026-12-09T13:23:03+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Singapore’s Temasek Plans to Add AI Exposure After Stock Selloff",
-    "summary": "Temasek sees the recent selloff in US AI stocks as an opportunity to increase its exposure to the sector, even as other major investors warn about growing concentration in technology shares.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-09/singapore-s-temasek-plans-to-add-ai-exposure-after-stock-selloff",
-    "source": "Bloomberg",
-    "published": "2026-12-09T12:58:21+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Credit Metrics Are Being Turned 'Upside Down,' Puri Says",
-    "summary": "HPS Investment Partners' Purnima Puri said traditional credit market metrics are 'getting completely turned upside down.' She discussed the credit outlook at Bloomberg's Women, Money & Power event in London.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-09/credit-metrics-are-being-turned-upside-down-puri-says-video",
-    "source": "Bloomberg",
-    "published": "2026-12-09T12:47:25+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 70,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Apollo puts John Zito in pole position to succeed Marc Rowan as CEO",
-    "summary": "Apollo has put John Zito in pole position to succeed Marc Rowan as CEO. The move comes with a shake-up of executive pay using all-or-nothing milestones.",
-    "link": "https://www.ft.com/content/eb78c7a1-2c1e-4ca9-9e59-a1c64db8d0a5?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-09T12:37:37+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 68,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "El jitomate sube 41% y empuja la inflación a 3.88% en noviembre",
-    "summary": "La inflación en México se aceleró a 3.88% en noviembre, impulsada por un alza de 41% en el precio del jitomate. El dato es clave para las próximas decisiones de tasas de Banxico.",
-    "link": "https://expansion.mx/economia/2026/12/09/jitomate-sube-41-y-empuja-inflacion-3-88-enoviembre",
-    "source": "Expansión",
-    "published": "2026-12-09T12:33:04+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 74,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Reforma a seguros de gastos médicos avanza en comisiones del Senado; modificaciones se harán en el pleno",
-    "summary": "La reforma a los seguros de gastos médicos mayores avanzó sin cambios en comisiones del Senado con 33 votos a favor. Las modificaciones se harían en el pleno tras cabildeo del gremio asegurador.",
-    "link": "https://www.eleconomista.com.mx/economia/reforma-seguros-gastos-medicos-avanza-comisiones-senado-modificaciones-haran-pleno-20261209-848144.html",
-    "source": "El Economista",
-    "published": "2026-12-09T12:09:19-06:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Cyber Security Risks Keep Me Up at Night, Aware Super CEO Says",
-    "summary": "Of all the risks posed by AI, cyber attacks are the most pressing, according to the CEO of Aware Super, Australia's third-largest pension plan.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-09/cyber-security-risks-keep-me-up-at-night-aware-super-ceo-says",
-    "source": "Bloomberg",
-    "published": "2026-12-09T12:05:41+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "J.P. Morgan, KKR on Global Dealmaking",
-    "summary": "JPMorgan's global chair of investment banking Anu Aiyengar and KKR partner Alisa Wood discussed global dealmaking, AI, defense and the M&A outlook at Bloomberg's Women, Money & Power 2026.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-09/j-p-morgan-kkr-on-global-dealmaking-video",
-    "source": "Bloomberg",
-    "published": "2026-12-09T12:05:10+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "La IA: de los grandes centros logísticos a la panadería de la esquina",
-    "summary": "Jim Liefer, CEO de Ambi Robotics, reflexiona sobre cómo la tecnología transformó la logística en tres décadas. El texto plantea cómo la IA está pasando de los grandes centros logísticos a negocios pequeños como la panadería de la esquina.",
-    "link": "https://www.elfinanciero.com.mx/opinion/alberto-munoz/2026/12/09/la-ia-de-los-grandes-centros-logisticos-a-la-panaderia-de-la-esquina/",
-    "source": "El Financiero",
-    "published": "2026-12-09T12:00:00+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Inversión en manufacturas ligadas a la IA impulsaría a 2% al PIB de México en 2027 y 2028: Citi",
-    "summary": "Citi estima que la economía mexicana crecerá 2% anual en 2026, 2027 y 2028, impulsada por manufacturas ligadas a las cadenas de valor de la inteligencia artificial. El Plan de Infraestructura también incentivaría la inversión privada.",
-    "link": "https://www.eleconomista.com.mx/economia/inversion-manufacturas-ligadas-ia-impulsaria-2-pib-mexico-2027-2028-citi-20261209-848142.html",
-    "source": "El Economista",
-    "published": "2026-12-09T11:59:50-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 72,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "BlackRock ve en la adopción de la IA una oportunidad de inversión en empresas mexicanas",
-    "summary": "BlackRock considera que la adopción de la inteligencia artificial representa una oportunidad de inversión en empresas mexicanas. La nota de Expansión detalla la tesis de la gestora sobre el potencial de la IA en el mercado local.",
-    "link": "https://expansion.mx/mercados/2026/12/09/empresas-mexicanas-comienzan-beneficios-financieros-ia",
-    "source": "Expansión",
-    "published": "2026-12-09T11:50:06+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 74,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Goldman’s Olson Sees Private Credit Caps as ‘Education by Fire’",
-    "summary": "Goldman Sachs' global head of alternatives for wealth described the wave of private credit firms limiting fund withdrawals as a tough learning process — 'education by fire' — for new investors.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-09/goldman-s-olson-sees-private-credit-caps-as-education-by-fire",
-    "source": "Bloomberg",
-    "published": "2026-12-09T11:47:48+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "AI Money Advisers 'Make Stuff Up,' Aware Super CEO Warns",
-    "summary": "Deanne Stewart, CEO del fondo de pensiones australiano Aware Super, advirtió que los asesores financieros basados en IA 'inventan cosas'. Señaló que están completamente desregulados y que, si algo sale mal, no hay respaldo para el cliente.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-09/ai-money-advisers-make-stuff-up-aware-super-ceo-warns-video",
-    "source": "Bloomberg",
-    "published": "2026-12-09T11:43:20+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 82,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "MIT to Host Google’s Quantum Computer in First for Universities",
-    "summary": "MIT will host the first Google quantum computing system installed outside the company's campuses, aiming to jointly advance the nascent technology.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-09/mit-to-host-google-s-quantum-computer-in-first-for-universities",
-    "source": "Bloomberg",
-    "published": "2026-12-09T11:30:00+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 68,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Bankaool cierra 2026 en fase de expansión",
-    "summary": "Bankaool, banco nacido hace 50 años como unión de crédito agrícola en Delicias, Chihuahua, cierra 2026 en plena expansión nacional. Desde 2023 ejecuta una estrategia de transformación con nuevos Centros de Negocios en el norte, occidente, golfo y centro del país.",
-    "link": "https://www.elfinanciero.com.mx/economia/2026/12/09/bankaool-cierra-2026-en-fase-de-expansion/",
-    "source": "El Financiero",
-    "published": "2026-12-09T11:03:48+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 85,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "La Fed decide hoy y arranca la ola final de reuniones de bancos centrales de 2026: qué esperar",
-    "summary": "La Fed anuncia hoy su última decisión del año, al inicio de una serie de reuniones de bancos centrales que marcarán las tasas para 2027. Los operadores descuentan casi por completo un aumento de 25 puntos básicos.",
-    "link": "https://www.bloomberglinea.com/mercados/la-fed-decide-hoy-y-arranca-la-ola-final-de-reuniones-de-bancos-centrales-de-2026-que-esperar/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-09T11:00:01+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 72,
-    "language": "es",
-    "light": false
   }
 ]
