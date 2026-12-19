@@ -1,5 +1,82 @@
 [
   {
+    "title": "Gensler Sees Office Demand Returning in 2027",
+    "summary": "Gensler co-CEOs Elizabeth Brink and Jordan Goldstein expect office demand to return in 2027 and describe how AI is transforming the design process. They also cite shifting preferences toward collaborative workplaces, flexible housing and mixed-use districts.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-19/gensler-sees-office-demand-returning-in-2027-video",
+    "source": "Bloomberg",
+    "published": "2026-12-19T18:33:05+00:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "AI Investment Cycle Faces New Financing Challenges",
+    "summary": "Allspring's Ann Miletti argues the AI earnings cycle has peaked as investors scrutinize how AI infrastructure is financed and the returns on capex. She points to opportunities beyond megacap tech, including health care.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-19/ai-investment-cycle-faces-new-financing-challenges-video",
+    "source": "Bloomberg",
+    "published": "2026-12-19T18:24:13+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 68,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Ley de rentas en CDMX amenaza la inversión y puede agravar la escasez de vivienda, advierte Barclays",
+    "summary": "Barclays advierte que la nueva ley de rentas aprobada en la Ciudad de México amenaza la inversión inmobiliaria y podría agravar la escasez de vivienda en la capital. Nota basada en el titular; sin más detalle en el feed.",
+    "link": "https://expansion.mx/economia/2026/12/19/ley-de-rentas-en-cdmx-amenaza-la-inversion-y-puede-agravar-la-escasez-de-vivienda-advierte-barclays",
+    "source": "Expansión",
+    "published": "2026-12-19T17:07:03+00:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 84,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
+    "summary": "Bloomberg says Wall Street will remember 2026 as the year the AI trade cracked, at least temporarily, setting up a $4.5 trillion debate over whether it is a breather or a bust. Summary based on blurb only.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
+    "source": "Bloomberg",
+    "published": "2026-12-19T14:00:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 68,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Hackers Claim Data Theft From Italian Law Firm Chiomenti",
+    "summary": "Hackers claim to have stolen confidential documents from Chiomenti, a major Italian law firm advising on some of the country's biggest corporate deals. Summary based on blurb only.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-19/hackers-claim-data-theft-from-italian-law-firm-chiomenti",
+    "source": "Bloomberg",
+    "published": "2026-12-19T13:55:16+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 60,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Consar administra cerca de 2 millones de planes privados de pensiones",
+    "summary": "La Consar administra cerca de 2 millones de planes privados de pensiones: 3,214 planes registrados con recursos por 792,357 millones de pesos, equivalentes a 2.2% del PIB. Benefician a 2.05 millones de trabajadores activos, pensionados y exempleados.",
+    "link": "https://www.eleconomista.com.mx/sectorfinanciero/consar-administra-cerca-2-millones-planes-privados-pensiones-20261219-849870.html",
+    "source": "El Economista",
+    "published": "2026-12-19T12:30:00-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Las bombas y las rentas congeladas",
+    "summary": "Columna que critica la Ley de Rentas Justas aprobada el 16 de diciembre por el Congreso de la CDMX, que congela las rentas de vivienda. Retoma la frase de Assar Lindbeck, popularizada por Mankiw, de que congelar rentas es una forma probada de destruir una ciudad.",
+    "link": "https://www.eleconomista.com.mx/opinion/bombas-rentas-congeladas-20261219-849866.html",
+    "source": "El Economista",
+    "published": "2026-12-19T11:55:30-06:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 74,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "China’s Wang Warns Against Unchecked AI Development, Competition",
     "summary": "Chinese Foreign Minister Wang Yi warned against unchecked AI development and competition. He called for stronger international safeguards to address the technology's risks.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition",
@@ -5419,83 +5496,6 @@
     "published": "2026-12-10T18:04:28+00:00",
     "category": "Mortgage / Housing Finance",
     "relevance_score": 85,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Nscale Pauses Anthropic Data Center Renewing Fears for AI Trade",
-    "summary": "Nscale paused a data center being built for Anthropic, renewing fears around the AI trade. The development was discussed on Bloomberg Surveillance.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-10/bloomberg-surveillance-12-10-2026-video",
-    "source": "Bloomberg",
-    "published": "2026-12-10T17:02:12+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 68,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "NYSE Picks Clear Street to Run Blockchain Stock Trading Platform",
-    "summary": "The NYSE picked broker Clear Street to operate a new platform that instantly settles tokenized equity trades, as Wall Street adopts trading and settlement approaches pioneered in crypto.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/nyse-picks-clear-street-to-run-blockchain-stock-trading-platform",
-    "source": "Bloomberg",
-    "published": "2026-12-10T16:39:59+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "KPMG headcount falls for first time since 2010",
-    "summary": "KPMG reported a slight reduction in its 276,000-person workforce, the Big Four firm's first headcount decline since 2010.",
-    "link": "https://www.ft.com/content/cb4ea4cc-6227-4101-9969-c6e006a090b0?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-10T16:39:03+00:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Sheinbaum aprueba cambios a reforma de seguro de gastos médicos: ‘No es suficiente, pero es positivo’",
-    "summary": "Sheinbaum respaldó los cambios del Senado a la reforma de seguros de gastos médicos mayores impulsada por Ricardo Monreal, calificándolos como positivos aunque quizá insuficientes. La aprobación final depende ahora de la Cámara de Diputados, donde Morena y aliados anticipan su aval.",
-    "link": "https://www.elfinanciero.com.mx/nacional/2026/12/10/claudia-sheinbaum-mananera-temas-hoy-10-de-diciembre-de-2026-en-vivo/",
-    "source": "El Financiero",
-    "published": "2026-12-10T16:06:46+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 78,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "AI and Cybersecurity: Why Cyberattacks Are Getting Harder to Stop",
-    "summary": "A wave of cyberattacks on companies such as DoorDash and Perplexity AI in early December renewed concerns that AI is increasing the scale and sophistication of threats worldwide.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/ai-and-cybersecurity-why-cyberattacks-are-getting-harder-to-stop",
-    "source": "Bloomberg",
-    "published": "2026-12-10T16:00:13+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 74,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Por qué crecen las dudas sobre las inversiones en IA",
-    "summary": "La IA avanza a gran velocidad, pero sus beneficios económicos siguen sin ser claros. OpenAI y Anthropic enfrentan la pregunta de quién pagará la cuenta de las enormes inversiones.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/2-por-que-crecen-las-dudas-sobre-las-inversiones-en-ia",
-    "source": "Bloomberg",
-    "published": "2026-12-10T15:58:48+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 72,
-    "language": "es",
-    "light": true
-  },
-  {
-    "title": "Peso ‘mete reversa’ en el día después del aumento a la tasa de interés de la Fed",
-    "summary": "El peso mexicano se depreció 0.54% frente al dólar un día después de que la Fed subiera su tasa en 25 puntos base y proyectara al menos dos alzas más en 2027. El presidente de la Fed, Kevin Warsh, calificó la inflación como una de las cargas más regresivas.",
-    "link": "https://www.elfinanciero.com.mx/mercados/2026/12/10/peso-dolar-tipo-de-cambio-hoy-10-de-diciembre-de-2026/",
-    "source": "El Financiero",
-    "published": "2026-12-10T15:52:22+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 72,
     "language": "es",
     "light": false
   }
