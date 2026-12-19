@@ -1,5 +1,49 @@
 [
   {
+    "title": "China’s Wang Warns Against Unchecked AI Development, Competition",
+    "summary": "Chinese Foreign Minister Wang Yi warned against unchecked AI development and competition. He called for stronger international safeguards to address the technology's risks.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition",
+    "source": "Bloomberg",
+    "published": "2026-12-19T11:03:54+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 66,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "De Nu a Mercado Libre: las acciones de América Latina favoritas de los 100 mayores gestores de Wall Street",
+    "summary": "Mercado Libre y Nubank encabezan las preferencias de los 100 mayores gestores de Wall Street entre las acciones latinoamericanas: 90 tenían MELI y 89 Nu al cierre del 3T. Las posiciones en ambas suman US$103,843 millones, 45% del valor latinoamericano analizado por GestorLens, lo que muestra un interés concentrado en jugadores digitales.",
+    "link": "https://www.bloomberglinea.com/mercados/de-nu-a-mercado-libre-las-acciones-de-america-latina-favoritas-de-los-100-mayores-gestores-de-wall-street/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-19T11:00:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 80,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Subirá deuda pública a 55% de PIB en 2027",
+    "summary": "La SHCP estima que el saldo de la deuda pública llegará a 55% del PIB en 2027, equivalente a 21.8 billones de pesos, según su Plan Anual de Financiamiento.",
+    "link": "https://www.reforma.com/subira-deuda-publica-a-55-de-pib-en-2027/ar3335998",
+    "source": "Reforma",
+    "published": "2026-12-19T05:01:10-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 68,
+    "language": "es",
+    "light": true
+  },
+  {
+    "title": "Prevé Moody's dificultad para suplir insumos chinos",
+    "summary": "Moody's advierte que, con México buscando un acuerdo comercial y EU limitando la participación china, la sustitución de proveeduría de insumos chinos sería lo más afectado.",
+    "link": "https://www.reforma.com/preve-moody-s-dificultad-para-suplir-insumos-chinos/ar3335991",
+    "source": "Reforma",
+    "published": "2026-12-19T05:01:10-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 62,
+    "language": "es",
+    "light": true
+  },
+  {
     "title": "Santa Claude is coming to town. No more checking it twice",
     "summary": "FT column argues that AI agents ending the chore of filling in online forms is one of the technology's greatest gifts to users.",
     "link": "https://www.ft.com/content/7b1ee53f-9ab6-4ac1-a88d-46a024da71a3?syn-25a6b1a6=1",
@@ -99,6 +143,39 @@
     "light": false
   },
   {
+    "title": "Dólar se dispara a 20.14 pesos; moneda mexicana acumula cinco semanas de depreciación",
+    "summary": "El dólar subió a 20.14 pesos y la moneda mexicana acumula cinco semanas consecutivas de depreciación.",
+    "link": "https://expansion.mx/mercados/2026/12/18/peso-acumula-cinco-semanas-depreciacion-20-14-por-dolar",
+    "source": "Expansión",
+    "published": "2026-12-18T23:31:16+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 68,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Wall Street Regulator Scraps Equities Trade-Through Rule",
+    "summary": "The SEC finalized a measure scrapping the decades-old trade-through rule that ensured investors get the best possible price for their trades.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-regulator-scraps-equities-trade-through-rule",
+    "source": "Bloomberg",
+    "published": "2026-12-18T23:14:46+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 64,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months",
+    "summary": "The natural gas pipeline needed to power the data center Oracle is building for OpenAI in New Mexico has been delayed by another three months.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months",
+    "source": "Bloomberg",
+    "published": "2026-12-18T23:05:53+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
     "title": "Goldman’s Top Analysts on Why They Expect Lower Inflation in 2027",
     "summary": "Goldman Sachs' Jan Hatzius and Ben Snider explain on Odd Lots why they forecast much lower inflation in 2027 and share their market outlook.",
     "link": "https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-top-analysts-on-why-they-expect-lower-inflation-in-2027",
@@ -150,6 +227,17 @@
     "published": "2026-12-18T21:20:49+00:00",
     "category": "Capital Markets & M&A",
     "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "How cyber hackers stole Australia’s Christmas",
+    "summary": "A cyberattack on Woolworths has caused IT chaos in Australia, with farmers dumping produce and shoppers facing empty shelves over Christmas.",
+    "link": "https://www.ft.com/content/b48ce165-7fc3-4e72-97a3-64a7bbca7535",
+    "source": "Financial Times",
+    "published": "2026-12-18T21:00:09+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 64,
     "language": "en",
     "light": true
   },
@@ -5410,93 +5498,5 @@
     "relevance_score": 72,
     "language": "es",
     "light": false
-  },
-  {
-    "title": "El peso se recupera y Wall Street cae ante la Fed y los temores por la IA",
-    "summary": "El peso se recuperó mientras Wall Street cayó ante la postura de la Fed y los temores en torno a la inteligencia artificial.",
-    "link": "https://expansion.mx/mercados/2026/12/10/tipo-cambio-hoy-wall-street-cae-ante-fed-temores-ia",
-    "source": "Expansión",
-    "published": "2026-12-10T15:47:10+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Big US Bank Stocks Head for Bear Market as Fed Hikes Loom",
-    "summary": "Shares of large US lenders are poised to enter a bear market after inflation data reinforced expectations for more Fed rate hikes and tighter financial conditions.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/big-us-bank-stocks-on-track-for-bear-market-after-cpi-fed-hike",
-    "source": "Bloomberg",
-    "published": "2026-12-10T15:39:03+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 74,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Casa Shalva / Arquitectura Mixta",
-    "summary": "Casa Shalva, de Arquitectura Mixta, reinterpreta el carácter monolítico de las antiguas haciendas yucatecas con un lenguaje contemporáneo de muros curvos, arcos generosos y superficies continuas. La casa dialoga con la selva circundante y la materialidad cambiante de sus acabados.",
-    "link": "https://www.archdaily.com/1189848/casa-shalva-arquitectura-mixta",
-    "source": "ArchDaily",
-    "published": "2026-12-10T15:00:00+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 70,
-    "language": "en",
-    "light": false
-  },
-  {
-    "title": "El dólar gana fuerza con las alzas de tasas de la Fed, pero su rumbo puede cambiar en 2027",
-    "summary": "La Fed elevó su tasa 25 pb al rango de 4%-4.25% y anticipó otros dos aumentos en 2027, lo que da margen al dólar para prolongar su fortaleza. Sin embargo, el riesgo de un endurecimiento excesivo podría revertir su trayectoria conforme avance el año.",
-    "link": "https://www.bloomberglinea.com/mercados/el-dolar-gana-fuerza-con-las-alzas-de-tasas-de-la-fed-pero-su-rumbo-puede-cambiar-en-2027/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-10T14:19:27+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "China may have found a new way to steal American AI",
-    "summary": "Providers of AI training data are under fire for their work with Chinese customers, potentially a new route for China to obtain American AI know-how.",
-    "link": "https://www.economist.com/business/2026/12/10/china-may-have-found-a-new-way-to-steal-american-ai",
-    "source": "The Economist",
-    "published": "2026-12-10T14:07:35+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "The danger of giving your boss feedback",
-    "summary": "Many managers claim to welcome constructive criticism — until they actually get it. The column examines the risks of giving your boss feedback.",
-    "link": "https://www.economist.com/business/2026/12/10/the-danger-of-giving-your-boss-feedback",
-    "source": "The Economist",
-    "published": "2026-12-10T14:07:35+00:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "UK Proposes Framework for Global Guardrails on AI Development",
-    "summary": "The UK body advising on AI threats urged AI labs to standardize how they report the speed of capability progress. It also wants labs to name the individuals responsible for managing risks, as a framework for global guardrails.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/uk-proposes-framework-for-global-guardrails-on-ai-development",
-    "source": "Bloomberg",
-    "published": "2026-12-10T12:59:07+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 75,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "New AI Tool Aims to Foil Hackers Targeting the Crypto Industry",
-    "summary": "BitGo, which facilitates cryptocurrency transactions, is rolling out an AI tool to help customers spot and prevent cyberattacks.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/new-ai-tool-aims-to-foil-hackers-targeting-the-crypto-industry",
-    "source": "Bloomberg",
-    "published": "2026-12-10T12:00:00+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
   }
 ]
