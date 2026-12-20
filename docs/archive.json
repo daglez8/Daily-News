@@ -1,5 +1,16 @@
 [
   {
+    "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+    "summary": "OpenAI is being offered stricter lending terms as doubts about its future grow. Lenders are reacting to the ChatGPT maker's ballooning losses and heavy spending.",
+    "link": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-20T11:00:01+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 84,
+    "language": "en",
+    "light": true
+  },
+  {
     "title": "Ejecutivo clave de Goldman Sachs anticipa un alza de bonos y acciones y una caída del petróleo en 2027",
     "summary": "Ashok Varadhan, codirector de Global Banking & Markets de Goldman Sachs, prevé un buen desempeño de bonos y acciones en 2027. También anticipa que el petróleo podría regresar a niveles previos al conflicto en Irán.",
     "link": "https://www.bloomberglinea.com/mercados/ejecutivo-clave-de-goldman-sachs-anticipa-un-alza-de-bonos-y-acciones-y-una-caida-del-petroleo-en-2027/",
@@ -29,6 +40,17 @@
     "published": "2026-12-20T05:00:02+00:00",
     "category": "Real Estate & Foreign Buyers",
     "relevance_score": 60,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Europe warned of threat to tax revenues from AI revolution",
+    "summary": "Experts warn European governments that AI-driven automation threatens tax revenues tied to labour income. They urge governments to plan urgently for how to replace that income if more jobs are automated.",
+    "link": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-20T05:00:02+00:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 68,
     "language": "en",
     "light": true
   },
@@ -5476,27 +5498,5 @@
     "relevance_score": 64,
     "language": "en",
     "light": true
-  },
-  {
-    "title": "Empresas esperan excepciones y detalles del SAT para tope a deducciones antes de que termine 2026",
-    "summary": "Las empresas esperan que el SAT publique excepciones y detalles sobre el nuevo tope a deducciones antes de que termine 2026.",
-    "link": "https://expansion.mx/economia/2026/12/10/tope-deducciones-isr-2027-reglas-miscelaneas",
-    "source": "Expansión",
-    "published": "2026-12-10T19:19:03+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 65,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "CEO de Anthropic, ‘Persona del Año’ 2026: ¿De cuánto es la fortuna de Dario Amodei que amasó con la IA?",
-    "summary": "La revista Time nombró a Dario Amodei, cofundador y CEO de Anthropic, Persona del Año 2026 por su papel en el desarrollo de la IA y sus advertencias sobre sus riesgos. Anthropic, fundada en 2021 por exempleados de OpenAI, debutó en Wall Street en noviembre con una valoración de 1.5 billones de dólares.",
-    "link": "https://www.elfinanciero.com.mx/mundo/2026/12/10/ceo-de-anthropic-persona-del-ano-2026-de-cuanto-es-la-fortuna-de-dario-amodei-que-amaso-con-la-ia/",
-    "source": "El Financiero",
-    "published": "2026-12-10T19:00:29+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 88,
-    "language": "es",
-    "light": false
   }
 ]
