@@ -1,5 +1,82 @@
 [
   {
+    "title": "Ejecutivo clave de Goldman Sachs anticipa un alza de bonos y acciones y una caída del petróleo en 2027",
+    "summary": "Ashok Varadhan, codirector de Global Banking & Markets de Goldman Sachs, prevé un buen desempeño de bonos y acciones en 2027. También anticipa que el petróleo podría regresar a niveles previos al conflicto en Irán.",
+    "link": "https://www.bloomberglinea.com/mercados/ejecutivo-clave-de-goldman-sachs-anticipa-un-alza-de-bonos-y-acciones-y-una-caida-del-petroleo-en-2027/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-20T07:00:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Year in a word: P(doom)",
+    "summary": "The FT picks 'P(doom)' as a word of the year: the quasi-statistical attempt to estimate humanity's odds of surviving an AI catastrophe. (Summary from blurb.)",
+    "link": "https://www.ft.com/content/79613771-f00b-4610-b659-63df6dae857a?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-20T05:00:02+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Sovereign wealth funds review UK property investments ahead of new tax",
+    "summary": "Major real estate investors including Norges and Singapore's GIC are reviewing UK property investments ahead of a new tax. They are weighing its impact on future projects.",
+    "link": "https://www.ft.com/content/2ba074c7-1482-4c4f-a9a8-9b54684b099a?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-20T05:00:02+00:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 60,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
+    "summary": "Hong Kong's IPO boom is losing momentum with about 600 deals still waiting. The faltering AI trade and tighter regulatory scrutiny raise doubts over the city's revival as a listing hub.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
+    "source": "Bloomberg",
+    "published": "2026-12-20T01:00:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Australia’s Home Affairs Unit Hacked in Non-Stop Wave of Attacks",
+    "summary": "Australia's home affairs department was hit by a cyberattack, the highest-profile government target in an unprecedented nationwide wave of hacks. (Summary from blurb.)",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-19/australia-s-home-affairs-unit-hacked-in-non-stop-wave-of-attacks",
+    "source": "Bloomberg",
+    "published": "2026-12-19T23:47:27+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 60,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Bancos advierten mayores costos para empresas ante aumento de salario y depreciación del peso en 2027",
+    "summary": "Los bancos advierten que el aumento al salario mínimo y la depreciación del peso elevarán los costos de las empresas en 2027. La advertencia apunta a mayores presiones sobre márgenes y crédito corporativo el próximo año.",
+    "link": "https://expansion.mx/economia/2026/12/19/bancos-advierten-mayores-costos-para-empresas-ante-aumento-de-salario-y-depreciacion-del-peso-en-2027",
+    "source": "Expansión",
+    "published": "2026-12-19T20:46:56+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 70,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
+    "summary": "Hedge funds are taking a larger role in buying high-grade corporate bonds as Wall Street leans on fast-money investors to absorb an unprecedented wave of AI-related debt issuance. The shift gives these funds more sway over pricing in credit markets.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
+    "source": "Bloomberg",
+    "published": "2026-12-19T20:00:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 68,
+    "language": "en",
+    "light": true
+  },
+  {
     "title": "Gensler Sees Office Demand Returning in 2027",
     "summary": "Gensler co-CEOs Elizabeth Brink and Jordan Goldstein expect office demand to return in 2027 and describe how AI is transforming the design process. They also cite shifting preferences toward collaborative workplaces, flexible housing and mixed-use districts.",
     "link": "https://www.bloomberg.com/news/videos/2026-12-19/gensler-sees-office-demand-returning-in-2027-video",
@@ -29,6 +106,28 @@
     "published": "2026-12-19T17:07:03+00:00",
     "category": "Real Estate & Foreign Buyers",
     "relevance_score": 84,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Predial al corriente: qué revisar antes de comprar o vender una vivienda",
+    "summary": "Un predial con adeudos puede obstaculizar la compraventa de una vivienda, pues genera recargos y multas y puede frenar la escrituración. Como la deuda está ligada al inmueble, Kallify recomienda revisar la situación fiscal de la propiedad antes de cerrar la operación.",
+    "link": "https://www.eleconomista.com.mx/econohabitat/predial-corriente-revisar-comprar-vender-vivienda-20261219-849882.html",
+    "source": "El Economista",
+    "published": "2026-12-19T15:11:46-06:00",
+    "category": "Mortgage / Housing Finance",
+    "relevance_score": 70,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "China advierte sobre los riesgos de una carrera sin control por la inteligencia artificial",
+    "summary": "El canciller chino Wang Yi advirtió sobre los riesgos de un desarrollo y una competencia sin control en inteligencia artificial. Pidió salvaguardias internacionales más sólidas para enfrentar los riesgos de esta tecnología.",
+    "link": "https://www.bloomberglinea.com/actualidad/china-advierte-sobre-los-riesgos-de-una-carrera-sin-control-por-la-inteligencia-artificial/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-19T14:53:42+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 66,
     "language": "es",
     "light": false
   },
@@ -5397,105 +5496,6 @@
     "published": "2026-12-10T19:00:29+00:00",
     "category": "AI & Agents",
     "relevance_score": 88,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Wall Street WhatsApp Retention Rules to Get SEC Overhaul",
-    "summary": "The SEC is moving to significantly reduce the need for financial institutions to track and retain messages sent by brokers and advisers on WhatsApp and other platforms.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/wall-street-whatsapp-retention-rules-to-get-sec-overhaul",
-    "source": "Bloomberg",
-    "published": "2026-12-10T18:57:48+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "El dólar rebasa los 20 pesos mientras se reduce el margen entre la Fed y Banxico",
-    "summary": "El tipo de cambio rebasó los 20 pesos por dólar mientras se estrecha el diferencial de tasas entre la Fed y Banxico. El movimiento refleja la presión del ciclo alcista de la Reserva Federal sobre el peso.",
-    "link": "https://expansion.mx/mercados/2026/12/10/dolar-20-pesos-hoy-10-diciembre-2026-por-que-sube",
-    "source": "Expansión",
-    "published": "2026-12-10T18:56:06+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 75,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Deutsche Bank Says Dollar Faces Faster Drop on AI Than Dot-Com",
-    "summary": "Deutsche Bank warns the dollar could fall faster than it did after the dot-com bust if the artificial intelligence boom falters.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/deutsche-bank-says-dollar-faces-faster-drop-on-ai-than-dot-com",
-    "source": "Bloomberg",
-    "published": "2026-12-10T18:47:45+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Nvidia Says It Will Control Where Chips Are Used, Keep Ownership",
-    "summary": "Responding to allegations that its AI chips were smuggled to China, Nvidia said it will control where its chips are used and retain ownership of them, a shift CEO Jensen Huang will present to Congress as a rental model for foreign customers.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership",
-    "source": "Bloomberg",
-    "published": "2026-12-10T18:45:00+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Amazon’s Panos Panay on Plans to Take Alexa Mobile, AI Agents + the Memory Shortage",
-    "summary": "Amazon devices chief Panos Panay discusses taking Alexa mobile with new AI hardware and why AI agents are becoming the new operating system. He also covers the global memory shortage's impact on product development.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-10/power-on-podcast-amazon-is-taking-alexa-mobile-video",
-    "source": "Bloomberg",
-    "published": "2026-12-10T18:36:12+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 70,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Tendencias arquitectura 2027",
-    "summary": "El Design Forecast 2027 de Gensler anticipa que experiencias compartidas, atención médica especializada, la renovación de la demanda de oficinas y la flexibilidad marcarán el diseño en el real estate de México el próximo año.",
-    "link": "https://www.elfinanciero.com.mx/opinion/claudia-olguin/2026/12/10/tendencias-arquitectura-2027/",
-    "source": "El Financiero",
-    "published": "2026-12-10T18:25:28+00:00",
-    "category": "Real Estate & Foreign Buyers",
-    "relevance_score": 68,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Flō Networks eleva su oferta por Axtel con miras en la IA y complica la propuesta de Tomás Milmo",
-    "summary": "Flō Networks elevó su oferta por Axtel con la mira puesta en la infraestructura para IA, complicando la propuesta rival de Tomás Milmo. La puja apunta a una disputa por el control de la telecom regiomontana.",
-    "link": "https://expansion.mx/empresas/2026/12/10/flo-networks-eleva-oferta-axtel-complica-tomas-milmo",
-    "source": "Expansión",
-    "published": "2026-12-10T18:20:34+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Stocks slide and dollar surges after Fed signals further rate rises",
-    "summary": "Wall Street indices fell and the dollar surged after the Fed lifted borrowing costs and signaled further rises, with data confirming stubbornly high US inflation.",
-    "link": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-10T18:06:57+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 68,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Tecnología alinea demanda y ventas de vivienda",
-    "summary": "La IA y la integración de datos están redefiniendo cómo los desarrolladores comercializan vivienda nueva en México, conectando la primera consulta del comprador con las siguientes etapas del proceso. La plataforma VUUN AI destaca WhatsApp, llamadas, redes sociales y chatbots como canales que agilizan la atención a prospectos.",
-    "link": "https://www.elfinanciero.com.mx/tech/2026/12/10/tecnologia-alinea-demanda-y-ventas-de-vivienda/",
-    "source": "El Financiero",
-    "published": "2026-12-10T18:04:28+00:00",
-    "category": "Mortgage / Housing Finance",
-    "relevance_score": 85,
     "language": "es",
     "light": false
   }
