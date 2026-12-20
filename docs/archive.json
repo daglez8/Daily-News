@@ -1,5 +1,137 @@
 [
   {
+    "title": "Dime cuánto ganas, qué debes, y te diré en qué estrato social está tu familia",
+    "summary": "Según la Encuesta Nacional sobre las Finanzas de los Hogares 2023 del Inegi, unos 2.5 millones de familias concentran la mitad de la riqueza del país. Tener vivienda y auto pagados probablemente ubica a un hogar en el 10% más rico.",
+    "link": "https://www.elfinanciero.com.mx/economia/2026/12/20/dime-cuanto-ganas-que-debes-y-te-dire-en-que-estrato-social-esta-tu-familia/",
+    "source": "El Financiero",
+    "published": "2026-12-20T18:07:43+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 66,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Which economy did best in 2026?",
+    "summary": "The Economist's annual ranking of the best-performing economy of 2026 weighs GDP, stock-market returns, inflation and jobs.",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
+    "source": "The Economist",
+    "published": "2026-12-20T15:56:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 60,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "PIMCO Sees Strong Outlook for Bonds in 2027",
+    "summary": "PIMCO's Tony Crescenzi expects a strong year for bonds in 2027 on slower growth, easing inflation and confidence in Fed Chair Kevin Warsh. He also expects AI infrastructure debt issuance to stay strong, though with more measured financing and greater transparency demands on data-center developers.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-20/pimco-sees-strong-outlook-for-bonds-in-2027-video",
+    "source": "Bloomberg",
+    "published": "2026-12-20T15:48:04+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 66,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "What We Learned About AI in 2026",
+    "summary": "Bloomberg reviews a turbulent 2026 for AI, marked by unprecedented spending, market volatility and bubble fears. Harvard's Jason Furman says he is nervous about the US jobs market, while MoffettNathanson's Craig Moffett describes a market 'tug of war' over AI.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-20/what-we-learned-about-ai-in-2026-video",
+    "source": "Bloomberg",
+    "published": "2026-12-20T15:04:11+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 78,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "US Senate Confirms New Wall Street Regulators, CFPB Director",
+    "summary": "The US Senate confirmed a new director of the Consumer Financial Protection Bureau along with members of the SEC and CFTC. The confirmations fill vacancies at regulators that had been operating with temporary leadership.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-20/us-senate-confirms-new-wall-street-regulators-cfpb-director",
+    "source": "Bloomberg",
+    "published": "2026-12-20T14:33:51+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 70,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Chastened Stock Watchers Sees Rocky Path to Eventual Gains in 2027",
+    "summary": "Stock strategists, chastened after bullish calls such as Jefferies' 9,000 target for the S&P 500, see a rocky path to eventual gains in 2027.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-20/chastened-stock-watchers-sees-rocky-path-to-eventual-gains-in-2027",
+    "source": "Bloomberg",
+    "published": "2026-12-20T14:00:01+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 60,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "De Pimco a BlackRock: las mejores apuestas en los mercados emergentes para 2027",
+    "summary": "El entusiasmo por los mercados emergentes dio paso a la cautela ante un dólar fuerte y una Fed que eleva tasas. Seis grandes gestores, de Pimco a BlackRock, revelan sus apuestas y los riesgos que ven para 2027.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-20/de-pimco-a-blackrock-las-mejores-apuestas-en-los-mercados-emergentes-para-2027-mxvvvfeu",
+    "source": "Bloomberg",
+    "published": "2026-12-20T13:30:12+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 70,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Miami’s Luxury Condo Boom Squeezes the Middle Class",
+    "summary": "Related Group's Jorge Pérez says Miami's luxury condo market remains resilient while rising construction costs, higher rates and falling affordability squeeze middle-income households. He calls for more government assistance and zoning reform to expand affordable housing.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-20/miami-s-luxury-condo-boom-squeezes-the-middle-class-video",
+    "source": "Bloomberg",
+    "published": "2026-12-20T13:10:00+00:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 68,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Obras de edificación impulsan la actividad industrial en octubre; crece 1.3% mensual",
+    "summary": "La actividad industrial en México creció 1.3% mensual en octubre, impulsada por las obras de edificación, su mayor ritmo desde abril. A tasa anual avanzó 3.1%, siete meses consecutivos al alza, y el indicador alcanzó su nivel más alto desde enero de 2024.",
+    "link": "https://www.eleconomista.com.mx/empresas/obras-edificacion-impulsan-actividad-industrial-octubre-crece-1-3-mensual-20261220-849909.html",
+    "source": "El Economista",
+    "published": "2026-12-20T12:30:00-06:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 68,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "¿En qué peldaño social está usted?",
+    "summary": "El INEGI y Banxico publicaron la Encuesta Nacional sobre las Finanzas de los Hogares 2023, el retrato más completo de lo que las familias mexicanas tienen y deben. La columna propone calcular el patrimonio neto —casa, auto, ahorro y Afore menos hipoteca y tarjetas— para ubicar el peldaño social de cada hogar.",
+    "link": "https://www.elfinanciero.com.mx/opinion/enrique-quintana/2026/12/20/en-que-peldano-social-esta-usted/",
+    "source": "El Financiero",
+    "published": "2026-12-20T12:29:33+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 72,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Senado de Estados Unidos aprueba nuevas restricciones a la exportación de chips tras escándalo de Nvidia",
+    "summary": "El Senado de EU aprobó tres proyectos de ley para reforzar los controles a la exportación de chips tras el escándalo de Nvidia. La medida podría provocar una reacción de China y preocupa a aliados; la Cámara de Representantes votaría el lunes.",
+    "link": "https://www.eleconomista.com.mx/internacionales/senado-estados-unidos-aprueba-nuevas-restricciones-exportacion-chips-escandalo-nvidia-20261220-849920.html",
+    "source": "El Economista",
+    "published": "2026-12-20T11:45:04-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 64,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Proyectan 24.7% más pérdidas de empleos formales para el cierre de diciembre de 2026",
+    "summary": "Banamex proyecta la pérdida de 400,000 empleos formales al cierre de diciembre de 2026, 24.7% más que el año previo. El ajuste estacional de fin de año supera los 320,692 puestos perdidos ante el IMSS en diciembre de 2025.",
+    "link": "https://www.eleconomista.com.mx/empresas/proyectan-24-7-perdidas-empleos-formales-cierre-diciembre-20261220-849917.html",
+    "source": "El Economista",
+    "published": "2026-12-20T11:30:47-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
     "summary": "OpenAI is being offered stricter lending terms as doubts about its future grow. Lenders are reacting to the ChatGPT maker's ballooning losses and heavy spending.",
     "link": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
@@ -9,6 +141,28 @@
     "relevance_score": 84,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Ciudad de México y Cancún, los destinos favoritos de los viajeros mexicanos durante 2026",
+    "summary": "Según el Travel Wrapped de Expedia, Ciudad de México, Cancún, Madrid y Las Vegas fueron los destinos favoritos de los viajeros mexicanos en 2026. El año estuvo marcado por cambios de hábitos, grandes eventos y nuevas conexiones de transporte.",
+    "link": "https://www.eleconomista.com.mx/los-especiales/ciudad-mexico-cancun-destinos-favoritos-viajeros-mexicanos-20261220-849005.html",
+    "source": "El Economista",
+    "published": "2026-12-20T10:05:00-06:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "A Year of Climate Extremes: Designing for Resilience in 2026",
+    "summary": "Extreme heat, flooding, drought and wildfires are pushing architects to rethink environmental control in buildings. ArchDaily argues resilience requires reconsidering how buildings and public spaces interact with environmental forces, not just technical fixes.",
+    "link": "https://www.archdaily.com/1190258/a-year-of-climate-extremes-designing-for-resilience-in-2026",
+    "source": "ArchDaily",
+    "published": "2026-12-20T07:30:00+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 62,
+    "language": "en",
+    "light": false
   },
   {
     "title": "Ejecutivo clave de Goldman Sachs anticipa un alza de bonos y acciones y una caída del petróleo en 2027",
@@ -75,6 +229,17 @@
     "relevance_score": 60,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Alkhalili Concrete house / Studio Hilal Zarzour",
+    "summary": "Set in the mountains of Muscat, this villa arranges seven separate structures linked by bridges around a central courtyard, inspired by old Omani towns. The massing responds to the terrain and frames sea views, giving the house a fort-like presence.",
+    "link": "https://www.archdaily.com/1189536/alkhalili-concrete-house-studio-hilal-zarzour",
+    "source": "ArchDaily",
+    "published": "2026-12-19T21:00:00+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 64,
+    "language": "en",
+    "light": false
   },
   {
     "title": "Bancos advierten mayores costos para empresas ante aumento de salario y depreciación del peso en 2027",
@@ -5331,171 +5496,6 @@
     "published": "2026-12-11T00:54:20+00:00",
     "category": "Leadership & Future of Work",
     "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Warsh ve endurecimiento simultáneo de tasas entre bancos centrales del mundo",
-    "summary": "El presidente de la Fed, Kevin Warsh, advirtió que el endurecimiento monetario podría darse de forma sincronizada entre los principales bancos centrales. Pamela Díaz Loubet, de BNP Paribas México, señaló que el crecimiento resiliente, el gasto en defensa y en IA dejan colchones inflacionarios muy delgados.",
-    "link": "https://www.eleconomista.com.mx/sectorfinanciero/warsh-ve-endurecimiento-simultaneo-tasas-bancos-centrales-mundo-20261211-848508.html",
-    "source": "El Economista",
-    "published": "2026-12-11T00:37:14-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "RBA Note Warns of AI Spillover as US Rout Hits Australian Stocks",
-    "summary": "Reserve Bank of Australia researchers warned that a sharp selloff in AI stocks could tighten financial conditions and ripple through Australian markets.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-11/rba-note-warns-of-ai-spillover-as-us-rout-hits-australian-stocks",
-    "source": "Bloomberg",
-    "published": "2026-12-11T00:30:26+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Hay preocupación por elevados costos de seguros de gastos médicos, dice AMIS; participará en mesas con gobierno federal",
-    "summary": "La AMIS expresó preocupación por los elevados costos de los seguros de gastos médicos y anunció que participará en mesas de trabajo con el gobierno federal tras la reforma.",
-    "link": "https://expansion.mx/economia/2026/12/10/hay-preocupacion-por-elevados-costos-de-seguros-de-gastos-medicos-dice-amis-participara-en-mesas-con-gobierno-federal",
-    "source": "Expansión",
-    "published": "2026-12-11T00:27:27+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 68,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Productividad repunta y se acerca a pico precovid",
-    "summary": "La productividad laboral en México creció 0.8% trimestral en julio-septiembre de 2026 y 2.7% anual, hilando cuatro trimestres al alza según el Inegi. Es el mejor avance anual desde el tercer trimestre de 2020 y se acerca al pico prepandemia.",
-    "link": "https://www.eleconomista.com.mx/empresas/productividad-repunta-acerca-pico-precovid-20261211-848503.html",
-    "source": "El Economista",
-    "published": "2026-12-11T00:25:23-06:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Urge dinamizar capital privado: CMN",
-    "summary": "Tras reunirse con la presidenta Sheinbaum, el Consejo Mexicano de Negocios destacó la trayectoria económica positiva del país, pero subrayó la urgencia de acelerar la inversión privada y fortalecer el Estado de derecho.",
-    "link": "https://www.eleconomista.com.mx/empresas/urge-dinamizar-capital-privado-cmn-20261211-848504.html",
-    "source": "El Economista",
-    "published": "2026-12-11T00:22:37-06:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Banxico, atento a evolución de IA agéntica en el sistema financiero; hay beneficios, pero también riesgos, señala",
-    "summary": "Banxico advirtió en su Reporte de Estabilidad Financiera que la IA agéntica, que pasa de generar respuestas a planear y ejecutar tareas, podría cambiar significativamente el funcionamiento del sistema financiero. El banco central reconoce beneficios pero se mantendrá atento a los riesgos emergentes que representa la creciente autonomía de estos agentes.",
-    "link": "https://www.eleconomista.com.mx/sectorfinanciero/banxico-atento-evolucion-ia-agentica-sistema-financiero-hay-beneficios-riesgos-senala-20261210-848495.html",
-    "source": "El Economista",
-    "published": "2026-12-10T23:52:25-06:00",
-    "category": "AI & Agents",
-    "relevance_score": 92,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Nuevas reglas de Banxico ayudarán a prevenir fraudes en transferencias: STP",
-    "summary": "A partir del 14 de diciembre, bancos y participantes del SPEI deberán mostrar en sus apps una pantalla de verificación con monto, beneficiario, institución receptora y cuenta de origen antes de confirmar una transferencia. Según STP, las nuevas reglas de Banxico ayudarán a prevenir fraudes y envíos a cuentas equivocadas.",
-    "link": "https://www.eleconomista.com.mx/sectorfinanciero/nuevas-reglas-banxico-ayudaran-prevenir-fraudes-transferencias-stp-20261210-848493.html",
-    "source": "El Economista",
-    "published": "2026-12-10T23:49:09-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 78,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "La Fed suaviza los requisitos de capital de los bancos de EU",
-    "summary": "La Fed aprobó por 4 votos a 3 nuevas normas que reducen los requisitos de capital de los grandes bancos de EU, en unos 82,000 millones de dólares de capital común de nivel uno. Sus defensores dicen que facilitará el crédito; sus críticos, que debilitará el sistema financiero.",
-    "link": "https://www.eleconomista.com.mx/sectorfinanciero/fed-suaviza-requisitos-capital-bancos-eu-20261210-848492.html",
-    "source": "El Economista",
-    "published": "2026-12-10T23:45:30-06:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 74,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Diputados avalaron modificaciones a reforma de seguros",
-    "summary": "La Cámara de Diputados aprobó, con 314 votos a favor y 104 en contra, las modificaciones del Senado a la reforma de seguros de gastos médicos mayores, que pasa al Ejecutivo. La oposición acusó que la reforma fue 'descafeinada' por el cabildeo de las aseguradoras.",
-    "link": "https://www.eleconomista.com.mx/sectorfinanciero/diputados-avalaron-modificaciones-reforma-seguros-20261210-848481.html",
-    "source": "El Economista",
-    "published": "2026-12-10T23:28:48-06:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 68,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Principal Cyberattack Causes 401(k) Blackout at Amex, Others",
-    "summary": "Principal Financial Group, with $785 billion in AUM, took systems offline after a security incident. Employees at American Express, Fidelity National Financial and McCormick were left unable to access their retirement plans.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/principal-security-incident-forces-blackouts-at-amex-mccormick",
-    "source": "Bloomberg",
-    "published": "2026-12-10T23:13:04+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 76,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Las amenazas de criptografía postcuántica presionan a empresas en planes de ciberseguridad",
-    "summary": "Las amenazas que plantea la criptografía postcuántica están presionando a las empresas a replantear sus planes de ciberseguridad. (Resumen basado en el titular; la fuente no incluyó extracto.)",
-    "link": "https://expansion.mx/tecnologia/2026/12/10/criptografia-postcuantica-acelera-ciberseguridad-2027",
-    "source": "Expansión",
-    "published": "2026-12-10T22:30:30+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap",
-    "summary": "Global stocks deepened their selloff as renewed doubts over the sustainability of the AI boom and the risk of further Fed tightening hit technology shares. Bonds rallied as investors sought havens.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates",
-    "source": "Bloomberg",
-    "published": "2026-12-10T22:22:23+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 70,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Seguros de gastos médicos seguirán caros a pesar de la reforma, dicen agentes del sector",
-    "summary": "Agentes del sector asegurador advierten que los seguros de gastos médicos seguirán siendo caros pese a la reforma aprobada.",
-    "link": "https://expansion.mx/economia/2026/12/10/seguros-de-gastos-medicos-seguiran-caros-a-pesar-de-la-reforma-dice-la-amasfac",
-    "source": "Expansión",
-    "published": "2026-12-10T21:37:46+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Blackstone-Backed Rowan Plans $1.25 Billion Data Center ABS",
-    "summary": "Blackstone-backed Rowan Digital Infrastructure plans to sell about $1.25 billion of asset-backed securities as early as Q1 to finance a Maryland data-center campus. It shows securitization extending into AI infrastructure.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/blackstone-backed-rowan-plans-1-25-billion-abs-for-data-center",
-    "source": "Bloomberg",
-    "published": "2026-12-10T21:34:14+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 68,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Nvidia proposes renting its chips to foreign customers to limit smuggling",
-    "summary": "Nvidia CEO Jensen Huang told Congress the company could rent its chips to foreign customers, a business-model change he says would have avoided its smuggling issues.",
-    "link": "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-10T20:16:17+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 64,
     "language": "en",
     "light": true
   }
