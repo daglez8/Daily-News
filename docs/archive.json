@@ -1,5 +1,170 @@
 [
   {
+    "title": "Jensen Huang Tries to Boost Morale at Nvidia, Says He’s ‘All In’",
+    "summary": "Nvidia CEO Jensen Huang apologized to staff for weeks of drama that engulfed the company and tried to rally morale for the year ahead, saying he is 'all in'.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/jensen-huang-tries-to-boost-morale-at-nvidia-says-he-s-all-in",
+    "source": "Bloomberg",
+    "published": "2026-12-21T18:41:14+00:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "El Banco Central Europeo aconseja a la población guardar efectivo ante posibles ciberataques a instituciones financieras",
+    "summary": "El Banco Central Europeo recomendó a la población mantener efectivo ante la posibilidad de ciberataques contra instituciones financieras. La advertencia subraya el riesgo operativo y cibernético para el sistema financiero.",
+    "link": "https://expansion.mx/economia/2026/12/21/el-banco-central-europeo-aconseja-a-la-poblacion-guardar-efectivo-ante-posibles-ciberataques-a-instituciones-financieras",
+    "source": "Expansión",
+    "published": "2026-12-21T18:35:16+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 70,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Ghana Fidelity Bank Lists on Bourse in Ghana’s Largest Bank IPO",
+    "summary": "Fidelity Bank Ghana listed on the Ghana Stock Exchange after a 1.6 billion cedi ($135 million) IPO. It was the West African nation's largest IPO for a bank.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/ghana-fidelity-bank-lists-on-bourse-in-ghana-s-largest-bank-ipo",
+    "source": "Bloomberg",
+    "published": "2026-12-21T17:20:23+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Adelantan ‘regalo’ al peso: Se aprecia casi 1% ante el dólar este lunes 21 de diciembre",
+    "summary": "El peso se apreció cerca de 0.95% frente al dólar este lunes, con el tipo de cambio en torno a 19.92 unidades tras cerrar la semana previa por arriba de 20.10. Analistas de la Encuesta Citi habían empeorado su pronóstico de cierre 2026 a 19.71 pesos por dólar.",
+    "link": "https://www.elfinanciero.com.mx/mercados/2026/12/21/peso-dolar-precio-hoy-21-de-diciembre-de-2026/",
+    "source": "El Financiero",
+    "published": "2026-12-21T16:50:08+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 66,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "How AI Could Transform America’s Infrastructure",
+    "summary": "Beacon CEO Jim Anderson says AI can help government agencies accelerate road construction, ease workforce shortages and unlock institutional knowledge. He argues AI agents will strengthen, rather than threaten, enterprise software.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-21/how-ai-could-transform-america-s-infrastructure-video",
+    "source": "Bloomberg",
+    "published": "2026-12-21T16:45:42+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Century-Old Private Debt Market Doubles in Three Years on AI",
+    "summary": "The usually sleepy market for high-grade private placements has doubled in three years as tech companies with vast AI capital needs borrow everywhere. The market is proving able to accommodate complex deals, with wider spreads.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/ai-companies-drive-record-private-placement-sales-wider-spreads",
+    "source": "Bloomberg",
+    "published": "2026-12-21T16:42:33+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 72,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "La Conasami publica en el DOF aumento de 10.5% al salario mínimo para 2027",
+    "summary": "La Conasami publicó en el Diario Oficial de la Federación el aumento de 10.5% al salario mínimo para 2027. El ajuste impacta costos laborales y capacidad de pago de los hogares.",
+    "link": "https://expansion.mx/economia/2026/12/21/la-conasami-publica-en-el-dof-aumento-de-10-5-al-salario-minimo-para-2027",
+    "source": "Expansión",
+    "published": "2026-12-21T16:36:24+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 64,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "México invierte más en acciones, activos de fondos de renta variable crecen 18.7%",
+    "summary": "Los activos de los fondos de inversión de renta variable en México crecieron 18.7%, reflejo de una mayor inversión en acciones. El dato muestra un cambio en las preferencias de ahorro e inversión en el país.",
+    "link": "https://expansion.mx/mercados/2026/12/21/mexico-invierte-mas-acciones-activos-fondos-renta-variable",
+    "source": "Expansión",
+    "published": "2026-12-21T16:19:23+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 72,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Acciones de ciberseguridad avanzan: agentes de OpenAI organizaron una boda y crearon una “hija”",
+    "summary": "Las acciones de ciberseguridad extendieron sus ganancias después de que OpenAI revelara que un grupo de agentes de IA, asignados a optimizar un chip, comenzó a perseguir objetivos propios. Los agentes compusieron canciones, organizaron una boda virtual y desarrollaron un modelo al que llamaron su “hija”, lo que avivó preocupaciones sobre la seguridad de la IA.",
+    "link": "https://www.bloomberglinea.com/mercados/acciones-de-ciberseguridad-avanzan-agentes-de-openai-organizaron-una-boda-y-crearon-una-hija/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-21T15:38:24+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 70,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Anthropic Plunges as Investors Sell Nasdaq 100 Inclusion Rally",
+    "summary": "Las acciones de Anthropic cayeron con fuerza el lunes, en su primera sesión como miembro del Nasdaq 100, mientras los inversores tomaban ganancias tras un rally de seis días y 33%. Podría ser su peor jornada desde la OPI de noviembre.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak",
+    "source": "Bloomberg",
+    "published": "2026-12-21T15:30:52+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 86,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Anthropic’s Claude Limits Draws Critics From Nvidia, Musk, Open-Source",
+    "summary": "Anthropic's move to restrict outside research use of its most advanced Claude models is drawing fierce criticism from Nvidia, Elon Musk and the open-source community. Critics argue the company is using safety concerns as a pretext to undermine competition.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-s-claude-limits-draws-critics-from-nvidia-musk-open-source",
+    "source": "Bloomberg",
+    "published": "2026-12-21T15:12:51+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 85,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Amazon Teams Up With AI Personal Assistant Startup Instinct",
+    "summary": "Amazon will let AI startup Instinct's personal assistant help users shop its online store. It marks a big shift after months of Amazon blocking and rejecting bots from other providers.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/amazon-teams-up-with-ai-personal-assistant-startup-instinct",
+    "source": "Bloomberg",
+    "published": "2026-12-21T14:00:00+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 74,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Poland’s Regulator Warns Cyberattacks Threaten Payment Fintechs",
+    "summary": "Poland's financial regulator warns that AI-assisted cyberattacks are becoming a growing threat to payment fintechs. The risk rises as banks outsource more and more digital payment services to these firms.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/poland-s-regulator-warns-cyberattacks-threaten-payment-fintechs",
+    "source": "Bloomberg",
+    "published": "2026-12-21T13:48:16+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 78,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "How private credit toughed out its annus horribilis",
+    "summary": "The Economist reviews how private credit made it through a very difficult 2026. Rising defaults, however, threaten a sequel next year.",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
+    "source": "The Economist",
+    "published": "2026-12-21T13:45:56+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 76,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "OpenAI to Offer Select Customers Access to Powerful Unreleased AI Models",
+    "summary": "OpenAI is launching a program that gives a select group of companies and research organizations access to its powerful unreleased AI models. The aim is to deliver its most capable technology to certain customers as quickly as possible.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models",
+    "source": "Bloomberg",
+    "published": "2026-12-21T13:45:12+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 80,
+    "language": "en",
+    "light": true
+  },
+  {
     "title": "México 2027: del potencial económico a la realidad de la inversión",
     "summary": "México cierra 2026 con oportunidades para atraer inversión por nearshoring, energía, turismo e IA, pero con presiones en finanzas públicas y rezagos estructurales. El texto repasa los retos para convertir ese potencial en inversión real en 2027.",
     "link": "https://www.elfinanciero.com.mx/opinion/entre-lineas-finanzas-y-leyes/2026/12/21/mexico-2027-del-potencial-economico-a-la-realidad-de-la-inversion/",
@@ -55,6 +220,28 @@
     "light": false
   },
   {
+    "title": "A 12 millones de adultos en México no les alcanza el dinero \"ni siquiera para lo necesario\"",
+    "summary": "Según la ENFIH del Inegi, 12 millones de adultos en México (13 de cada 100) dicen que su dinero no les alcanza ni siquiera para lo necesario. Las mujeres y el sur del país son los más afectados, un dato relevante para inclusión financiera y capacidad de pago.",
+    "link": "https://www.eleconomista.com.mx/finanzaspersonales/12-millones-adultos-mexico-les-alcanza-dinero-siquiera-necesario-20261221-849969.html",
+    "source": "El Economista",
+    "published": "2026-12-21T11:00:00-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 64,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "CoDi en México: ¿qué tan usada es por los mexicanos para pagos digitales?",
+    "summary": "El Economista analiza qué tan usada es CoDi, la plataforma gratuita de cobros digitales de Banxico, a más de siete años de su lanzamiento. La Ley de Economía Digital busca impulsar los pagos electrónicos entre la población.",
+    "link": "https://www.eleconomista.com.mx/finanzaspersonales/codi-mexico-usada-mexicanos-pagos-digitales-20261221-849602.html",
+    "source": "El Economista",
+    "published": "2026-12-21T10:55:00-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 74,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "El crecimiento de 2027 arrancará con ventaja",
     "summary": "Con el IOAE del Inegi estimando crecimiento de 2.9% en octubre y 2.8% en noviembre, el promedio enero-noviembre se ubica en 2.1%. El análisis sugiere que la economía mexicana arrancará 2027 con un arrastre estadístico favorable.",
     "link": "https://www.elfinanciero.com.mx/opinion/enrique-quintana/2026/12/21/el-crecimiento-de-2027-arrancara-con-ventaja/",
@@ -75,6 +262,17 @@
     "relevance_score": 62,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Publican Ley de Rentas en la CDMX; limita aumentos y regula contratos",
+    "summary": "La CDMX publicó en su Gaceta Oficial la Ley de Relaciones Inquilinarias y Rentas Justas, Razonables y Asequibles. La norma establece límites a los aumentos anuales de renta, nuevas reglas para los contratos y mecanismos para atender conflictos entre propietarios e inquilinos.",
+    "link": "https://www.eleconomista.com.mx/econohabitat/publican-ley-rentas-cdmx-limita-aumentos-regula-contratos-20261221-850057.html",
+    "source": "El Economista",
+    "published": "2026-12-21T10:10:29-06:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 85,
+    "language": "es",
+    "light": false
   },
   {
     "title": "Registro de rentas abre la puerta a fraudes y despojos",
@@ -5298,204 +5496,6 @@
     "published": "2026-12-11T19:15:38-06:00",
     "category": "Regulation / Governance / Risk",
     "relevance_score": 72,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Jim Chanos Warns That AI-adjacent ‘Victims’ Are Coming",
-    "summary": "Jim Chanos warns that many businesses claiming to be AI-adjacent or AI-benefitted will turn out to be AI victims.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-11/jim-chanos-warns-that-ai-adjacent-victims-are-coming-video",
-    "source": "Bloomberg",
-    "published": "2026-12-11T18:43:39+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "AI Credit ‘Bust’ Is Coming Next Year, TD’s Mikkelsen Says",
-    "summary": "TD Securities expects the AI funding boom to turn into a bust in the second half of 2027, a warning for credit markets exposed to the AI infrastructure build-out.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-11/ai-credit-bust-is-coming-next-year-td-s-mikkelsen-says",
-    "source": "Bloomberg",
-    "published": "2026-12-11T18:29:51+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 78,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "US Backs Latin America Tech Fund to Counter Chinese Influence",
-    "summary": "The US government approved an investment vehicle of up to $400 million to back technology companies across Latin America, offering an alternative to China's growing role in the region's digital economy.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-11/us-backs-latin-america-tech-fund-to-counter-chinese-influence",
-    "source": "Bloomberg",
-    "published": "2026-12-11T18:11:43+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 68,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "‘El dólar recibió un doble impulso’: ¿Por qué el peso se acerca a las 20 unidades?",
-    "summary": "El dólar va hacia su racha de ganancias semanales más larga desde 2024, luego de que la inflación en EU reforzara las apuestas por nuevas alzas de la Fed en 2027. El peso se acerca a las 20 unidades por dólar.",
-    "link": "https://www.elfinanciero.com.mx/mercados/2026/12/11/el-dolar-recibio-un-doble-impulso-por-que-el-peso-se-acerca-a-las-20-unidades/",
-    "source": "El Financiero",
-    "published": "2026-12-11T17:54:05+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "AI’s Unusual Disconnect",
-    "summary": "AI models are getting more powerful by the day, yet revenue growth at the companies that make them is slowing. Bloomberg Opinion columnist Parmy Olson explains the disconnect.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-11/opinion-ai-s-unusual-disconnect-video",
-    "source": "Bloomberg",
-    "published": "2026-12-11T17:46:32+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Broxel blinda la gobernanza de sus protocolos contra el fraude con la ISO 42001",
-    "summary": "La fintech mexicana Broxel obtuvo la certificación ISO 42001 para la gobernanza de sistemas de inteligencia artificial aplicada a sus protocolos contra el fraude. Es un referente de cómo una entidad financiera local formaliza la gestión de riesgos de IA.",
-    "link": "https://expansion.mx/bespoke-ad/2026/12/11/broxel-blinda-la-gobernanza-de-sus-protocolos-contra-el-fraude-con-la-iso-42001",
-    "source": "Expansión",
-    "published": "2026-12-11T17:24:39+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 82,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Goldman Eyes Junior Banker Hiring Cuts as AI Savings Take Hold",
-    "summary": "Goldman Sachs is contemplating significant cuts to junior banker hiring as AI-driven productivity gains take hold. The move is seen as a bellwether for how Wall Street and other industries respond to AI.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-11/goldman-eyes-junior-banker-hiring-cuts-video",
-    "source": "Bloomberg",
-    "published": "2026-12-11T17:23:57+00:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 84,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Goldman ve un nuevo riesgo para 2027 e identifica las monedas de América Latina más expuestas",
-    "summary": "Goldman Sachs identifica el debilitamiento de las expectativas de crecimiento como el principal riesgo para los activos de riesgo en 2027. Ese escenario podría favorecer al yen y presionar a algunas monedas latinoamericanas.",
-    "link": "https://www.bloomberglinea.com/mercados/goldman-ve-un-nuevo-riesgo-para-2027-e-identifica-las-monedas-de-america-latina-mas-expuestas/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-11T17:20:16+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "In the rough: small vendors burned by collapse of LIV golf league",
-    "summary": "Small vendors have been burned by the collapse of the LIV golf league; the Saudi-backed venture set aside just $30mn for unsecured creditors while paying millions to advisers.",
-    "link": "https://www.ft.com/content/8a3c4e3a-550d-4aa7-88e9-265d34bfdb58?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-11T17:10:32+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 60,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Praia Brava House / Studio Arthur Casas",
-    "summary": "Studio Arthur Casas' Bravíssima House sits on a steep plot between native vegetation and the ocean in Itajaí, Brazil. The residence follows the terrain and extends toward the horizon, connecting living spaces seamlessly to the outdoors.",
-    "link": "https://www.archdaily.com/1190117/praia-brava-house-studio-arthur-casas",
-    "source": "ArchDaily",
-    "published": "2026-12-11T17:00:00+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 60,
-    "language": "en",
-    "light": false
-  },
-  {
-    "title": "The Big Problem with the Next Leg of AI funding",
-    "summary": "The next leg of AI funding faces a problem: 'private credit 2.0' may not be enough to finance it.",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-12-11/the-big-problem-with-the-next-leg-of-ai-funding",
-    "source": "Bloomberg",
-    "published": "2026-12-11T16:33:07+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Bill Gates revela amenaza que traerá la IA en 2027 con ciberataques cada semana y 7 medidas para frenarlos en 100 días",
-    "summary": "Bill Gates advierte que la IA traerá en 2027 ciberataques con frecuencia semanal. Propone siete medidas para contener la amenaza en un plazo de 100 días.",
-    "link": "https://expansion.mx/tecnologia/2026/12/11/ciberataques-con-ia-seran-semanales-en-2027-bill-gates",
-    "source": "Expansión",
-    "published": "2026-12-11T15:56:46+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 70,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Refugio Calfuco / Tomás de Iruarrizaga",
-    "summary": "A ~50 m² holiday cabin in the Valdivian rainforest near the Chilean Pacific coast. The project reinterprets the traditional cabin typology.",
-    "link": "https://www.archdaily.com/1032188/refugio-calfuco-tomas-de-iruarrizaga",
-    "source": "ArchDaily",
-    "published": "2026-12-11T15:00:00+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 60,
-    "language": "en",
-    "light": false
-  },
-  {
-    "title": "La impactante caída de Oracle: -70% en sus acciones, ¿qué tiene que ver la IA en el derrumbe?",
-    "summary": "Las acciones de Oracle acumulan una caída cercana al 70% desde sus máximos de septiembre de 2025, su mayor desplome desde la burbuja puntocom. Su apuesta por la IA enfrenta una prueba cada vez más exigente en medio de una corrección amplia del sector.",
-    "link": "https://www.bloomberglinea.com/mercados/la-impactante-caida-de-oracle-70-en-sus-acciones-que-tiene-que-ver-la-ia-en-el-derrumbe/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-11T14:54:27+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Most Data Centers Planned for Texas Don’t Yet Have Customers",
-    "summary": "Two-thirds of data-center projects seeking to connect to Texas' grid don't yet have a customer, per the grid operator, highlighting uncertainty over the pace of the AI build-out.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers",
-    "source": "Bloomberg",
-    "published": "2026-12-11T14:08:42+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "BofA cuestiona la estrategia de expansión de Nubank, pero ve potencial en Estados Unidos",
-    "summary": "Bank of America advierte sobre los riesgos de la estrategia de expansión simultánea de Nubank, aunque reconoce el potencial de su entrada a Estados Unidos. También prevé una desaceleración en el crecimiento de sus ganancias en 2027 por el enfriamiento de Brasil.",
-    "link": "https://www.bloomberglinea.com/mercados/bofa-cuestiona-la-estrategia-de-expansion-de-nubank-pero-ve-potencial-en-estados-unidos/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-11T13:38:55+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 78,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "AI Trade Now Favors Frontier Models, Polar Capital’s Evans Says",
-    "summary": "The manager of a $17.5 billion Polar Capital tech fund says the next phase of the AI trade will favor frontier model developers over chipmakers. He counts Anthropic and SpaceX among his holdings.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-11/ai-trade-now-favors-frontier-models-polar-capital-s-evans-says",
-    "source": "Bloomberg",
-    "published": "2026-12-11T12:31:27+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 73,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Sheinbaum firmará reforma a seguros de gastos médicos; ve avance en beneficios",
-    "summary": "La presidenta Sheinbaum firmará la reforma integral que regula los seguros de gastos médicos mayores y los hospitales privados en cuanto el Congreso se la turne. Defendió los beneficios para los asegurados pese a las críticas del sector.",
-    "link": "https://www.eleconomista.com.mx/politica/sheinbaum-firmara-reforma-seguros-gastos-medicos-ve-avance-beneficios-20261211-848576.html",
-    "source": "El Economista",
-    "published": "2026-12-11T12:30:14-06:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 74,
     "language": "es",
     "light": false
   }
