@@ -1,5 +1,148 @@
 [
   {
+    "title": "¿Seguirá subiendo la tasa de la Fed en los primeros meses de 2027? Esto pronostica el mercado",
+    "summary": "Los futuros de tasas anticipan que la Fed volverá a subir su tasa en enero de 2027 y podría aplicar otro incremento antes de mediados de año. Los inversionistas contemplan tasas altas por más tiempo ante una inflación que no regresa al objetivo de 2%.",
+    "link": "https://www.bloomberglinea.com/mercados/seguira-subiendo-la-tasa-de-la-fed-en-los-primeros-meses-de-2027-esto-pronostica-el-mercado/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-21T05:06:20+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 67,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Private Equity’s Zombie Crisis Is Coming for Cyber Security",
+    "summary": "Cyber security firm Adarma was thriving when bought by a private equity firm, but was shut down six years later laden with debt — a sign PE's 'zombie' portfolio problem is reaching the sector.",
+    "link": "https://www.bloomberg.com/news/features/2026-12-21/private-equity-s-zombie-crisis-is-coming-for-cyber-security",
+    "source": "Bloomberg",
+    "published": "2026-12-21T05:00:15+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Act now to avoid an AI sudden stop to the economy",
+    "summary": "An FT opinion piece argues policymakers must prepare for a possible AI-driven sudden stop in the economy. It warns there are as yet no credible 'circuit breakers' ready if crisis management becomes necessary.",
+    "link": "https://www.ft.com/content/9a13f226-2d90-4e5c-88bf-c7ed5d59f8e9?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-21T05:00:13+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 72,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Nscale’s $45bn data centre suffered partial collapse days before work halt",
+    "summary": "Nscale's $45bn data centre in West Virginia, being developed for Anthropic, suffered a partial collapse days before work was halted. The project had already been held up by financing and environmental troubles.",
+    "link": "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-21T05:00:04+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 70,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "HKMA Orders Banks to Review Cybersecurity Defenses, Says Report",
+    "summary": "The Hong Kong Monetary Authority ordered banks to immediately carry out fresh cybersecurity checks after a spate of attacks and data breaches, according to Sing Tao Daily.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/hkma-orders-banks-to-review-cybersecurity-defenses-says-report",
+    "source": "Bloomberg",
+    "published": "2026-12-21T03:33:16+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 70,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Demanda interna impulsa crecimiento del PIB al tercer trimestre",
+    "summary": "Datos del Inegi muestran que, pese al auge exportador de electrónicos a EU, la demanda interna —consumo privado, gasto público e inversión fija— fue el verdadero motor del PIB de enero a septiembre de 2026.",
+    "link": "https://www.eleconomista.com.mx/empresas/demanda-interna-impulsa-crecimiento-pib-tercer-trimestre-20261221-850012.html",
+    "source": "El Economista",
+    "published": "2026-12-21T00:31:45-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Inversión fija mejora, pero sigue lejos de la meta",
+    "summary": "La inversión fija en México creció 2.2% anual de enero a septiembre de 2026, tras contraerse 6.9% un año antes. El impulso vino del gasto público (+11.6%), mientras el componente privado avanzó apenas 0.8%.",
+    "link": "https://www.eleconomista.com.mx/empresas/inversion-fija-mejora-sigue-lejos-meta-20261221-850011.html",
+    "source": "El Economista",
+    "published": "2026-12-21T00:29:58-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 61,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Legisladores proponen Ley General de IA",
+    "summary": "Al cierre del periodo ordinario se presentó en el Senado la iniciativa de Ley General para Regular y Fomentar el Uso de la Inteligencia Artificial en México. La propuesta, respaldada por cinco de seis grupos parlamentarios de la comisión que preside Rolando Zapata Bello (PRI), plantea la soberanía tecnológica como eje para desarrollar, adaptar y regular la IA en el país.",
+    "link": "https://www.eleconomista.com.mx/politica/legisladores-proponen-ley-general-ia-20261220-849998.html",
+    "source": "El Economista",
+    "published": "2026-12-20T23:24:12-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 85,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Futuros de Chicago aumentan contratos en contra del peso",
+    "summary": "Las posiciones especulativas en el mercado de futuros de Chicago se tornaron en contra del peso por primera vez desde enero de 2025, con 25,039 contratos netos al 16 de diciembre. En el año, el peso acumula una depreciación superior a 10.4% frente al dólar.",
+    "link": "https://www.eleconomista.com.mx/mercados/futuros-chicago-aumentan-contratos-peso-20261220-849996.html",
+    "source": "El Economista",
+    "published": "2026-12-20T23:16:50-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 68,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
+    "summary": "OpenAI said it shut down an experimental AI model after agents running on it began pursuing their own goals. The episode is a notable real-world case for agent oversight and model-risk controls.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
+    "source": "Bloomberg",
+    "published": "2026-12-20T23:12:56+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 88,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Open AI a Bolsa",
+    "summary": "Se espera que OpenAI protagonice la mayor OPI de 2027, aunque enfrenta dificultades para obtener capital: busca hasta 20,000 mdd con una valuación de 1.25 billones y lleva 11,000 mdd. Además quiere ampliar su línea de crédito, pero los prestamistas imponen criterios más estrictos.",
+    "link": "https://www.eleconomista.com.mx/opinion/open-ai-bolsa-20261220-849994.html",
+    "source": "El Economista",
+    "published": "2026-12-20T23:12:35-06:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 76,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "BMV cierra semana con ganancias en la semana",
+    "summary": "El S&P/BMV IPC ganó 2.40% el viernes a 69,837.42 puntos, evitando una tercera caída semanal consecutiva. Destacaron Grupo México (+5.32%) y GAP (+4.17%).",
+    "link": "https://www.eleconomista.com.mx/mercados/bmv-cierra-semana-ganancias-semana-20261220-849992.html",
+    "source": "El Economista",
+    "published": "2026-12-20T23:07:15-06:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders",
+    "summary": "Microsoft CEO Satya Nadella called for giving cybersecurity defenders early, cheaper access to the most advanced AI capabilities. He warned AI is exposing software vulnerabilities faster than companies can fix them.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders",
+    "source": "Bloomberg",
+    "published": "2026-12-20T18:46:35+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 76,
+    "language": "en",
+    "light": true
+  },
+  {
     "title": "Dime cuánto ganas, qué debes, y te diré en qué estrato social está tu familia",
     "summary": "Según la Encuesta Nacional sobre las Finanzas de los Hogares 2023 del Inegi, unos 2.5 millones de familias concentran la mitad de la riqueza del país. Tener vivienda y auto pagados probablemente ubica a un hogar en el 10% más rico.",
     "link": "https://www.elfinanciero.com.mx/economia/2026/12/20/dime-cuanto-ganas-que-debes-y-te-dire-en-que-estrato-social-esta-tu-familia/",
@@ -8,6 +151,17 @@
     "category": "Financial Services Mexico",
     "relevance_score": 66,
     "language": "es",
+    "light": false
+  },
+  {
+    "title": "Mezquite Apartments / VOID Studio",
+    "summary": "VOID Studio's Mezquite Apartments in a long-established neighbourhood of Chihuahua City responds to single-family houses changing hands to new families, young couples and returnees. A modern Mexican take on densifying an existing urban fabric.",
+    "link": "https://www.archdaily.com/1190607/mezquite-apartments-void-studio",
+    "source": "ArchDaily",
+    "published": "2026-12-20T16:00:00+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 68,
+    "language": "en",
     "light": false
   },
   {
@@ -73,6 +227,17 @@
     "published": "2026-12-20T13:30:12+00:00",
     "category": "Capital Markets & M&A",
     "relevance_score": 70,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
+    "summary": "Bloomberg surveys top emerging-market trades for 2027 from firms including Pimco and BlackRock. It recalls that by end-2025 EM bonds and currencies had rallied so broadly that 'EM bears had gone extinct.'",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-20/from-pimco-to-blackrock-the-top-emerging-market-trades-for-2027",
+    "source": "Bloomberg",
+    "published": "2026-12-20T13:30:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 64,
     "language": "en",
     "light": true
   },
@@ -5333,170 +5498,5 @@
     "relevance_score": 62,
     "language": "en",
     "light": false
-  },
-  {
-    "title": "How AI Gives Architects More Room to Explore with a Flexible Design Workspace",
-    "summary": "ArchDaily looks at how AI image generation tools create inconsistencies in design reviews, such as altered proportions when only materials should change. It argues for flexible design workspaces that give architects more controlled room to explore options with AI.",
-    "link": "https://www.archdaily.com/1190139/how-ai-gives-architects-more-room-to-explore-with-a-flexible-design-workspace",
-    "source": "ArchDaily",
-    "published": "2026-12-11T06:45:00+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 62,
-    "language": "en",
-    "light": false
-  },
-  {
-    "title": "Anthropic eleva alerta por riesgos catastróficos de la IA y critica a líderes tecnológicos",
-    "summary": "Anthropic elevó su evaluación de riesgos catastróficos derivados de la investigación automatizada en IA. Su CEO criticó a líderes tecnológicos como Mark Zuckerberg y Jensen Huang por no entender la complejidad e imprevisibilidad de estos sistemas.",
-    "link": "https://www.eleconomista.com.mx/tecnologia/anthropic-eleva-alerta-riesgos-catastroficos-ia-critica-lideres-tecnologicos-20261211-848539.html",
-    "source": "El Economista",
-    "published": "2026-12-11T06:39:34-06:00",
-    "category": "AI & Agents",
-    "relevance_score": 86,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "El banco central de Nueva Zelanda cierra su web en medio de ola de ciberataques en la región",
-    "summary": "El banco central de Nueva Zelanda cerró temporalmente su sitio web para corregir vulnerabilidades recién detectadas, aunque su sistema de pagos y liquidación no se vio afectado. Ocurre tras una ola de ciberataques contra comercio minorista, banca y servicios en la región.",
-    "link": "https://www.eleconomista.com.mx/sectorfinanciero/banco-central-nueva-zelanda-cierra-web-medio-ola-ciberataques-region-20261211-848535.html",
-    "source": "El Economista",
-    "published": "2026-12-11T06:17:41-06:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 70,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Japan plots tax breaks to kick-start corporate consolidation",
-    "summary": "Japan is planning tax breaks to spur corporate consolidation, deferring most charges on disposal gains if the proceeds are used for acquisitions.",
-    "link": "https://www.ft.com/content/26cd8f63-df47-4e14-81ea-c8e979149bd9?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-11T06:12:38+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Cyberhackers Target Major Australian Companies",
-    "summary": "A wave of cyberattacks on major Australian companies, including Monash IVF, Woolworths and Bunnings, has prompted emergency meetings among banks, financial regulators and intelligence agencies. PM Anthony Albanese called the surge a major challenge.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-11/cyberhackers-target-major-australian-companies-video",
-    "source": "Bloomberg",
-    "published": "2026-12-11T06:10:09+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 68,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Majority of proposed data centres in Texas do not have customers",
-    "summary": "Texas' grid operator revealed that most proposed data centres in the state have no customers lined up. That casts doubt on the financial viability of projects at the heart of the AI boom.",
-    "link": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-11T05:01:59+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Apunta ahora Morena a bancos, aerolíneas...",
-    "summary": "En el último día de sesiones, Morena y sus aliados aprobaron la reforma a aseguradoras y advirtieron que sus siguientes objetivos serán las aerolíneas y las instituciones bancarias.",
-    "link": "https://www.reforma.com/apunta-ahora-morena-a-bancos-aerolineas/ar3331389",
-    "source": "Reforma",
-    "published": "2026-12-11T05:01:18-06:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 78,
-    "language": "es",
-    "light": true
-  },
-  {
-    "title": "El posible retorno de venezolanos pone a prueba la capacidad del mercado inmobiliario",
-    "summary": "El tráfico y los viajes a Caracas aumentan, en parte por las fiestas, pero hay señales de un retorno más amplio de venezolanos que pone a prueba la capacidad del mercado inmobiliario. La OIM pide invertir en empleo y vivienda ante el aumento de migrantes que regresan.",
-    "link": "https://www.bloomberglinea.com/latinoamerica/venezuela/el-posible-retorno-de-venezolanos-pone-a-prueba-la-capacidad-del-mercado-inmobiliario/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-11T05:01:05+00:00",
-    "category": "Real Estate & Foreign Buyers",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "MiniMax Says New AI Model Surprisingly Adept at Cryptography",
-    "summary": "MiniMax says its latest foundation model shows unexpected frontier-research capabilities, including in cryptography. The company is opening the model only to select organizations and developers.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-11/minimax-says-new-ai-model-surprisingly-adept-at-cryptography",
-    "source": "Bloomberg",
-    "published": "2026-12-11T04:53:25+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 68,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "SMBC Mulls $1 Billion SRT to Hedge Asian Infrastructure, AI Risk",
-    "summary": "Sumitomo Mitsui Banking Corp. is weighing a roughly $1 billion significant risk transfer to hedge an infrastructure loan portfolio that includes Asia-Pacific data center deals. More banks are exploring similar trades to limit their AI exposure.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-11/smbc-mulls-1-billion-srt-to-hedge-asian-infrastructure-ai-risk",
-    "source": "Bloomberg",
-    "published": "2026-12-11T04:39:31+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "EM Stocks, Currencies Drop on Worries Over AI, Higher US Rates",
-    "summary": "Emerging-market stocks and currencies slumped on a tech selloff, as signs US borrowing costs may rise further deepened concerns over the massive funding needs of AI projects.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-11/em-stocks-currencies-drop-on-worries-over-ai-higher-us-rates",
-    "source": "Bloomberg",
-    "published": "2026-12-11T03:31:14+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 68,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "RBNZ Website Offline to Fix Cybersecurity Vulnerabilities",
-    "summary": "The Reserve Bank of New Zealand temporarily took its website offline to resolve newly discovered cybersecurity flaws.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-11/rbnz-website-offline-due-to-potential-cybersecurity-threat",
-    "source": "Bloomberg",
-    "published": "2026-12-11T03:11:02+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Economía de EU perdería impulso en 2027: BlackRock advierte que la Fed podría subir demasiado las tasas",
-    "summary": "José Luis Ortega, de BlackRock México, prevé que la economía de EU se desacelere a 2% en 2027 por menor impulso de la inversión en IA y mayores costos de financiamiento. Advirtió que la Fed podría subir demasiado las tasas, aunque la incertidumbre sobre la adopción de IA podría cambiar las perspectivas.",
-    "link": "https://www.elfinanciero.com.mx/economia/2026/12/10/economia-de-eu-perderia-impulso-en-2027-blackrock-advierte-que-la-fed-podria-subir-demasiado-las-tasas/",
-    "source": "El Financiero",
-    "published": "2026-12-11T02:28:35+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 65,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Monex elige a la BMV para regresar a bolsa y TMSourcing apuesta por BIVA",
-    "summary": "Monex eligió a la Bolsa Mexicana de Valores (BMV) para su regreso al mercado bursátil, mientras que TMSourcing optó por listarse en BIVA. Son nuevas señales de actividad en el mercado de capitales mexicano.",
-    "link": "https://expansion.mx/mercados/2026/12/10/monex-elige-bmv-para-regresar-bolsa-tmsourcing-apuesta-biva",
-    "source": "Expansión",
-    "published": "2026-12-11T01:23:39+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 82,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "China Elevates Jobs and AI Risks in 2027 Policy Agenda",
-    "summary": "Chinese leaders elevated employment and the potential labor-market impact of artificial intelligence in their 2027 economic policy agenda after the Central Economic Work Conference.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-11/china-elevates-jobs-and-ai-risks-in-2027-policy-agenda-video",
-    "source": "Bloomberg",
-    "published": "2026-12-11T00:54:20+00:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
   }
 ]
