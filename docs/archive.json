@@ -1,5 +1,148 @@
 [
   {
+    "title": "A Stunning Report About How Anthropic Really Works",
+    "summary": "Bloomberg highlights a report on how Anthropic really works. Its blurb offers little detail, asking only: \"Is this what it takes to win?\"",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-23/a-stunning-report-about-how-anthropic-really-works",
+    "source": "Bloomberg",
+    "published": "2026-12-23T18:35:34+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 72,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Construcción y agroindustria impulsan el IGAE; crece 0.5% y anota mejor desempeño en 3 años",
+    "summary": "El IGAE de México creció 0.5%, impulsado por la construcción y la agroindustria. Es su mejor desempeño en tres años, según Expansión.",
+    "link": "https://expansion.mx/economia/2026/12/23/construccion-y-agroindustria-impulsan-el-igae-crece-0-5-y-anota-mejor-desempeno-en-3-anos",
+    "source": "Expansión",
+    "published": "2026-12-23T17:45:31+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 72,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Lennar Eyes Worst Year Since 2008 as Housing Recovery Stalls",
+    "summary": "Lennar stock is on pace for its worst year since 2008 as the US housing recovery stalls. Elevated borrowing costs and inflation have kept prospective homebuyers on the sidelines.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-23/lennar-eyes-worst-year-since-2008-as-housing-recovery-stalls",
+    "source": "Bloomberg",
+    "published": "2026-12-23T17:24:55+00:00",
+    "category": "Mortgage / Housing Finance",
+    "relevance_score": 74,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Oaktree Braces for the Biggest Junk Maturity Wall It’s Ever Seen",
+    "summary": "Oaktree says US junk-rated companies will face mounting strains over the next three years as $1.7 trillion in debt comes due. Funding costs are staying elevated, making it the biggest maturity wall the firm has seen.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-23/oaktree-braces-for-the-biggest-junk-maturity-wall-it-s-ever-seen",
+    "source": "Bloomberg",
+    "published": "2026-12-23T17:10:02+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 78,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "La deuda para financiar la IA crecería 40% en 2027 y podría escalar a US$940.000 millones",
+    "summary": "Morgan Stanley estima que la deuda para financiar la IA crecerá cerca de 40% en 2027, hasta US$940.000 millones. El financiamiento respaldado por activos sería el 47% del total, frente a cerca de 40% en 2026. El principal motor serían las operaciones garantizadas con chips, con emisiones por US$350.000 millones.",
+    "link": "https://www.bloomberglinea.com/mercados/la-deuda-para-financiar-la-ia-creceria-40-en-2027-y-podria-escalar-a-us940000-millones/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-23T16:36:17+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 80,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Dólar supera nuevamente los 20 pesos ante disparo de inflación en primera quincena de diciembre",
+    "summary": "El dólar volvió a superar los 20 pesos. El movimiento siguió al disparo de la inflación en la primera quincena de diciembre.",
+    "link": "https://expansion.mx/economia/2026/12/23/dolar-supera-nuevamente-los-20-pesos-ante-disparo-de-inflacion-en-primera-quincena-de-diciembre",
+    "source": "Expansión",
+    "published": "2026-12-23T15:33:12+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 74,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "US New-Home Sales Drop to Lowest Level Since September 2022",
+    "summary": "Sales of new US homes fell more than expected in November, to the lowest level since September 2022. Persistently high mortgage rates deterred would-be buyers.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-23/us-new-home-sales-slump-to-slowest-pace-since-september-2022",
+    "source": "Bloomberg",
+    "published": "2026-12-23T15:03:27+00:00",
+    "category": "Mortgage / Housing Finance",
+    "relevance_score": 80,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Inflación en México, el ‘grinch’ de Navidad: Se dispara a 4.68% en diciembre por jitomate carísimo",
+    "summary": "La inflación anual en México repuntó a 4.68% en la primera quincena de diciembre, desde 3.8% en la segunda mitad de noviembre. Los precios subieron 1.02% quincenal, su mayor alza para ese periodo en al menos una década; el jitomate, con un aumento de 58.2%, explicó casi la mitad del incremento.",
+    "link": "https://www.elfinanciero.com.mx/economia/2026/12/23/inflacion-en-mexico-el-grinch-de-navidad-se-dispara-a-468-en-diciembre-por-jitomate-carisimo/",
+    "source": "El Financiero",
+    "published": "2026-12-23T14:57:59+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 87,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Investors 'Overcapitalizing' AI Sector, Says Richard Bernstein",
+    "summary": "Richard Bernstein, head of macro at Janus Henderson, calls the long-term investment story for AI \"quite poor\" because investors are overcapitalizing the sector. He expects disappointing longer-term returns and points to warning signs from the dot-com bubble.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-23/investors-overcapitalizing-ai-sector-says-bernstein-video",
+    "source": "Bloomberg",
+    "published": "2026-12-23T14:49:19+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 70,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Power On: Will Apple Roll Out Agentic Siri AI in 2027?",
+    "summary": "Bloomberg's Power On podcast asks whether Apple can roll out an AI agent before the end of 2027. Mark Gurman and Vlad Savov discuss the iOS 28 plans centered on agentic Siri, and what happens if Apple misses the goal.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-23/power-on-will-apple-roll-out-agentic-siri-ai-in-2027-video",
+    "source": "Bloomberg",
+    "published": "2026-12-23T14:38:27+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 66,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Taiwán duda del plan de México para declarar envíos de chips; podría no cumplir las normas de EU",
+    "summary": "Taiwán cuestionó un plan de México para cambiar cómo se declaran los envíos de chips de IA y componentes de servidores, pues podría incumplir las normas de origen de EU. La propuesta busca reducir el creciente superávit comercial mexicano. Las piezas se registrarían como importaciones estadounidenses desde Taiwán.",
+    "link": "https://www.elfinanciero.com.mx/mundo/2026/12/23/taiwan-duda-del-plan-de-mexico-para-declarar-envios-de-chips-podria-no-cumplir-las-normas-de-eu/",
+    "source": "El Financiero",
+    "published": "2026-12-23T13:39:52+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 64,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Washington cierra el año con la puerta entreabierta para México",
+    "summary": "El T-MEC no está en riesgo inmediato, pero la relación comercial con EU ya se negocia en aranceles, tecnología y seguridad, plantea esta columna. El USTR determinó que las prácticas de México por exceso de capacidad manufacturera son sancionables bajo la Sección 301. Aún no ha propuesto ninguna medida contra el país.",
+    "link": "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/23/washington-cierra-el-ano-con-la-puerta-entreabierta-para-mexico/",
+    "source": "El Financiero",
+    "published": "2026-12-23T13:14:57+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 68,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Tata Building Cyber Defense Platform as AI Threats Increase",
+    "summary": "Tata Group is developing a cybersecurity platform, its chairman said. The move recognizes the risks from escalating AI-enabled hacks globally.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-23/tata-building-cyber-defense-platform-as-ai-threats-increase",
+    "source": "Bloomberg",
+    "published": "2026-12-23T13:02:33+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 69,
+    "language": "en",
+    "light": true
+  },
+  {
     "title": "Carl Icahn’s Net Worth Collapse Has Distressed Debt Funds Circling",
     "summary": "Carl Icahn's net worth has collapsed and distressed-debt funds are circling. The 90-year-old corporate raider is being squeezed by creditors but is pushing back.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-23/carl-icahn-s-net-worth-collapse-has-distressed-debt-funds-circling",
@@ -11,6 +154,28 @@
     "light": true
   },
   {
+    "title": "Aseguradoras tendrán nuevas obligaciones para renovar pólizas y atender urgencias médicas",
+    "summary": "Una reforma a cinco leyes publicada en el DOF impone a las aseguradoras nuevas obligaciones de renovación, portabilidad, transparencia de costos y atención de urgencias en gastos médicos. Entra en vigor el 24 de diciembre y la CNSF tendrá 180 días para emitir disposiciones secundarias. También modifica las leyes de protección al consumidor y de defensa al usuario de servicios financieros.",
+    "link": "https://www.eleconomista.com.mx/sectorfinanciero/aseguradoras-tendran-nuevas-obligaciones-renovar-polizas-atender-urgencias-medicas-20261223-850467.html",
+    "source": "El Economista",
+    "published": "2026-12-23T12:57:59-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 82,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Alza de 10.5% al salario mínimo en 2027 impactará sólo 0.52% los costos totales de las empresas",
+    "summary": "El alza de 10.5% al salario mínimo general en 2027, a 348.12 pesos diarios, elevaría 0.52% los costos totales de las empresas, estima la Conasami. El ajuste equivale a 1.61% de la masa salarial, y 6.91 millones de trabajadores cotizan por debajo del nuevo mínimo.",
+    "link": "https://www.eleconomista.com.mx/empresas/alza-10-5-salario-minimo-2027-impactara-0-52-costos-totales-empresas-20261223-850460.html",
+    "source": "El Economista",
+    "published": "2026-12-23T12:28:03-06:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 67,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Mexico’s Inflation Soars More Than Expected, Testing Banxico",
     "summary": "Mexico's annual inflation accelerated much more than expected in early December. The reading is a potential red flag for Banxico policymakers, who have committed to holding interest rates steady for an extended period.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-23/mexico-s-inflation-soars-more-than-expected-in-test-for-banxico",
@@ -20,6 +185,28 @@
     "relevance_score": 93,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Vivienda en la Ciudad de México: características de los hogares en renta",
+    "summary": "El Congreso de la CDMX aprobó la Ley de Relaciones Inquilinarias, que limita los incrementos anuales de renta, incluso al cambiar de inquilino, y fija nuevas reglas para contratos y garantías. La renta mensual promedio de un departamento es de 17,263 pesos, según el diputado que defendió la ley. La oposición advierte incertidumbre jurídica y una menor oferta de vivienda en renta.",
+    "link": "https://www.eleconomista.com.mx/econohabitat/vivienda-ciudad-mexico-caracteristicas-hogares-renta-20261223-850459.html",
+    "source": "El Economista",
+    "published": "2026-12-23T12:08:19-06:00",
+    "category": "Mortgage / Housing Finance",
+    "relevance_score": 84,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Futuro del trabajo: La mitad de los mexicanos necesitará más capacitación",
+    "summary": "Según la encuesta El Futuro del Empleo del WEF y el IMCO, 66 de cada 100 trabajadores en México requerirán capacitación entre 2027 y 2032, y 53 la recibirán. El 68% de las empresas ve la IA como la tendencia que más transformará su organización. Prevén que cambie 42% de las habilidades centrales.",
+    "link": "https://www.eleconomista.com.mx/capital-humano/futuro-trabajo-mitad-mexicanos-necesitara-capacitacion-20261223-850458.html",
+    "source": "El Economista",
+    "published": "2026-12-23T12:04:21-06:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 81,
+    "language": "es",
+    "light": false
   },
   {
     "title": "México 2027: el reto de recuperar la capacidad de construir el futuro",
@@ -39,6 +226,17 @@
     "source": "Expansión",
     "published": "2026-12-23T11:55:22+00:00",
     "category": "Financial Services Mexico",
+    "relevance_score": 68,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "La fusión Viva y Volaris elevará su poder frente a aeropuertos y frenará a nuevos competidores",
+    "summary": "La fusión de Viva y Volaris elevará el poder de las aerolíneas frente a los aeropuertos. También frenará la entrada de nuevos competidores, según Expansión.",
+    "link": "https://expansion.mx/empresas/2026/12/23/fusion-viva-volaris-nuevas-aerolineas-grupos-aeroportuarios",
+    "source": "Expansión",
+    "published": "2026-12-23T11:55:21+00:00",
+    "category": "Capital Markets & M&A",
     "relevance_score": 68,
     "language": "es",
     "light": false
@@ -77,6 +275,17 @@
     "light": false
   },
   {
+    "title": "Cuenta regresiva a las 40 horas: registro electrónico pondrá a prueba productividad de empresas en 2027",
+    "summary": "Desde el 1 de mayo de 2027, las empresas en México con 251 trabajadores o más deberán operar el Registro Electrónico de la Jornada Laboral. La medida acompaña la reducción gradual de la semana laboral de 48 a 40 horas. Las medianas tendrán hasta enero de 2029 y las pequeñas hasta enero de 2030.",
+    "link": "https://www.eleconomista.com.mx/empresas/cuenta-regresiva-40-horas-registro-electronico-pondra-prueba-productividad-empresas-20261223-850453.html",
+    "source": "El Economista",
+    "published": "2026-12-23T11:13:01-06:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 74,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Wall Street publica sus pronósticos para 2027, ¿pero qué tanto ha acertado en el pasado? Esto dice un estudio",
     "summary": "Una investigación de Erika Mouynes encontró que 15 referentes de la industria financiera y del análisis de riesgo político obtuvieron apenas 10% de la puntuación posible al evaluar sus pronósticos anuales. El hallazgo llega mientras Wall Street publica sus apuestas para 2027.",
     "link": "https://www.bloomberglinea.com/mercados/wall-street-publica-sus-pronosticos-para-2027-pero-que-tanto-ha-acertado-en-el-pasado-esto-dice-un-estudio/",
@@ -108,6 +317,28 @@
     "relevance_score": 74,
     "language": "es",
     "light": false
+  },
+  {
+    "title": "Europe’s Top Warehouse Developer Panattoni Eyes Major Asia Push",
+    "summary": "Panattoni, Europe's leading industrial real estate developer, wants to accelerate its expansion in Asia, including through acquisitions. It aims to capitalize on the region's large consumption and manufacturing base.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-23/europe-s-top-warehouse-developer-panattoni-eyes-major-asia-push",
+    "source": "Bloomberg",
+    "published": "2026-12-23T08:47:41+00:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 64,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "AI Investment Cycle Has Longevity says JPMorgan's Clee",
+    "summary": "JPMorgan Asset Management's Jemma Clee discusses where the firm sees bond-market opportunities in the AI investment cycle. She favors infrastructure around the buildout, such as data centers and GPU financing structures, over clustering in hyperscaler names.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-23/ai-investment-cycle-has-longevity-says-jpmorgan-s-clee-video",
+    "source": "Bloomberg",
+    "published": "2026-12-23T08:22:55+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 65,
+    "language": "en",
+    "light": true
   },
   {
     "title": "¿Quieres ser jefe? 10 preguntas que debes hacerte antes de aceptar un ascenso",
@@ -5265,237 +5496,6 @@
     "published": "2026-12-14T18:44:54+00:00",
     "category": "AI & Agents",
     "relevance_score": 82,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Peso ‘resiente’ falta de reunión entre Sheinbaum y Trump en el G20: ¿En cuánto cotiza HOY?",
-    "summary": "El peso se deprecia 0.15% a 19.89 por dólar ante expectativas de una tasa más alta de la Fed y el riesgo de nuevos aranceles de EU. La falta de una reunión bilateral entre Sheinbaum y Trump en el G20 añade presión.",
-    "link": "https://www.elfinanciero.com.mx/mercados/2026/12/14/peso-dolar-precio-hoy-14-de-diciembre-de-2026/",
-    "source": "El Financiero",
-    "published": "2026-12-14T18:40:36+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 70,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Banxico cambia las transferencias: podrás recibir dinero con tu celular y hacer pagos con QR desde este 14 de diciembre",
-    "summary": "Banxico introdujo cambios a las transferencias a partir del 14 de diciembre: será posible recibir dinero usando el número de celular y pagar con códigos QR. Es una evolución relevante de la infraestructura de pagos digitales en México.",
-    "link": "https://expansion.mx/finanzas-personales/2026/12/14/banxico-cambia-transferencias-bancarias-asi-funcionaran",
-    "source": "Expansión",
-    "published": "2026-12-14T18:36:24+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 82,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Reforma de 40 horas, más salario y nuevas reglas laborales: lo que cambia para trabajadores a partir de enero 2027",
-    "summary": "Expansión detalla los cambios laborales que entran en vigor a partir de enero de 2027, incluida la reforma de la jornada de 40 horas y el aumento salarial. Las nuevas reglas implican ajustes para empleadores y trabajadores.",
-    "link": "https://expansion.mx/finanzas-personales/2026/12/14/aumento-salario-reduccion-laboral-cambios-trabajo-en-2027",
-    "source": "Expansión",
-    "published": "2026-12-14T18:20:45+00:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 68,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Falla en la nube de Microsoft provoca retrasos y cancelan 297 vuelos: ‘No se trata de un ciberataque’",
-    "summary": "Una interrupción global de Microsoft Azure obligó a IndiGo a cancelar unos 297 vuelos, cerca del 12% de su programación. Microsoft indicó que se trató de un problema de red y no de un ciberataque, un recordatorio del riesgo operativo de concentración en la nube.",
-    "link": "https://www.elfinanciero.com.mx/mundo/2026/12/14/falla-en-la-nube-de-microsoft-provoca-retrasos-y-cancelan-297-vuelos-no-se-trata-de-un-ciberataque/",
-    "source": "El Financiero",
-    "published": "2026-12-14T17:38:52+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "¿Por qué las stablecoins están revolucionando los pagos y el ahorro en América Latina?",
-    "summary": "Las stablecoins están encontrando su mayor utilidad en América Latina como vía de acceso a dólares. En Argentina y Venezuela ayudan a preservar ahorros, mientras que en México y Brasil ganan terreno en pagos y remesas.",
-    "link": "https://www.elfinanciero.com.mx/bloomberg-businessweek/2026/12/14/por-que-las-stablecoins-estan-revolucionando-los-pagos-y-el-ahorro-en-america-latina/",
-    "source": "El Financiero",
-    "published": "2026-12-14T17:15:46+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 74,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "KKR Warns of Tougher Markets in 2027",
-    "summary": "KKR's Henry McVey warns the easy-money era is giving way to tougher markets in 2027. He flags higher borrowing costs, stubborn inflation and a looming refinancing wave, while seeing AI opportunities beyond chips and data centers.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-14/kkr-warns-of-tougher-markets-in-2027-video",
-    "source": "Bloomberg",
-    "published": "2026-12-14T17:04:49+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 68,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Perplexity Valued at $35 Billion in New Funding Round, CEO Says",
-    "summary": "AI search startup Perplexity has raised a new funding round at a $35 billion valuation, according to CEO Aravind Srinivas.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-14/perplexity-valued-at-35-billion-in-new-funding-round-ceo-says",
-    "source": "Bloomberg",
-    "published": "2026-12-14T17:01:07+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "AI Agent Instinct Adds Text-to-Book Support for Booking, Expedia Hotels",
-    "summary": "Instinct, the startup behind a buzzy AI assistant, partnered with Booking Holdings and Expedia so users can book hotels without leaving the chat. The deal could give the free product a path to monetization.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-14/ai-agent-instinct-adds-text-to-book-support-for-booking-expedia-hotels",
-    "source": "Bloomberg",
-    "published": "2026-12-14T17:00:19+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI",
-    "summary": "Google announced a new Gemini AI agent designed to help users complete everyday tasks. It marks the company's most direct move yet into the agent race against Meta and OpenAI.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-14/google-launches-gemini-ai-agent-to-compete-with-meta-openai",
-    "source": "Bloomberg",
-    "published": "2026-12-14T17:00:00+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 85,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Burnham Courts Xi, AI Bosses in Delicate Bid for Safety Accord",
-    "summary": "UK Prime Minister Andy Burnham will meet Xi Jinping and US tech executives as Britain seeks a global AI safety agreement during its G20 presidency next year. The effort is described as a delicate diplomatic bid.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-14/burnham-courts-xi-ai-bosses-in-delicate-bid-for-safety-accord",
-    "source": "Bloomberg",
-    "published": "2026-12-14T17:00:00+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 75,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "INCA, de Carlos Slim, debuta con caída en la BMV",
-    "summary": "INCA, empresa de Carlos Slim, debutó con caída en la Bolsa Mexicana de Valores. Es una de las pocas nuevas emisoras en el mercado accionario mexicano.",
-    "link": "https://expansion.mx/economia/2026/12/14/nueva-empresa-carlos-slim-debuta-pie-izquierdo-inca-bmv",
-    "source": "Expansión",
-    "published": "2026-12-14T16:38:31+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "De los chips a la energía: el nuevo desafío que podría frenar el crecimiento de la IA",
-    "summary": "Un informe de Deutsche Bank advierte que la construcción de centros de datos y el suministro eléctrico podrían limitar el crecimiento de la IA más que la disponibilidad de chips. Señala un posible desajuste entre la llegada de nuevos chips y la infraestructura disponible.",
-    "link": "https://www.bloomberglinea.com/tecnologia/de-los-chips-a-la-energia-el-nuevo-desafio-que-podria-frenar-el-crecimiento-de-la-ia/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-14T16:03:02+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Bank of America revela sus apuestas para 2027: los países y acciones que prefiere en América Latina",
-    "summary": "Bank of America elevó su recomendación para acciones mexicanas, redujo la de Brasil y retiró a Argentina de su cartera bursátil latinoamericana. Para 2027 recomienda comprar acciones de entidades financieras en Brasil, México, Colombia, Chile y Perú.",
-    "link": "https://www.bloomberglinea.com/mercados/bank-of-america-revela-sus-apuestas-para-2027-los-paises-y-acciones-que-prefiere-en-america-latina/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-14T15:47:12+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 74,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Rappi habría contratado a Morgan Stanley para vender su negocio en América Latina",
-    "summary": "Rappi habría contratado a Morgan Stanley para buscar un comprador para todo su negocio de domicilios en América Latina, incluido Brasil, ante la falta de condiciones para salir a bolsa. La creciente competencia regional y la dificultad de replicar su liderazgo en Colombia han aumentado la presión, según Valor Econômico.",
-    "link": "https://www.bloomberglinea.com/latinoamerica/colombia/rappi-habria-contratado-a-morgan-stanley-para-vender-su-negocio-de-domicilios-en-america-latina/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-14T14:40:01+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 75,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "ClickHouse Lands $500 Million, Eyes 2028 IPO",
-    "summary": "Database startup ClickHouse raised $500 million, lifting its valuation to $25.5 billion, and is eyeing a 2028 IPO.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-14/clickhouse-lands-500-million-eyes-2028-ipo",
-    "source": "Bloomberg",
-    "published": "2026-12-14T14:00:17+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Incertidumbre por el T-MEC frena la inversión privada en México: OCDE",
-    "summary": "La OCDE advierte que la incertidumbre por la revisión del T-MEC seguirá frenando la inversión privada en México y moderando el crecimiento. Esto pese a la resiliencia mostrada por las exportaciones.",
-    "link": "https://www.eleconomista.com.mx/economia/incertidumbre-t-mec-frena-inversion-privada-mexico-ocde-20261214-848892.html",
-    "source": "El Economista",
-    "published": "2026-12-14T12:31:38-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Calificación con advertencia",
-    "summary": "S&P ratificó la calificación soberana de México en BBB (moneda extranjera) y BBB+ (local), pero mantuvo la perspectiva negativa. El autor explica que esto implica riesgo de recorte en los próximos meses y plantea cómo convertirlo en una oportunidad de disciplina fiscal.",
-    "link": "https://www.elfinanciero.com.mx/opinion/david-colmenares-paramo/2026/12/14/calificacion-con-advertencia/",
-    "source": "El Financiero",
-    "published": "2026-12-14T12:19:27+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 75,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Goldman Sachs’ AI Push Threatens Entry-Level Jobs on Wall Street",
-    "summary": "Goldman Sachs is considering cutting junior investment-banker recruitment by 10% as its AI push reshapes entry-level work on Wall Street.",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-12-14/goldman-sachs-ai-push-threatens-entry-level-jobs-on-wall-street",
-    "source": "Bloomberg",
-    "published": "2026-12-14T11:28:01+00:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 82,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Banca digital: ¿y si pierdes o te roban el celular?",
-    "summary": "Desde este lunes entran en vigor los cambios de Banxico a CoDi y Dimo para impulsar los pagos digitales y reducir el uso de efectivo, junto con ajustes de la nueva Ley de Economía Digital. La columna advierte que la banca sigue rezagada en atención al cliente, por ejemplo ante la pérdida o robo del celular.",
-    "link": "https://www.elfinanciero.com.mx/opinion/jeanette-leyva/2026/12/14/banca-digital-y-si-pierdes-o-te-roban-el-celular/",
-    "source": "El Financiero",
-    "published": "2026-12-14T11:17:32+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 85,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Default Rate for Private Credit’s Small Borrowers Is Spiking Up",
-    "summary": "Private credit's smallest borrowers are defaulting faster than larger peers, and the leniency that kept many of them alive is running out.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-14/default-rate-for-private-credit-s-small-borrowers-is-spiking-up",
-    "source": "Bloomberg",
-    "published": "2026-12-14T11:17:25+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 74,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "The Big Problem With the US Housing Market",
-    "summary": "With mortgage rates above 7%, the \"marry the house, date the rate\" strategy has failed many US buyers. Bloomberg explains why the US housing market is stuck and who is being squeezed.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-14/the-big-problem-with-the-us-housing-market-video",
-    "source": "Bloomberg",
-    "published": "2026-12-14T11:01:03+00:00",
-    "category": "Mortgage / Housing Finance",
-    "relevance_score": 66,
     "language": "en",
     "light": true
   }
