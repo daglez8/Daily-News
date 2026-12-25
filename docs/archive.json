@@ -1,5 +1,71 @@
 [
   {
+    "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
+    "summary": "China's central bank flagged risks in the bond market and said it would closely monitor irrational trading by major investors. The warning signals growing unease after a rally pushed yields to a record low.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
+    "source": "Bloomberg",
+    "published": "2026-12-25T11:06:16+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
+    "summary": "Amazon is opening its store to AI shopping assistants despite the threat to its ad revenue. It is partnering with AI agent Instinct to recommend Amazon products, and is discussing tie-ins with Meta and OpenAI.",
+    "link": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-25T11:00:08+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 86,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Inflación, tasas de interés y dólar: las apuestas del mercado en Colombia para 2027 y 2028",
+    "summary": "Los analistas encuestados por el Banco de la República proyectan para Colombia una inflación de 5,34% y una tasa de política monetaria de 11,05% al cierre de 2027, con un dólar en torno a COP$3.528. Para 2028 anticipan menores presiones inflacionarias, tasas más bajas y un dólar por encima de COP$3.600.",
+    "link": "https://www.bloomberglinea.com/latinoamerica/colombia/inflacion-tasas-de-interes-y-dolar-las-apuestas-del-mercado-en-colombia-para-2027-y-2028/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-25T11:00:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Puebla recibirá más de 496 millones de dólares de inversiones en el 2027",
+    "summary": "Puebla espera inversiones por 496.3 millones de dólares en 2027, correspondientes a seis proyectos privados, sobre todo en los sectores automotriz, autopartes, textil y agroindustrial. El gobierno estatal prevé un año de consolidación industrial, con la ocupación de 220 hectáreas disponibles.",
+    "link": "https://www.eleconomista.com.mx/estados/puebla-recibira-496-millones-dolares-inversiones-20261225-850544.html",
+    "source": "El Economista",
+    "published": "2026-12-25T07:00:00-06:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 65,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "China amenaza con represalias si EU promulga la ley de control de exportaciones",
+    "summary": "China advirtió que tomará \"contramedidas contundentes\" si Estados Unidos promulga el proyecto de ley de control de exportaciones, que endurece su acceso a chips avanzados de IA. Según su Ministerio de Comercio, la medida causaría enormes perturbaciones en las cadenas de suministro internacionales.",
+    "link": "https://www.eleconomista.com.mx/internacionales/china-amenaza-represalias-eu-promulga-ley-control-exportaciones-20261225-850700.html",
+    "source": "El Economista",
+    "published": "2026-12-25T06:46:23-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 66,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Presunto ciberataque con IA en Corea del Sur expone datos de 860,000 viajeros",
+    "summary": "La agencia de aduanas de Corea del Sur informó que un presunto ciberataque realizado con IA vulneró su sistema de declaraciones en línea y expuso datos personales de unas 860,000 personas. El caso ocurre en medio de una ola de ataques contra bancos, otras empresas financieras y entidades públicas del país; el alcance exacto sigue bajo investigación.",
+    "link": "https://www.eleconomista.com.mx/tecnologia/presunto-ciberataque-ia-corea-sur-expone-datos-860-000-viajeros-20261225-850696.html",
+    "source": "El Economista",
+    "published": "2026-12-25T06:32:22-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 80,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Suite spot: how 5-star hotels are bucking luxury downturn",
     "summary": "Prices at the world's most opulent hotel destinations are soaring. Five-star hotels are bucking a luxury downturn in which high-end fashion labels struggle with weaker demand.",
     "link": "https://www.ft.com/content/3dbeb85c-6d1f-43d0-bca5-5f2704f2e2ab?syn-25a6b1a6=1",
@@ -31,6 +97,17 @@
     "relevance_score": 80,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Pemex busca asociación con empresa privada para construir biorrefinería en México",
+    "summary": "Pemex busca un socio privado para construir en el sureste de México una biorrefinería de combustible de aviación limpio, mediante una asociación público-privada que podría concretarse hacia 2027. El subsecretario Jorge Islas reconoce que es complicado hallar un socio que se adapte a los esquemas financieros de la petrolera.",
+    "link": "https://www.bloomberglinea.com/latinoamerica/mexico/pemex-busca-asociacion-con-empresa-privada-para-construir-biorrefineria-en-mexico/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-24T23:00:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
   },
   {
     "title": "Inflación en México es moderada, dice Hacienda; acuerda con supermercados vender jitomate a precio de productor",
@@ -207,6 +284,17 @@
     "relevance_score": 62,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "IBSP II House / Ignacio Rojas Hirigoyen Arquitectos + Leonardo Guzmán Valencia",
+    "summary": "IBSP II is a residence in Matanzas facing the Pacific Ocean, built on a slope of nearly 45° exposed to coastal wind, salinity and sun. Its form responds to those conditions through a system that standardizes certain construction methods without predetermining the architectural result.",
+    "link": "https://www.archdaily.com/1190869/ibsp-ii-house-ignacio-rojas-hirigoyen-arquitectos-plus-leonardo-guzman-valencia",
+    "source": "ArchDaily",
+    "published": "2026-12-24T15:00:00+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 62,
+    "language": "en",
+    "light": false
   },
   {
     "title": "Ares Fund to Acquire Clean Energy Backer XPLR for $1 Billion",
@@ -396,6 +484,17 @@
     "light": false
   },
   {
+    "title": "De Latam a Itaú: 24 acciones para regalar en Navidad y apostar por América Latina en 2027",
+    "summary": "Bloomberg Línea consultó a especialistas de Citi, Renta 4, Ve por Más, Balanz y XTB sobre las acciones que pondrían bajo el árbol de Navidad con miras a 2027. Entre las elegidas figuran Microsoft, LATAM Airlines y Falabella.",
+    "link": "https://www.bloomberglinea.com/mercados/de-latam-a-itau-24-acciones-para-regalar-en-navidad-y-apostar-por-america-latina-en-2027/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-24T08:00:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 63,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "La trampa de las buenas intenciones en la ley de rentas justas",
     "summary": "La Ley de Rentas Justas de la CDMX se publicó el 21 de diciembre y entrará en vigor el 19 de junio de 2027. El tope de renta queda ligado al inmueble y no sólo a la renovación con el inquilino actual, sin distinguir entre segmentos. El autor advierte que el diseño puede dañar la vivienda que busca proteger.",
     "link": "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/23/la-trampa-de-las-buenas-intenciones-en-la-ley-de-rentas-justas/",
@@ -539,6 +638,17 @@
     "light": true
   },
   {
+    "title": "Prevén que fusión favorezca al AIFA",
+    "summary": "La Comisión Antimonopolio fijó condiciones a la fusión de Volaris y Viva, como la apertura de nuevas rutas. Esas condiciones podrían beneficiar al AIFA.",
+    "link": "https://www.reforma.com/preven-que-fusion-favorezca-al-aifa/ar3338293",
+    "source": "Reforma",
+    "published": "2026-12-24T05:01:35-06:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 72,
+    "language": "es",
+    "light": true
+  },
+  {
     "title": "Toca deuda pública récord en 30 años",
     "summary": "La deuda bruta del sector público de México alcanzó casi 54% del PIB, un récord en 30 años. Hace tres décadas representaba 35.1%.",
     "link": "https://www.reforma.com/toca-deuda-publica-record-en-30-anos/ar3338290",
@@ -667,6 +777,17 @@
     "published": "2026-12-23T21:03:32+00:00",
     "category": "Capital Markets & M&A",
     "relevance_score": 74,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Wall Street sube y recupera terreno antes de Navidad con el impulso de las tecnológicas",
+    "summary": "Wall Street subió el miércoles impulsado por Nvidia y otras tecnológicas: el S&P 500 avanzó 0,82% y el Nasdaq 1,14%. El mayor gasto de los consumidores y la moderación mensual de la inflación subyacente apoyaron el alza, aunque el mercado mantiene sus apuestas por nuevas subidas de tasas de la Fed.",
+    "link": "https://www.bloomberglinea.com/mercados/wall-street-opera-mixto-mientras-inversionistas-evaluan-datos-de-inflacion-y-restricciones-a-chips/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-23T21:02:50+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 64,
     "language": "es",
     "light": false
   },
@@ -5375,127 +5496,6 @@
     "published": "2026-12-15T23:54:36-06:00",
     "category": "Financial Services Mexico",
     "relevance_score": 68,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "El peso se debilita a 19.91 por dólar y el Dow Jones borra sus ganancias de 2026",
-    "summary": "El peso mexicano se debilitó a 19.91 por dólar, mientras el Dow Jones borró sus ganancias de 2026. La jornada refleja mayor aversión al riesgo en los mercados.",
-    "link": "https://expansion.mx/mercados/2026/12/15/peso-debilita-19-91-dolar-dow-jones-borra-sus-ganancias-2026",
-    "source": "Expansión",
-    "published": "2026-12-15T23:51:55+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Menores rendimientos moderarán flujos de capital hacia México: IIF",
-    "summary": "El IIF anticipa que la reducción del diferencial de tasas entre México y EE.UU. restará atractivo a los instrumentos mexicanos y moderará la entrada de capitales en 2027. El entorno se complica por la incertidumbre comercial y los desafíos fiscales.",
-    "link": "https://www.eleconomista.com.mx/sectorfinanciero/menores-rendimientos-moderaran-flujos-capital-mexico-iif-20261215-849226.html",
-    "source": "El Economista",
-    "published": "2026-12-15T23:32:24-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 76,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Costo de mano de obra formal aumentará hasta 25% en el 2027: IMCP",
-    "summary": "El IMCP estima que el costo de la mano de obra formal aumentará hasta 25% en 2027. El alza combina el incremento de 10.5% al salario mínimo con reformas como la reducción de jornada y vacaciones dignas.",
-    "link": "https://www.eleconomista.com.mx/economia/costo-mano-obra-formal-aumentara-25-2027-imcp-20261215-849225.html",
-    "source": "El Economista",
-    "published": "2026-12-15T23:28:11-06:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "La gobernanza pesa más que el ruido externo",
-    "summary": "La encuesta de Banxico entre 41 grupos de análisis concluye que el principal freno de la economía mexicana sigue siendo interno: la gobernanza. El diagnóstico pesa más que el ruido externo en la perspectiva para 2027.",
-    "link": "https://www.eleconomista.com.mx/opinion/gobernanza-pesa-ruido-externo-20261215-849224.html",
-    "source": "El Economista",
-    "published": "2026-12-15T23:26:03-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 68,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Ley de Economía Digital marcará tendencias de pagos en México durante el 2027",
-    "summary": "La Ley de Economía Digital para Pagos Digitales y Electrónicos, publicada el 4 de noviembre de 2026, marcará las tendencias de pagos en México en 2027. Contempla avanzar hacia el cobro exclusivamente digital en casetas y gasolineras, según empresas agregadoras de pagos.",
-    "link": "https://www.eleconomista.com.mx/sectorfinanciero/ley-economia-digital-marcara-tendencias-pagos-mexico-20261215-849223.html",
-    "source": "El Economista",
-    "published": "2026-12-15T23:24:32-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 80,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Retiros por desempleo en Afores crecen 26% entre enero y noviembre, informó Consar",
-    "summary": "Los retiros por desempleo en las Afores crecieron 26% entre enero y noviembre, según la Consar. El dato apunta a presión financiera en los hogares mexicanos.",
-    "link": "https://expansion.mx/economia/2026/12/15/retiros-por-desempleo-en-afores-crecen-26-entre-enero-y-noviembre-informo-consar",
-    "source": "Expansión",
-    "published": "2026-12-15T22:52:22+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Woolworths to Be Offline Until 2027 After Crippling Hack",
-    "summary": "Woolworths Group said its online shopping will stay offline until 2027 after this month's cyberattacks. The outage underscores the crippling operational damage from the hack.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/fresh-hacks-hit-australia-as-woolworths-crisis-enters-week-two",
-    "source": "Bloomberg",
-    "published": "2026-12-15T22:43:57+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Allstate Hit by Suspected AI-Driven Cyberattacks Last Month",
-    "summary": "Allstate was hit by suspected AI-driven cyberattacks last month. It is the latest in a spate of breaches that have sparked turmoil at US insurers.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/allstate-hit-by-suspected-ai-driven-cyberattacks-last-month",
-    "source": "Bloomberg",
-    "published": "2026-12-15T22:33:36+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 80,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "ChatGPT ahora puede controlar tu computadora con solo escuchar tu voz",
-    "summary": "OpenAI añadió a ChatGPT la capacidad de controlar la computadora mediante comandos de voz. La función acerca a los asistentes de IA a operar como agentes sobre el escritorio del usuario.",
-    "link": "https://expansion.mx/tecnologia/2026/12/15/chatgpt-skydive-controlar-computadora-voz",
-    "source": "Expansión",
-    "published": "2026-12-15T22:11:56+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 72,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Flō Networks aumenta 700 mdp a su oferta por Axtel a dos días del vencimiento de la OPA de Tomás Milmo",
-    "summary": "Flō Networks elevó en 700 millones de pesos su oferta por Axtel, a dos días del vencimiento de la OPA lanzada por Tomás Milmo. La puja intensifica la disputa por el control de la empresa regiomontana de telecomunicaciones.",
-    "link": "https://expansion.mx/empresas/2026/12/15/flo-networks-aumenta-oferta-axtel-tomas-milmo",
-    "source": "Expansión",
-    "published": "2026-12-15T21:39:32+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 72,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "¿Dónde cuesta menos financiar un auto nuevo? Comparamos tasas de interés de HSBC, BBVA, Banorte y más: del 13.99% al 35%",
-    "summary": "Expansión compara las tasas de interés para financiar un auto nuevo en bancos como HSBC, BBVA y Banorte. Las tasas van del 13.99% al 35%, mostrando la amplia dispersión en el crédito al consumo.",
-    "link": "https://expansion.mx/finanzas-personales/2026/12/15/credito-automotriz-mexico-tasas-de-interes-condusef",
-    "source": "Expansión",
-    "published": "2026-12-15T20:55:37+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 70,
     "language": "es",
     "light": false
   }
