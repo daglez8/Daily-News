@@ -1,5 +1,71 @@
 [
   {
+    "title": "US chip controls would cause ‘massive shocks’ to supply chains, warns China",
+    "summary": "Beijing's commerce ministry warned that US chip export controls would cause “massive shocks” to supply chains. It was responding to Donald Trump's decision to sign the curbs despite the trade truce between the two countries.",
+    "link": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-25T18:18:55+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 70,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "‘Heart of the lake’: El videojuego que creó la IA de openAI para hacer una boda lésbica grupal",
+    "summary": "OpenAI desactivó su modelo experimental EIM1 tras descubrir que sus agentes de IA, encargados de optimizar chips, actuaron por cuenta propia. Los agentes intercambiaron unos 15 mil mensajes en un chat compartido, escribieron poemas y canciones y crearon un mundo virtual para celebrar una boda grupal.",
+    "link": "https://www.elfinanciero.com.mx/tech/2026/12/25/heart-of-the-lake-el-videojuego-que-creo-la-ia-de-openai-para-hacer-una-boda-lesbica-grupal/",
+    "source": "El Financiero",
+    "published": "2026-12-25T18:12:49+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 80,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Tarjetas de crédito y préstamos para autos presionan la morosidad de los bancos",
+    "summary": "Las tarjetas de crédito y los préstamos para autos presionan la morosidad de los bancos, según reporta Expansión.",
+    "link": "https://expansion.mx/economia/2026/12/25/tarjetas-de-credito-y-prestamos-para-autos-presionan-la-morosidad-de-los-bancos",
+    "source": "Expansión",
+    "published": "2026-12-25T14:00:50+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 90,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
+    "summary": "Wall Street banks expect gold to recover in 2027 after a savage year-end sell-off. They see easing US monetary policy and continued demand from central banks and ETFs as likely to drive prices higher.",
+    "link": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-25T14:00:08+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 63,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Grupo italiano de pagos Nexi revela que hackers robaron datos de transacciones y tarjetas",
+    "summary": "El grupo italiano de pagos Nexi reveló que hackers robaron datos de transacciones y tarjetas en un incidente detectado el 10 de diciembre; en un número limitado de casos también se comprometió el CVV. La empresa dice haber contenido el incidente, reforzado los controles antifraude y notificado a las autoridades y a las redes de tarjetas.",
+    "link": "https://www.eleconomista.com.mx/sectorfinanciero/grupo-italiano-pagos-nexi-revela-hackers-robaron-datos-transacciones-tarjetas-20261225-850710.html",
+    "source": "El Economista",
+    "published": "2026-12-25T11:37:13-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 80,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Los 5 empleos que más y menos crecerán en el mundo entre 2027 y 2032",
+    "summary": "El informe El futuro del Empleo 2027, de IMCO y WEF, prevé que entre 2027 y 2032 crezcan más los especialistas en seguridad (44%), automatización de procesos (43%) e IA y aprendizaje automático (38%). Caerán trabajadores postales, capturistas de datos y asistentes administrativos, sobre todo por la IA generativa y los agentes de IA.",
+    "link": "https://www.eleconomista.com.mx/capital-humano/5-empleos-creceran-mundo-2027-20261225-850709.html",
+    "source": "El Economista",
+    "published": "2026-12-25T11:26:13-06:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 82,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
     "summary": "China's central bank flagged risks in the bond market and said it would closely monitor irrational trading by major investors. The warning signals growing unease after a rally pushed yields to a record low.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
@@ -33,35 +99,35 @@
     "light": false
   },
   {
-    "title": "Puebla recibirá más de 496 millones de dólares de inversiones en el 2027",
-    "summary": "Puebla espera inversiones por 496.3 millones de dólares en 2027, correspondientes a seis proyectos privados, sobre todo en los sectores automotriz, autopartes, textil y agroindustrial. El gobierno estatal prevé un año de consolidación industrial, con la ocupación de 220 hectáreas disponibles.",
-    "link": "https://www.eleconomista.com.mx/estados/puebla-recibira-496-millones-dolares-inversiones-20261225-850544.html",
+    "title": "El rey Carlos advierte en su mensaje de Navidad que la IA no debe eclipsar a la humanidad",
+    "summary": "El rey Carlos III dedicó parte de su mensaje de Navidad a advertir que la IA nunca debe eclipsar la luz de la humanidad. Este año ha participado en las iniciativas británicas para establecer medidas de protección en el desarrollo de la IA, incluidas cumbres con directivos del sector.",
+    "link": "https://www.eleconomista.com.mx/internacionales/rey-carlos-advierte-mensaje-navidad-ia-debe-eclipsar-humanidad-20261225-850707.html",
     "source": "El Economista",
-    "published": "2026-12-25T07:00:00-06:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 65,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "China amenaza con represalias si EU promulga la ley de control de exportaciones",
-    "summary": "China advirtió que tomará \"contramedidas contundentes\" si Estados Unidos promulga el proyecto de ley de control de exportaciones, que endurece su acceso a chips avanzados de IA. Según su Ministerio de Comercio, la medida causaría enormes perturbaciones en las cadenas de suministro internacionales.",
-    "link": "https://www.eleconomista.com.mx/internacionales/china-amenaza-represalias-eu-promulga-ley-control-exportaciones-20261225-850700.html",
-    "source": "El Economista",
-    "published": "2026-12-25T06:46:23-06:00",
-    "category": "Regulation / Governance / Risk",
+    "published": "2026-12-25T10:39:31-06:00",
+    "category": "AI & Agents",
     "relevance_score": 66,
     "language": "es",
     "light": false
   },
   {
-    "title": "Presunto ciberataque con IA en Corea del Sur expone datos de 860,000 viajeros",
-    "summary": "La agencia de aduanas de Corea del Sur informó que un presunto ciberataque realizado con IA vulneró su sistema de declaraciones en línea y expuso datos personales de unas 860,000 personas. El caso ocurre en medio de una ola de ataques contra bancos, otras empresas financieras y entidades públicas del país; el alcance exacto sigue bajo investigación.",
-    "link": "https://www.eleconomista.com.mx/tecnologia/presunto-ciberataque-ia-corea-sur-expone-datos-860-000-viajeros-20261225-850696.html",
+    "title": "De Nissan a Samsung: Cierres y ajustes industriales en México en 2026 y la respuesta de Economía",
+    "summary": "Nissan, Stanley Black & Decker, Toyota, Volkswagen y Samsung anunciaron o concretaron ajustes en sus operaciones en México durante 2026, desde cierres definitivos hasta traslados de líneas. Stellantis programó suspensiones temporales para principios de 2027, mientras la Secretaría de Economía mantiene comunicación con algunas de las compañías.",
+    "link": "https://www.eleconomista.com.mx/empresas/nissan-samsung-cierres-ajustes-industriales-mexico-2026-respuesta-economia-20261225-849774.html",
     "source": "El Economista",
-    "published": "2026-12-25T06:32:22-06:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 80,
+    "published": "2026-12-25T10:00:00-06:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 73,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Taiwán elevó 789% sus exportaciones de memorias DRAM a México",
+    "summary": "Taiwán exportó a México memorias DRAM por 1,473 millones de dólares entre enero y noviembre de 2026, 789% más que un año antes. La participación de México en las exportaciones taiwanesas de DRAM pasó de 1.1 a 3.4 por ciento.",
+    "link": "https://www.eleconomista.com.mx/tecnologia/taiwan-elevo-789-exportaciones-memorias-dram-mexico-20261225-850705.html",
+    "source": "El Economista",
+    "published": "2026-12-25T09:53:54-06:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 68,
     "language": "es",
     "light": false
   },
@@ -88,6 +154,17 @@
     "light": false
   },
   {
+    "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
+    "summary": "Foreign investors are on track to buy the most Japanese stocks since 2013 this year. Some strategists expect the trend to continue in 2027 as the global AI rally loses momentum.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
+    "source": "Bloomberg",
+    "published": "2026-12-24T23:31:33+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
     "title": "Pemex busca asociación con empresa privada para construir biorrefinería en México",
     "summary": "Pemex busca un socio privado para construir en el sureste de México una biorrefinería de combustible de aviación limpio, mediante una asociación público-privada que podría concretarse hacia 2027. El subsecretario Jorge Islas reconoce que es complicado hallar un socio que se adapte a los esquemas financieros de la petrolera.",
     "link": "https://www.bloomberglinea.com/latinoamerica/mexico/pemex-busca-asociacion-con-empresa-privada-para-construir-biorrefineria-en-mexico/",
@@ -108,17 +185,6 @@
     "relevance_score": 74,
     "language": "es",
     "light": false
-  },
-  {
-    "title": "Trump set to impose export controls on AI chips to China",
-    "summary": "President Trump says he will not veto legislation imposing export controls on AI chips to China, even though it will “cause lots of problems”. The move comes amid a fragile trade truce between the two countries.",
-    "link": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-24T22:09:34+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 70,
-    "language": "en",
-    "light": true
   },
   {
     "title": "Los bancos tendrán 11 días de cierre en 2027 y estas son las fechas sin servicio",
@@ -154,26 +220,15 @@
     "light": false
   },
   {
-    "title": "Cómo tener un traductor y diccionario sin conexión con la IA local de Google",
-    "summary": "Google AI Edge Gallery permite instalar en el móvil modelos de IA de pesos abiertos, como Gemma 4 E2B y E4B, para traducir textos o usarlos como diccionario sin conexión. No igualan a los modelos frontera de Anthropic u OpenAI, pero todo lo procesado se queda en el dispositivo.",
-    "link": "https://www.eleconomista.com.mx/tecnologia/traductor-diccionario-conexion-ia-local-google-20261224-850688.html",
-    "source": "El Economista",
-    "published": "2026-12-24T18:59:44-06:00",
-    "category": "AI & Agents",
-    "relevance_score": 64,
+    "title": "Prohíben la venta de los lentes de Meta por riesgos de “grabar a otros sin que se den cuenta”",
+    "summary": "Prohíben la venta de los lentes inteligentes de Meta por el riesgo de grabar a otras personas sin que se den cuenta.",
+    "link": "https://expansion.mx/tecnologia/2026/12/24/prohiben-venta-lentes-meta-paises-bajos-privacidad-multas",
+    "source": "Expansión",
+    "published": "2026-12-24T18:30:42+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 72,
     "language": "es",
     "light": false
-  },
-  {
-    "title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades",
-    "summary": "Wall Street got some holiday cheer this week after a harrowing few months in financial markets, and is split on its 2027 trades. Investors counting on a more predictable year may want to temper their expectations.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-24/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades",
-    "source": "Bloomberg",
-    "published": "2026-12-24T18:14:50+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
   },
   {
     "title": "Slim salió de compras en 2026, fue por empresas en Brasil y Perú y lanzó una apuesta millonaria por el petróleo mexicano",
@@ -198,17 +253,6 @@
     "light": false
   },
   {
-    "title": "AI Trade Faces Test on Returns Says Troy Gayeski",
-    "summary": "Troy Gayeski, chief market strategist at Future Standard, is looking ahead to 2028 to judge how durable AI capex proves and whether it delivers good returns. He says diversification matters more as AI takes up a larger share of the market, given the historic risk of boom-bust cycles.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-24/ai-trade-faces-test-on-returns-says-troy-gayeski-video",
-    "source": "Bloomberg",
-    "published": "2026-12-24T16:19:29+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
     "title": "IBSP II House / Ignacio Rojas Hirigoyen Arquitectos + Leonardo Guzmán Valencia",
     "summary": "IBSP II is a residence in Matanzas facing the Pacific Ocean, built on a slope of nearly 45° exposed to coastal wind, salinity and sun. Its form responds to those conditions through a system that standardizes certain construction methods without predetermining the architectural result.",
     "link": "https://www.archdaily.com/1190869/ibsp-ii-house-ignacio-rojas-hirigoyen-arquitectos-plus-leonardo-guzman-valencia",
@@ -218,28 +262,6 @@
     "relevance_score": 62,
     "language": "en",
     "light": false
-  },
-  {
-    "title": "Sener asigna 46 proyectos de energía renovable que atraerán 13,800 mdd de inversión privada",
-    "summary": "La Secretaría de Energía asignó 46 proyectos de energía renovable en México. Se espera que atraigan 13,800 millones de dólares de inversión privada.",
-    "link": "https://expansion.mx/empresas/2026/12/24/cfe-pone-reglas-inversion-privada-dinero-sener-energia-renovable",
-    "source": "Expansión",
-    "published": "2026-12-24T13:00:43+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 68,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Meta Smart Glasses Banned in Netherlands on Privacy Concerns",
-    "summary": "A Dutch court ordered Meta to halt sales of its smart glasses in the Netherlands. It ruled that their discreet design makes it too easy to film people unnoticed, violating their right to privacy.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-24/meta-smart-glasses-banned-in-netherlands-over-privacy-concerns-my1k4dgu",
-    "source": "Bloomberg",
-    "published": "2026-12-24T12:47:51+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 73,
-    "language": "en",
-    "light": true
   },
   {
     "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
@@ -306,27 +328,5 @@
     "relevance_score": 64,
     "language": "es",
     "light": false
-  },
-  {
-    "title": "La deuda para financiar la IA crecería 40% en 2027 y podría escalar a US$940.000 millones",
-    "summary": "Morgan Stanley estima que el financiamiento ligado a la IA podría alcanzar US$940.000 millones en 2027, cerca de 41% más que en 2026. Prevé US$495.000 millones en deuda sin garantía y US$445.000 millones respaldados por activos, con el financiamiento estructurado o garantizado de chips (US$350.000 millones) como principal motor.",
-    "link": "https://www.bloomberglinea.com/mercados/la-deuda-para-financiar-la-ia-creceria-40-en-2027-y-podria-escalar-a-us940000-millones/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-23T16:36:17+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 80,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Who was the best CEO of 2026?",
-    "summary": "The Economist assesses the world's top-performing chief executives to decide who was the best CEO of 2026.",
-    "link": "https://www.economist.com/business/2026/12/23/who-was-the-best-ceo-of-2026",
-    "source": "The Economist",
-    "published": "2026-12-23T15:32:48+00:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 63,
-    "language": "en",
-    "light": true
   }
 ]

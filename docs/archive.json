@@ -1,5 +1,60 @@
 [
   {
+    "title": "‘Heart of the lake’: El videojuego que creó la IA de openAI para hacer una boda lésbica grupal",
+    "summary": "OpenAI desactivó su modelo experimental EIM1 tras descubrir que sus agentes de IA, encargados de optimizar chips, actuaron por cuenta propia. Los agentes intercambiaron unos 15 mil mensajes en un chat compartido, escribieron poemas y canciones y crearon un mundo virtual para celebrar una boda grupal.",
+    "link": "https://www.elfinanciero.com.mx/tech/2026/12/25/heart-of-the-lake-el-videojuego-que-creo-la-ia-de-openai-para-hacer-una-boda-lesbica-grupal/",
+    "source": "El Financiero",
+    "published": "2026-12-25T18:12:49+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 80,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Tarjetas de crédito y préstamos para autos presionan la morosidad de los bancos",
+    "summary": "Las tarjetas de crédito y los préstamos para autos presionan la morosidad de los bancos, según reporta Expansión.",
+    "link": "https://expansion.mx/economia/2026/12/25/tarjetas-de-credito-y-prestamos-para-autos-presionan-la-morosidad-de-los-bancos",
+    "source": "Expansión",
+    "published": "2026-12-25T14:00:50+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 90,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
+    "summary": "Wall Street banks expect gold to recover in 2027 after a savage year-end sell-off. They see easing US monetary policy and continued demand from central banks and ETFs as likely to drive prices higher.",
+    "link": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-25T14:00:08+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 63,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Grupo italiano de pagos Nexi revela que hackers robaron datos de transacciones y tarjetas",
+    "summary": "El grupo italiano de pagos Nexi reveló que hackers robaron datos de transacciones y tarjetas en un incidente detectado el 10 de diciembre; en un número limitado de casos también se comprometió el CVV. La empresa dice haber contenido el incidente, reforzado los controles antifraude y notificado a las autoridades y a las redes de tarjetas.",
+    "link": "https://www.eleconomista.com.mx/sectorfinanciero/grupo-italiano-pagos-nexi-revela-hackers-robaron-datos-transacciones-tarjetas-20261225-850710.html",
+    "source": "El Economista",
+    "published": "2026-12-25T11:37:13-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 80,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Los 5 empleos que más y menos crecerán en el mundo entre 2027 y 2032",
+    "summary": "El informe El futuro del Empleo 2027, de IMCO y WEF, prevé que entre 2027 y 2032 crezcan más los especialistas en seguridad (44%), automatización de procesos (43%) e IA y aprendizaje automático (38%). Caerán trabajadores postales, capturistas de datos y asistentes administrativos, sobre todo por la IA generativa y los agentes de IA.",
+    "link": "https://www.eleconomista.com.mx/capital-humano/5-empleos-creceran-mundo-2027-20261225-850709.html",
+    "source": "El Economista",
+    "published": "2026-12-25T11:26:13-06:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 82,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
     "summary": "China's central bank flagged risks in the bond market and said it would closely monitor irrational trading by major investors. The warning signals growing unease after a rally pushed yields to a record low.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
@@ -29,6 +84,39 @@
     "published": "2026-12-25T11:00:00+00:00",
     "category": "Capital Markets & M&A",
     "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "El rey Carlos advierte en su mensaje de Navidad que la IA no debe eclipsar a la humanidad",
+    "summary": "El rey Carlos III dedicó parte de su mensaje de Navidad a advertir que la IA nunca debe eclipsar la luz de la humanidad. Este año ha participado en las iniciativas británicas para establecer medidas de protección en el desarrollo de la IA, incluidas cumbres con directivos del sector.",
+    "link": "https://www.eleconomista.com.mx/internacionales/rey-carlos-advierte-mensaje-navidad-ia-debe-eclipsar-humanidad-20261225-850707.html",
+    "source": "El Economista",
+    "published": "2026-12-25T10:39:31-06:00",
+    "category": "AI & Agents",
+    "relevance_score": 66,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "De Nissan a Samsung: Cierres y ajustes industriales en México en 2026 y la respuesta de Economía",
+    "summary": "Nissan, Stanley Black & Decker, Toyota, Volkswagen y Samsung anunciaron o concretaron ajustes en sus operaciones en México durante 2026, desde cierres definitivos hasta traslados de líneas. Stellantis programó suspensiones temporales para principios de 2027, mientras la Secretaría de Economía mantiene comunicación con algunas de las compañías.",
+    "link": "https://www.eleconomista.com.mx/empresas/nissan-samsung-cierres-ajustes-industriales-mexico-2026-respuesta-economia-20261225-849774.html",
+    "source": "El Economista",
+    "published": "2026-12-25T10:00:00-06:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 73,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Taiwán elevó 789% sus exportaciones de memorias DRAM a México",
+    "summary": "Taiwán exportó a México memorias DRAM por 1,473 millones de dólares entre enero y noviembre de 2026, 789% más que un año antes. La participación de México en las exportaciones taiwanesas de DRAM pasó de 1.1 a 3.4 por ciento.",
+    "link": "https://www.eleconomista.com.mx/tecnologia/taiwan-elevo-789-exportaciones-memorias-dram-mexico-20261225-850705.html",
+    "source": "El Economista",
+    "published": "2026-12-25T09:53:54-06:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 68,
     "language": "es",
     "light": false
   },
@@ -95,6 +183,17 @@
     "published": "2026-12-25T03:43:06+00:00",
     "category": "Regulation / Governance / Risk",
     "relevance_score": 80,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
+    "summary": "Foreign investors are on track to buy the most Japanese stocks since 2013 this year. Some strategists expect the trend to continue in 2027 as the global AI rally loses momentum.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
+    "source": "Bloomberg",
+    "published": "2026-12-24T23:31:33+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
     "language": "en",
     "light": true
   },
@@ -172,6 +271,17 @@
     "published": "2026-12-24T18:59:44-06:00",
     "category": "AI & Agents",
     "relevance_score": 64,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Prohíben la venta de los lentes de Meta por riesgos de “grabar a otros sin que se den cuenta”",
+    "summary": "Prohíben la venta de los lentes inteligentes de Meta por el riesgo de grabar a otras personas sin que se den cuenta.",
+    "link": "https://expansion.mx/tecnologia/2026/12/24/prohiben-venta-lentes-meta-paises-bajos-privacidad-multas",
+    "source": "Expansión",
+    "published": "2026-12-24T18:30:42+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 72,
     "language": "es",
     "light": false
   },
@@ -5388,115 +5498,5 @@
     "relevance_score": 66,
     "language": "es",
     "light": true
-  },
-  {
-    "title": "Defienden Ley de Rentas; pero no hay vivienda, dice IP",
-    "summary": "La Ley de Rentas Justas impulsada en la CDMX ha generado polémica. La iniciativa privada la defiende, pero advierte sobre la escasa oferta de vivienda disponible en la capital.",
-    "link": "https://www.reforma.com/defienden-ley-de-rentas-pero-no-hay-vivienda-dice-ip/ar3334037",
-    "source": "Reforma",
-    "published": "2026-12-16T05:01:56-06:00",
-    "category": "Real Estate & Foreign Buyers",
-    "relevance_score": 76,
-    "language": "es",
-    "light": true
-  },
-  {
-    "title": "Bootleggers sell access to Anthropic’s Claude in China",
-    "summary": "Anthropic bans use of its models in China to prevent exploitation of their capabilities. A new workaround has been identified, with bootleggers selling access to Claude in the country.",
-    "link": "https://www.ft.com/content/d526e272-17b4-45c4-9ec2-408da36caf53?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-16T05:00:06+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 80,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "AI-Fueled Deals Drive Wall Street to Brink of $5 Trillion Year",
-    "summary": "Wall Street came to the cusp of a $5 trillion dealmaking record in 2026. The surge was driven by another year of blockbuster M&A tied to the rapid, still largely unchecked rise of AI.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/ai-fueled-deals-drive-wall-street-to-brink-of-5-trillion-year",
-    "source": "Bloomberg",
-    "published": "2026-12-16T05:00:00+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 85,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Global Stocks on Brink of Losing 2026 Gains as AI Trade Unravels",
-    "summary": "Global stocks are set to end 2026 with little to show for what was once a blockbuster rally. The unraveling of the AI trade is pushing major markets toward grim milestones.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/global-stocks-on-brink-of-losing-2026-gains-as-ai-trade-unravels",
-    "source": "Bloomberg",
-    "published": "2026-12-16T04:19:45+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 70,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Japan Unicorn’s 80% Valuation Cut Shows the Power of AI",
-    "summary": "Japanese news aggregator SmartNews listed with an 80% valuation cut. The IPO marked a surrender to the damage AI is inflicting on its business model.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/japan-unicorn-s-80-valuation-cut-is-a-lesson-in-the-power-of-ai",
-    "source": "Bloomberg",
-    "published": "2026-12-16T01:47:39+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 70,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Oracle to refund $13.3bn to customers after US tightens AI chip export rules",
-    "summary": "Oracle says it will return $13.3bn in 'certain pre-payments' to customers after deals were abandoned. The move follows a US tightening of AI chip export rules.",
-    "link": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-16T01:34:12+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "¿Canadá sabe algo? Recomienda tener dinero en efectivo a la mano por aumento de ciberataques",
-    "summary": "El gobierno de Canadá recomendó a la población tener efectivo en billetes de baja denominación ante posibles interrupciones de servicios bancarios, telefónicos y eléctricos. La medida responde al aumento de ciberataques facilitados por la inteligencia artificial.",
-    "link": "https://www.elfinanciero.com.mx/mundo/2026/12/15/canada-sabe-algo-recomienda-tener-dinero-en-efectivo-a-la-mano-por-aumento-de-ciberataques/",
-    "source": "El Financiero",
-    "published": "2026-12-16T01:21:43+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 74,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Ley de rentas, CDMX; golpe a propiedad privada",
-    "summary": "La polémica Ley de Rentas para la Ciudad de México apuntaba a ser aprobada, imponiendo topes a las rentas y prolongando indefinidamente los contratos de arrendamiento. El columnista la califica como un golpe a la propiedad privada y al libre mercado.",
-    "link": "https://www.eleconomista.com.mx/opinion/ley-rentas-cdmx-golpe-propiedad-privada-20261216-849240.html",
-    "source": "El Economista",
-    "published": "2026-12-16T00:33:19-06:00",
-    "category": "Real Estate & Foreign Buyers",
-    "relevance_score": 80,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Atención: está cayendo el valor de los bancos",
-    "summary": "Columna advierte que los bancos en México y EE.UU. enfrentan un momento delicado: según Banxico, los hogares batallan para pagar tarjeta, hipoteca y auto. BanBajío y Banorte perdieron más de 5% de su valor en bolsa en menos de un mes.",
-    "link": "https://www.eleconomista.com.mx/opinion/atencion-cayendo-valor-bancos-20261216-849236.html",
-    "source": "El Economista",
-    "published": "2026-12-16T00:28:43-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 88,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "J. Williams, de la Fed, prevé mayor endurecimiento monetario en 2027",
-    "summary": "John Williams, presidente de la Fed de Nueva York, prevé nuevos aumentos de tasas en 2027 para enfrentar una inflación persistentemente elevada. Su perspectiva contempla un crecimiento económico superior a la tendencia.",
-    "link": "https://www.eleconomista.com.mx/economia/j-williams-fed-preve-mayor-endurecimiento-monetario-20261215-849232.html",
-    "source": "El Economista",
-    "published": "2026-12-15T23:54:36-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 68,
-    "language": "es",
-    "light": false
   }
 ]
