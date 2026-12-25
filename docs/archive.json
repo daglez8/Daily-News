@@ -1,5 +1,104 @@
 [
   {
+    "title": "Suite spot: how 5-star hotels are bucking luxury downturn",
+    "summary": "Prices at the world's most opulent hotel destinations are soaring. Five-star hotels are bucking a luxury downturn in which high-end fashion labels struggle with weaker demand.",
+    "link": "https://www.ft.com/content/3dbeb85c-6d1f-43d0-bca5-5f2704f2e2ab?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-25T05:00:09+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 65,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "¿Cuánto crecerá cada país de América Latina y el Caribe en 2027? Las proyecciones",
+    "summary": "El FMI prevé que América Latina y el Caribe crezcan 2,3% en 2026 y 2,5% en 2027, por debajo del 3,1% y 3,4% de la economía mundial. La Cepal es más conservadora: calcula 1,9% este año y 2,4% el próximo.",
+    "link": "https://www.bloomberglinea.com/latinoamerica/cuanto-crecera-cada-pais-de-america-latina-y-el-caribe-en-2027-las-proyecciones/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-25T05:00:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 70,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Bank of India Halts Fund Transfers After Suspected Data Breach",
+    "summary": "Bank of India temporarily halted fund transfers and the addition of beneficiaries after detecting an attempted data breach. The incident comes as lenders globally grapple with a wave of cyberattacks.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-25/bank-of-india-halts-fund-transfers-after-suspected-data-breach",
+    "source": "Bloomberg",
+    "published": "2026-12-25T03:43:06+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 80,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Inflación en México es moderada, dice Hacienda; acuerda con supermercados vender jitomate a precio de productor",
+    "summary": "Hacienda califica de moderada la inflación en México. La dependencia acordó con supermercados vender el jitomate a precio de productor.",
+    "link": "https://expansion.mx/economia/2026/12/24/inflacion-en-mexico-es-moderada-dice-hacienda-acuerda-con-supermercados-vender-jitomate-a-precio-de-productor",
+    "source": "Expansión",
+    "published": "2026-12-24T22:23:02+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 74,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Trump set to impose export controls on AI chips to China",
+    "summary": "President Trump says he will not veto legislation imposing export controls on AI chips to China, even though it will “cause lots of problems”. The move comes amid a fragile trade truce between the two countries.",
+    "link": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-24T22:09:34+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 70,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Los bancos tendrán 11 días de cierre en 2027 y estas son las fechas sin servicio",
+    "summary": "Los bancos en México tendrán 11 días de cierre en 2027. Expansión enlista las fechas en las que no habrá servicio.",
+    "link": "https://expansion.mx/finanzas-personales/2026/12/24/bancos-cierre-2027-fechas-sin-servicio",
+    "source": "Expansión",
+    "published": "2026-12-24T19:59:41+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Informalidad laboral sube a 55.4% y se anticipa mayor presión en 2027 por salario mínimo y jornada laboral",
+    "summary": "La informalidad laboral en México subió a 55.4%. Se anticipa mayor presión en 2027 por el alza del salario mínimo y los cambios a la jornada laboral.",
+    "link": "https://expansion.mx/economia/2026/12/24/informalidad-laboral-sube-a-55-4-y-se-anticipa-mayor-presion-en-2027-por-salario-minimo-y-jornada-laboral",
+    "source": "Expansión",
+    "published": "2026-12-24T19:09:13+00:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 74,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Aflora Tulum - Bamboo Reception / Arquitectura Mixta",
+    "summary": "A sculptural bamboo skin turns the reception of Aflora Tulum, by Arquitectura Mixta, into an architectural portal. It creates a gradual transition between the surrounding jungle and a residential community shaped by nature, art and contemporary living.",
+    "link": "https://www.archdaily.com/1190870/aflora-tulum-bamboo-reception-arquitectura-mixta",
+    "source": "ArchDaily",
+    "published": "2026-12-24T19:00:00+00:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 66,
+    "language": "en",
+    "light": false
+  },
+  {
+    "title": "Cómo tener un traductor y diccionario sin conexión con la IA local de Google",
+    "summary": "Google AI Edge Gallery permite instalar en el móvil modelos de IA de pesos abiertos, como Gemma 4 E2B y E4B, para traducir textos o usarlos como diccionario sin conexión. No igualan a los modelos frontera de Anthropic u OpenAI, pero todo lo procesado se queda en el dispositivo.",
+    "link": "https://www.eleconomista.com.mx/tecnologia/traductor-diccionario-conexion-ia-local-google-20261224-850688.html",
+    "source": "El Economista",
+    "published": "2026-12-24T18:59:44-06:00",
+    "category": "AI & Agents",
+    "relevance_score": 64,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades",
     "summary": "Wall Street is split on its 2027 trades after a year of market shocks. A calmer holiday week followed a harrowing few months, and investors counting on a more predictable year may need to temper expectations.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-24/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades",
@@ -22,6 +121,17 @@
     "light": true
   },
   {
+    "title": "Slim salió de compras en 2026, fue por empresas en Brasil y Perú y lanzó una apuesta millonaria por el petróleo mexicano",
+    "summary": "Carlos Slim fue de compras en 2026: buscó empresas en Brasil y Perú. También lanzó una apuesta millonaria por el petróleo mexicano.",
+    "link": "https://expansion.mx/empresas/2026/12/24/carlos-slim-compras-empresas-mexico-2026",
+    "source": "Expansión",
+    "published": "2026-12-24T17:36:26+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 68,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Los regalos que dejan los mercados debajo del árbol de Navidad y cómo aprovecharlos en 2027",
     "summary": "Los mercados cierran 2026 con acciones más baratas en relación con las utilidades y bonos con rendimientos difíciles de encontrar en décadas. SURA Investments destaca la resiliencia de las ganancias corporativas pese al conflicto con Irán, la inflación y el alto costo del dinero.",
     "link": "https://www.bloomberglinea.com/mercados/los-regalos-que-dejan-los-mercados-debajo-del-arbol-de-navidad-y-como-aprovecharlos-en-2027/",
@@ -29,6 +139,17 @@
     "published": "2026-12-24T17:00:00+00:00",
     "category": "Capital Markets & M&A",
     "relevance_score": 65,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Prevén cuesta de enero 2027 complicada",
+    "summary": "Se prevé una cuesta de enero complicada en 2027, de acuerdo con El Economista.",
+    "link": "https://www.eleconomista.com.mx/videos/preven-cuesta-enero-2027-complicada-20261224-850677.html",
+    "source": "El Economista",
+    "published": "2026-12-24T16:30:08-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 68,
     "language": "es",
     "light": false
   },
@@ -44,6 +165,17 @@
     "light": true
   },
   {
+    "title": "Peso mexicano cierra con avance frente al dólar en víspera de Navidad; acumula alza semanal",
+    "summary": "El peso mexicano cerró con avance frente al dólar en la víspera de Navidad. Con ello acumuló un alza semanal.",
+    "link": "https://www.eleconomista.com.mx/videos/peso-mexicano-cierra-avance-frente-dolar-vispera-navidad-acumula-alza-semanal-20261224-850674.html",
+    "source": "El Economista",
+    "published": "2026-12-24T16:08:06-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 72,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Santa, tráele algo bonito al peso: Así abre el tipo de cambio HOY 24 de diciembre",
     "summary": "El peso abrió la sesión del 24 de diciembre cerca de 19.86 unidades por dólar, un centavo menos que el cierre previo. Banco Base advierte que el volumen cambiario de Nochebuena suele ser 40% menor al de inicios de diciembre, lo que puede generar episodios de alta volatilidad.",
     "link": "https://www.elfinanciero.com.mx/mercados/2026/12/24/peso-dolar-precio-hoy-24-de-diciembre-de-2026/",
@@ -51,6 +183,17 @@
     "published": "2026-12-24T15:34:02+00:00",
     "category": "Financial Services Mexico",
     "relevance_score": 68,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Reducción de jornada laboral aumentaría hasta 35% costos de empresas: Cámara de Guadalajara",
+    "summary": "La Cámara de Comercio de Guadalajara advierte que la reducción de la jornada laboral, que en 2027 pasará de 48 a 46 horas semanales, podría elevar entre 20 y 35% los costos operativos de las empresas. El aumento vendría del pago de horas extra y de la contratación de personal adicional.",
+    "link": "https://www.eleconomista.com.mx/estados/reduccion-jornada-laboral-aumentaria-35-costos-empresas-camara-guadalajara-20261224-850667.html",
+    "source": "El Economista",
+    "published": "2026-12-24T15:10:03-06:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 75,
     "language": "es",
     "light": false
   },
@@ -84,6 +227,17 @@
     "published": "2026-12-24T13:00:43+00:00",
     "category": "Capital Markets & M&A",
     "relevance_score": 64,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Sener asigna 46 proyectos de energía renovable que atraerán 13,800 mdd de inversión privada",
+    "summary": "La Secretaría de Energía asignó 46 proyectos de energía renovable en México. Se espera que atraigan 13,800 millones de dólares de inversión privada.",
+    "link": "https://expansion.mx/empresas/2026/12/24/cfe-pone-reglas-inversion-privada-dinero-sener-energia-renovable",
+    "source": "Expansión",
+    "published": "2026-12-24T13:00:43+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 68,
     "language": "es",
     "light": false
   },
@@ -216,6 +370,17 @@
     "published": "2026-12-24T10:32:04+00:00",
     "category": "Capital Markets & M&A",
     "relevance_score": 74,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
+    "summary": "Emerging-market stocks and currencies advanced after the US and China agreed to extend their trade truce by six months. The extension eased concerns over global commerce and lifted appetite for riskier assets.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
+    "source": "Bloomberg",
+    "published": "2026-12-24T10:31:09+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
     "language": "en",
     "light": true
   },
@@ -5331,171 +5496,6 @@
     "published": "2026-12-15T20:55:37+00:00",
     "category": "Financial Services Mexico",
     "relevance_score": 70,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Reforma a gastos médicos puede provocar cierre de aseguradoras en México, advierte el IMEF",
-    "summary": "El IMEF advirtió que la reforma a los gastos médicos podría provocar el cierre de aseguradoras en México. Señala riesgos de menor competencia y concentración en el sector.",
-    "link": "https://expansion.mx/economia/2026/12/15/reforma-a-gastos-medicos-puede-provocar-cierre-de-aseguradoras-en-mexico-advierte-el-imef",
-    "source": "Expansión",
-    "published": "2026-12-15T20:27:16+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Europe’s banks measure up to America’s better than you might think",
-    "summary": "The Economist argues European banks compare better to US peers than commonly assumed. Their envy of Wall Street, it says, is misplaced.",
-    "link": "https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
-    "source": "The Economist",
-    "published": "2026-12-15T19:20:17+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Magarola House / Raúl Sánchez",
-    "summary": "Magarola House by Raúl Sánchez rises on an extreme 100% slope, avoiding major excavation into the slate rock. Supported by a few concrete screens, it barely touches the ground and blends into the landscape.",
-    "link": "https://www.archdaily.com/1029961/magarola-house-raul-sanchez-architects",
-    "source": "ArchDaily",
-    "published": "2026-12-15T19:00:00+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 62,
-    "language": "en",
-    "light": false
-  },
-  {
-    "title": "Walmart cierra Cashi, pero Soriana quiere tu dinero: así amplía sus servicios financieros en más de 760 tiendas",
-    "summary": "Walmart cierra su servicio financiero Cashi, mientras Soriana amplía su oferta de servicios financieros en más de 760 tiendas. El movimiento reconfigura la competencia de retailers en servicios financieros en México.",
-    "link": "https://expansion.mx/empresas/2026/12/15/walmart-cierra-cashi-soriana-servicios-financieros-tapi",
-    "source": "Expansión",
-    "published": "2026-12-15T18:52:28+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 78,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "The Cyberattacks Flood Is Just Beginning",
-    "summary": "Bloomberg Opinion's Catherine Thorbecke argues a wave of cyberattacks — hitting Australia's largest grocer, US unemployment insurance offices and Singapore's airport — is only beginning. She calls it a wake-up call for organizations.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-15/opinion-the-cyberattacks-flood-is-just-beginning-video",
-    "source": "Bloomberg",
-    "published": "2026-12-15T18:52:17+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 74,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Controla tu compu con la voz: Cómo activar Skydive en ChatGPT y quién puede usarlo en México",
-    "summary": "OpenAI lanzó Skydive, una interfaz integrada en la app de escritorio de ChatGPT que permite controlar la computadora mediante comandos de voz o texto. La herramienta ejecuta tareas en tiempo real mostrando el proceso en pantalla; la nota explica cómo activarla y su disponibilidad en México.",
-    "link": "https://www.elfinanciero.com.mx/tech/2026/12/15/controla-tu-compu-con-la-voz-como-activar-skydive-en-chatgpt-y-quien-puede-usarlo-en-mexico/",
-    "source": "El Financiero",
-    "published": "2026-12-15T18:49:41+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 76,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Method Security CEO: AI Cyber Defenses Need an Overhaul",
-    "summary": "Method Security CEO Sam Jones says AI is exposing vulnerabilities across critical infrastructure while also giving firms new defensive tools. He argues cybersecurity is becoming a boardroom priority and resource-constrained organizations risk falling behind.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-15/method-security-ceo-ai-cyber-defenses-need-an-overhaul-video",
-    "source": "Bloomberg",
-    "published": "2026-12-15T18:47:44+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 74,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Anthropic’s Compute Efficiency Sets It Apart, Mizuho Says",
-    "summary": "Mizuho initiated coverage of Anthropic with an Outperform rating and a $145 price target, projecting revenue could reach $275 billion by 2028. Analyst Gregg Moskowitz cites its compute efficiency, leadership in AI coding and expansion into enterprise knowledge work.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-15/anthropic-compute-efficiency-sets-it-apart-mizuho-says-video",
-    "source": "Bloomberg",
-    "published": "2026-12-15T18:46:37+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 84,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "AI Optimism Meets Job Cuts",
-    "summary": "Americans are growing more optimistic about AI even as companies announce AI-related job cuts and scale back training. Just Capital's Martin Whittaker says entry-level workers may feel the squeeze and transparency can help firms build trust.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-15/ai-optimism-meets-job-cuts-video",
-    "source": "Bloomberg",
-    "published": "2026-12-15T17:56:07+00:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 74,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Where Ares Sees Real Estate Opportunity",
-    "summary": "With $733 billion in US commercial real estate mortgages maturing in 2027, Ares' head of real estate Julie Solomon discusses refinancing risks and opportunities. She highlights logistics, data centers and necessity-based retail.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-15/where-ares-sees-real-estate-opportunity-video",
-    "source": "Bloomberg",
-    "published": "2026-12-15T17:48:38+00:00",
-    "category": "Real Estate & Foreign Buyers",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Private Credit’s Next Big Test",
-    "summary": "Goldman Sachs analyst Alex Blostein says alternative asset managers are leaning on infrastructure, private credit and secondaries for growth next year, though slower PE exits remain a headwind. He discusses private-credit redemptions, AI infrastructure funding and rising cybersecurity costs.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-15/private-credit-s-next-big-test-video",
-    "source": "Bloomberg",
-    "published": "2026-12-15T17:17:14+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Icahn Enterprises Downgraded by Moody’s On ‘Key Person Risk’",
-    "summary": "Moody's cut Icahn Enterprises' credit rating two notches with a negative outlook, citing key-person risk tied to chairman and controlling shareholder Carl Icahn. A notable case of governance concentration hitting credit ratings.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/icahn-enterprises-downgraded-by-moody-s-on-key-person-risk",
-    "source": "Bloomberg",
-    "published": "2026-12-15T17:06:16+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Carney Urges G20 Leaders to Create a Global AI Watchdog",
-    "summary": "Canadian PM Mark Carney urged G20 leaders to revive the financial-crisis playbook and create a global AI watchdog. He framed artificial intelligence as a new threat to global economic stability.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/carney-urges-g20-leaders-to-create-a-global-ai-watchdog",
-    "source": "Bloomberg",
-    "published": "2026-12-15T16:56:39+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 80,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "AI Proposal Would Ease Chile Tech Rules in Bid for Investment",
-    "summary": "Chile's government is seeking to scrap proposed AI regulations in favor of looser, US-inspired rules. It argues the change would foster innovation as part of a broader push to attract tech investment.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/ai-proposal-would-ease-chile-tech-rules-in-bid-for-investment",
-    "source": "Bloomberg",
-    "published": "2026-12-15T16:49:05+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 70,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "¿Creamos una IA que ya no entendemos? Ni el CEO de Anthropic sabe exactamente qué ocurre dentro de sus propios modelos",
-    "summary": "El CEO de Anthropic reconoce que ni su propia empresa sabe con exactitud qué ocurre dentro de sus modelos de IA. El artículo aborda el reto de la interpretabilidad y sus implicaciones para el control y la gobernanza de la IA.",
-    "link": "https://expansion.mx/tecnologia/2026/12/15/ceo-de-anthropic-admite-que-nadie-sabe-como-funciona-la-ia",
-    "source": "Expansión",
-    "published": "2026-12-15T16:43:21+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 74,
     "language": "es",
     "light": false
   }
