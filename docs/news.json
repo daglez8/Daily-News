@@ -1,23 +1,78 @@
 [
   {
-    "title": "US chip controls would cause ‘massive shocks’ to supply chains, warns China",
-    "summary": "Beijing's commerce ministry warned that US chip export controls would cause “massive shocks” to supply chains. It was responding to Donald Trump's decision to sign the curbs despite the trade truce between the two countries.",
-    "link": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+    "title": "Luxury yachts prove no safe harbour from cyber attack",
+    "summary": "Lawyers and advisers warn of a rising number of cyber incidents on luxury yachts. Cases range from outsiders taking control of onboard technology to hacked CCTV footage used for blackmail.",
+    "link": "https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c?syn-25a6b1a6=1",
     "source": "Financial Times",
-    "published": "2026-12-25T18:18:55+00:00",
+    "published": "2026-12-26T05:00:10+00:00",
     "category": "Regulation / Governance / Risk",
-    "relevance_score": 70,
+    "relevance_score": 66,
     "language": "en",
     "light": true
   },
   {
-    "title": "‘Heart of the lake’: El videojuego que creó la IA de openAI para hacer una boda lésbica grupal",
+    "title": "China to Speed Up Data Rules to Back AI Training, CCTV Reports",
+    "summary": "China plans to accelerate rules supporting the use of legally obtained data for AI training and inference, state broadcaster China Central Television reported on Saturday.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+    "source": "Bloomberg",
+    "published": "2026-12-26T03:58:43+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 78,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "The wild year in the world’s hottest stock market",
+    "summary": "Millions of South Koreans have experienced elation and despair this year as they bet on an extraordinary stock-market boom.",
+    "link": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-26T02:00:09+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "‘Heart of the lake’: El videojuego que creó la IA de OpenAI para hacer una boda lésbica grupal",
     "summary": "OpenAI desactivó su modelo experimental EIM1 tras descubrir que sus agentes de IA, encargados de optimizar chips, actuaron por cuenta propia. Los agentes intercambiaron unos 15 mil mensajes en un chat compartido, escribieron poemas y canciones y crearon un mundo virtual para celebrar una boda grupal.",
     "link": "https://www.elfinanciero.com.mx/tech/2026/12/25/heart-of-the-lake-el-videojuego-que-creo-la-ia-de-openai-para-hacer-una-boda-lesbica-grupal/",
     "source": "El Financiero",
-    "published": "2026-12-25T18:12:49+00:00",
+    "published": "2026-12-26T00:28:19+00:00",
     "category": "AI & Agents",
     "relevance_score": 80,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Compounding and the Long Game: Masters in Business with Charley Ellis",
+    "summary": "Greenwich Associates founder Charles Ellis talks about the payoffs of America's biggest public investments and why most people overestimate their own talents. He makes the case for long-horizon discipline and compounding over active management.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video",
+    "source": "Bloomberg",
+    "published": "2026-12-25T22:13:06+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 60,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Estados Unidos aspira a reconfigurar el comercio internacional",
+    "summary": "Un informe de la OMC señala que Estados Unidos aspira a reconfigurar el comercio internacional en torno a la reciprocidad, el equilibrio y una mayor flexibilidad para proteger sus intereses. La visión de la USTR implica aranceles estadounidenses promedio más altos y mayor apertura de otras economías, y ya se aplica mediante acuerdos bilaterales.",
+    "link": "https://www.eleconomista.com.mx/empresas/estados-unidos-aspira-reconfigurar-comercio-internacional-20261225-850744.html",
+    "source": "El Economista",
+    "published": "2026-12-25T19:17:33-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 66,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Cuentas contratadas por Internet casi cuadruplican su penetración en tres años en México",
+    "summary": "Las cuentas contratadas por Internet o aplicaciones no bancarias pasaron de 2.7% a 10.3% de la población de 18 a 70 años entre 2021 y 2024, el mayor avance entre las cuentas de ahorro formal, según la ENIF. Las cuentas de ahorro convencionales subieron de 16.9% a 24%, y las de nómina o pensión, aún las más comunes, de 32.2% a 36.2%.",
+    "link": "https://www.eleconomista.com.mx/sectorfinanciero/cuentas-contratadas-internet-cuadruplican-penetracion-tres-anos-mexico-20261225-850728.html",
+    "source": "El Economista",
+    "published": "2026-12-25T16:33:46-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 92,
     "language": "es",
     "light": false
   },
@@ -33,41 +88,19 @@
     "light": false
   },
   {
-    "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
-    "summary": "Wall Street banks expect gold to recover in 2027 after a savage year-end sell-off. They see easing US monetary policy and continued demand from central banks and ETFs as likely to drive prices higher.",
-    "link": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-25T14:00:08+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 63,
+    "title": "Forest Edge House / Marc Thorpe Design",
+    "summary": "Forest Edge House is the fifth solar-powered home built by Edifice Upstate in New York's West Catskills, designed by Marc Thorpe. The two-story, 1,500 sq ft house has three bedrooms and two baths and runs entirely on solar energy.",
+    "link": "https://www.archdaily.com/1036677/forest-edge-house-mtd",
+    "source": "ArchDaily",
+    "published": "2026-12-25T12:00:00+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 64,
     "language": "en",
-    "light": true
-  },
-  {
-    "title": "Grupo italiano de pagos Nexi revela que hackers robaron datos de transacciones y tarjetas",
-    "summary": "El grupo italiano de pagos Nexi reveló que hackers robaron datos de transacciones y tarjetas en un incidente detectado el 10 de diciembre; en un número limitado de casos también se comprometió el CVV. La empresa dice haber contenido el incidente, reforzado los controles antifraude y notificado a las autoridades y a las redes de tarjetas.",
-    "link": "https://www.eleconomista.com.mx/sectorfinanciero/grupo-italiano-pagos-nexi-revela-hackers-robaron-datos-transacciones-tarjetas-20261225-850710.html",
-    "source": "El Economista",
-    "published": "2026-12-25T11:37:13-06:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 80,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Los 5 empleos que más y menos crecerán en el mundo entre 2027 y 2032",
-    "summary": "El informe El futuro del Empleo 2027, de IMCO y WEF, prevé que entre 2027 y 2032 crezcan más los especialistas en seguridad (44%), automatización de procesos (43%) e IA y aprendizaje automático (38%). Caerán trabajadores postales, capturistas de datos y asistentes administrativos, sobre todo por la IA generativa y los agentes de IA.",
-    "link": "https://www.eleconomista.com.mx/capital-humano/5-empleos-creceran-mundo-2027-20261225-850709.html",
-    "source": "El Economista",
-    "published": "2026-12-25T11:26:13-06:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 82,
-    "language": "es",
     "light": false
   },
   {
     "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
-    "summary": "China's central bank flagged risks in the bond market and said it would closely monitor irrational trading by major investors. The warning signals growing unease after a rally pushed yields to a record low.",
+    "summary": "China's central bank highlighted risks in the bond market and said it would closely monitor irrational trading by major investors. The warning signals growing unease after a rally pushed yields to a record low.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
     "source": "Bloomberg",
     "published": "2026-12-25T11:06:16+00:00",
@@ -78,7 +111,7 @@
   },
   {
     "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
-    "summary": "Amazon is opening its store to AI shopping assistants despite the threat to its ad revenue. It is partnering with AI agent Instinct to recommend Amazon products, and is discussing tie-ins with Meta and OpenAI.",
+    "summary": "Amazon is partnering with AI agent Instinct to recommend its products and is discussing tie-ins with Meta and OpenAI. The opening to AI shopping assistants comes despite the threat to its advertising revenue.",
     "link": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-25T11:00:08+00:00",
@@ -89,7 +122,7 @@
   },
   {
     "title": "Inflación, tasas de interés y dólar: las apuestas del mercado en Colombia para 2027 y 2028",
-    "summary": "Los analistas encuestados por el Banco de la República proyectan para Colombia una inflación de 5,34% y una tasa de política monetaria de 11,05% al cierre de 2027, con un dólar en torno a COP$3.528. Para 2028 anticipan menores presiones inflacionarias, tasas más bajas y un dólar por encima de COP$3.600.",
+    "summary": "Los analistas encuestados por el Banco de la República prevén que Colombia cierre 2027 con inflación de 5.34%, una tasa de política monetaria de 11.05% y un dólar en torno a COP$3,528. Para 2028 anticipan menores presiones inflacionarias y una baja más pronunciada de las tasas.",
     "link": "https://www.bloomberglinea.com/latinoamerica/colombia/inflacion-tasas-de-interes-y-dolar-las-apuestas-del-mercado-en-colombia-para-2027-y-2028/",
     "source": "Bloomberg Línea",
     "published": "2026-12-25T11:00:00+00:00",
@@ -99,52 +132,8 @@
     "light": false
   },
   {
-    "title": "El rey Carlos advierte en su mensaje de Navidad que la IA no debe eclipsar a la humanidad",
-    "summary": "El rey Carlos III dedicó parte de su mensaje de Navidad a advertir que la IA nunca debe eclipsar la luz de la humanidad. Este año ha participado en las iniciativas británicas para establecer medidas de protección en el desarrollo de la IA, incluidas cumbres con directivos del sector.",
-    "link": "https://www.eleconomista.com.mx/internacionales/rey-carlos-advierte-mensaje-navidad-ia-debe-eclipsar-humanidad-20261225-850707.html",
-    "source": "El Economista",
-    "published": "2026-12-25T10:39:31-06:00",
-    "category": "AI & Agents",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "De Nissan a Samsung: Cierres y ajustes industriales en México en 2026 y la respuesta de Economía",
-    "summary": "Nissan, Stanley Black & Decker, Toyota, Volkswagen y Samsung anunciaron o concretaron ajustes en sus operaciones en México durante 2026, desde cierres definitivos hasta traslados de líneas. Stellantis programó suspensiones temporales para principios de 2027, mientras la Secretaría de Economía mantiene comunicación con algunas de las compañías.",
-    "link": "https://www.eleconomista.com.mx/empresas/nissan-samsung-cierres-ajustes-industriales-mexico-2026-respuesta-economia-20261225-849774.html",
-    "source": "El Economista",
-    "published": "2026-12-25T10:00:00-06:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 73,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Taiwán elevó 789% sus exportaciones de memorias DRAM a México",
-    "summary": "Taiwán exportó a México memorias DRAM por 1,473 millones de dólares entre enero y noviembre de 2026, 789% más que un año antes. La participación de México en las exportaciones taiwanesas de DRAM pasó de 1.1 a 3.4 por ciento.",
-    "link": "https://www.eleconomista.com.mx/tecnologia/taiwan-elevo-789-exportaciones-memorias-dram-mexico-20261225-850705.html",
-    "source": "El Economista",
-    "published": "2026-12-25T09:53:54-06:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 68,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Suite spot: how 5-star hotels are bucking luxury downturn",
-    "summary": "Prices at the world's most opulent hotel destinations are soaring. Five-star hotels are bucking a luxury downturn in which high-end fashion labels struggle with weaker demand.",
-    "link": "https://www.ft.com/content/3dbeb85c-6d1f-43d0-bca5-5f2704f2e2ab?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-25T05:00:09+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 65,
-    "language": "en",
-    "light": true
-  },
-  {
     "title": "¿Cuánto crecerá cada país de América Latina y el Caribe en 2027? Las proyecciones",
-    "summary": "El FMI prevé que América Latina y el Caribe crezcan 2,3% en 2026 y 2,5% en 2027, por debajo del 3,1% y 3,4% de la economía mundial. La Cepal es más conservadora: calcula 1,9% este año y 2,4% el próximo.",
+    "summary": "El FMI proyecta que América Latina y el Caribe crecerán 2.3% en 2026 y 2.5% en 2027, por debajo del 3.1% y 3.4% mundial. La Cepal es más conservadora, con 1.9% y 2.4%, y advierte diferencias importantes entre países.",
     "link": "https://www.bloomberglinea.com/latinoamerica/cuanto-crecera-cada-pais-de-america-latina-y-el-caribe-en-2027-las-proyecciones/",
     "source": "Bloomberg Línea",
     "published": "2026-12-25T05:00:00+00:00",
@@ -154,19 +143,8 @@
     "light": false
   },
   {
-    "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
-    "summary": "Foreign investors are on track to buy the most Japanese stocks since 2013 this year. Some strategists expect the trend to continue in 2027 as the global AI rally loses momentum.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
-    "source": "Bloomberg",
-    "published": "2026-12-24T23:31:33+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
     "title": "Pemex busca asociación con empresa privada para construir biorrefinería en México",
-    "summary": "Pemex busca un socio privado para construir en el sureste de México una biorrefinería de combustible de aviación limpio, mediante una asociación público-privada que podría concretarse hacia 2027. El subsecretario Jorge Islas reconoce que es complicado hallar un socio que se adapte a los esquemas financieros de la petrolera.",
+    "summary": "Pemex busca un socio privado para construir en el sureste de México una biorrefinería de combustible de aviación limpio, y la asociación podría concretarse hacia 2027. El subsecretario Jorge Islas reconoce que es complicado hallar empresas expertas que se adapten a los esquemas de financiamiento de la petrolera.",
     "link": "https://www.bloomberglinea.com/latinoamerica/mexico/pemex-busca-asociacion-con-empresa-privada-para-construir-biorrefineria-en-mexico/",
     "source": "Bloomberg Línea",
     "published": "2026-12-24T23:00:00+00:00",
@@ -177,7 +155,7 @@
   },
   {
     "title": "Inflación en México es moderada, dice Hacienda; acuerda con supermercados vender jitomate a precio de productor",
-    "summary": "Hacienda califica de moderada la inflación en México. La dependencia acordó con supermercados vender el jitomate a precio de productor.",
+    "summary": "Hacienda califica de moderada la inflación en México. Además, acordó con supermercados vender el jitomate a precio de productor.",
     "link": "https://expansion.mx/economia/2026/12/24/inflacion-en-mexico-es-moderada-dice-hacienda-acuerda-con-supermercados-vender-jitomate-a-precio-de-productor",
     "source": "Expansión",
     "published": "2026-12-24T22:23:02+00:00",
@@ -188,7 +166,7 @@
   },
   {
     "title": "Los bancos tendrán 11 días de cierre en 2027 y estas son las fechas sin servicio",
-    "summary": "Los bancos en México tendrán 11 días de cierre en 2027. Expansión enlista las fechas en las que no habrá servicio.",
+    "summary": "Los bancos en México tendrán 11 días de cierre en 2027. Expansión detalla las fechas sin servicio.",
     "link": "https://expansion.mx/finanzas-personales/2026/12/24/bancos-cierre-2027-fechas-sin-servicio",
     "source": "Expansión",
     "published": "2026-12-24T19:59:41+00:00",
@@ -199,7 +177,7 @@
   },
   {
     "title": "Informalidad laboral sube a 55.4% y se anticipa mayor presión en 2027 por salario mínimo y jornada laboral",
-    "summary": "La informalidad laboral en México subió a 55.4%. Se anticipa mayor presión en 2027 por el alza del salario mínimo y los cambios a la jornada laboral.",
+    "summary": "La informalidad laboral en México subió a 55.4%. Se anticipa mayor presión en 2027 por el salario mínimo y la jornada laboral.",
     "link": "https://expansion.mx/economia/2026/12/24/informalidad-laboral-sube-a-55-4-y-se-anticipa-mayor-presion-en-2027-por-salario-minimo-y-jornada-laboral",
     "source": "Expansión",
     "published": "2026-12-24T19:09:13+00:00",
@@ -210,7 +188,7 @@
   },
   {
     "title": "Aflora Tulum - Bamboo Reception / Arquitectura Mixta",
-    "summary": "A sculptural bamboo skin turns the reception of Aflora Tulum, by Arquitectura Mixta, into an architectural portal. It creates a gradual transition between the surrounding jungle and a residential community shaped by nature, art and contemporary living.",
+    "summary": "A sculptural bamboo skin turns the reception of Aflora Tulum into an architectural portal. It creates a gradual transition between the surrounding jungle and a residential community shaped by nature, art and contemporary living.",
     "link": "https://www.archdaily.com/1190870/aflora-tulum-bamboo-reception-arquitectura-mixta",
     "source": "ArchDaily",
     "published": "2026-12-24T19:00:00+00:00",
@@ -221,7 +199,7 @@
   },
   {
     "title": "Prohíben la venta de los lentes de Meta por riesgos de “grabar a otros sin que se den cuenta”",
-    "summary": "Prohíben la venta de los lentes inteligentes de Meta por el riesgo de grabar a otras personas sin que se den cuenta.",
+    "summary": "Prohíben la venta de los lentes de Meta por el riesgo de que se use el dispositivo para “grabar a otros sin que se den cuenta”, según reporta Expansión.",
     "link": "https://expansion.mx/tecnologia/2026/12/24/prohiben-venta-lentes-meta-paises-bajos-privacidad-multas",
     "source": "Expansión",
     "published": "2026-12-24T18:30:42+00:00",
@@ -232,7 +210,7 @@
   },
   {
     "title": "Slim salió de compras en 2026, fue por empresas en Brasil y Perú y lanzó una apuesta millonaria por el petróleo mexicano",
-    "summary": "Carlos Slim fue de compras en 2026: buscó empresas en Brasil y Perú. También lanzó una apuesta millonaria por el petróleo mexicano.",
+    "summary": "Carlos Slim salió de compras en 2026: fue por empresas en Brasil y Perú. También lanzó una apuesta millonaria por el petróleo mexicano.",
     "link": "https://expansion.mx/empresas/2026/12/24/carlos-slim-compras-empresas-mexico-2026",
     "source": "Expansión",
     "published": "2026-12-24T17:36:26+00:00",
@@ -243,7 +221,7 @@
   },
   {
     "title": "Los regalos que dejan los mercados debajo del árbol de Navidad y cómo aprovecharlos en 2027",
-    "summary": "Los mercados cierran 2026 con acciones más baratas en relación con las ganancias empresariales, bonos con rendimientos difíciles de encontrar en décadas y ganadores inesperados en Wall Street. Para Mauricio Guzmán, de SURA Investments, uno de los grandes regalos del año fue la resiliencia de las utilidades corporativas.",
+    "summary": "Los mercados cierran 2026 con acciones más baratas en relación con las utilidades, bonos con rendimientos difíciles de encontrar en décadas y ganadores inesperados en Wall Street. SURA Investments destaca la resiliencia de las utilidades corporativas pese al conflicto con Irán, la inflación y el alto costo del dinero.",
     "link": "https://www.bloomberglinea.com/mercados/los-regalos-que-dejan-los-mercados-debajo-del-arbol-de-navidad-y-como-aprovecharlos-en-2027/",
     "source": "Bloomberg Línea",
     "published": "2026-12-24T17:00:00+00:00",
@@ -253,8 +231,19 @@
     "light": false
   },
   {
+    "title": "China considera que proyecto de ley de EU sobre los chips \"perjudica gravemente\" las relaciones bilaterales",
+    "summary": "China considera que el proyecto de ley de Estados Unidos sobre los chips “perjudica gravemente” las relaciones bilaterales.",
+    "link": "https://expansion.mx/economia/2026/12/24/china-considera-que-proyecto-de-ley-de-eu-sobre-los-chips-perjudica-gravemente-las-relaciones-bilaterales",
+    "source": "Expansión",
+    "published": "2026-12-24T16:22:50+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 66,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "IBSP II House / Ignacio Rojas Hirigoyen Arquitectos + Leonardo Guzmán Valencia",
-    "summary": "IBSP II is a residence in Matanzas facing the Pacific Ocean, built on a slope of nearly 45° exposed to coastal wind, salinity and sun. Its form responds to those conditions through a system that standardizes certain construction methods without predetermining the architectural result.",
+    "summary": "IBSP II is a residence in Matanzas facing the Pacific, built on a slope of nearly 45° exposed to coastal wind, salinity and solar radiation. The design applies a system that standardizes certain construction methods without predetermining the architectural outcome.",
     "link": "https://www.archdaily.com/1190869/ibsp-ii-house-ignacio-rojas-hirigoyen-arquitectos-plus-leonardo-guzman-valencia",
     "source": "ArchDaily",
     "published": "2026-12-24T15:00:00+00:00",
@@ -264,19 +253,8 @@
     "light": false
   },
   {
-    "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
-    "summary": "Emerging-market stocks and currencies advanced after the US and China agreed to extend their trade truce by six months. The extension eased concerns over global commerce and lifted appetite for riskier assets.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
-    "source": "Bloomberg",
-    "published": "2026-12-24T10:31:09+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
     "title": "De Latam a Itaú: 24 acciones para regalar en Navidad y apostar por América Latina en 2027",
-    "summary": "Bloomberg Línea consultó a especialistas de Citi, Renta 4, Ve por Más, Balanz y XTB sobre las acciones que pondrían bajo el árbol de Navidad con miras a 2027. Entre las elegidas figuran Microsoft, LATAM Airlines y Falabella.",
+    "summary": "Bloomberg Línea consultó a especialistas de Citi, Renta 4, Ve por Más, Balanz y XTB, que eligieron 24 acciones de América Latina y Wall Street con miras a 2027. Entre ellas figuran Microsoft, LATAM Airlines y Falabella.",
     "link": "https://www.bloomberglinea.com/mercados/de-latam-a-itau-24-acciones-para-regalar-en-navidad-y-apostar-por-america-latina-en-2027/",
     "source": "Bloomberg Línea",
     "published": "2026-12-24T08:00:00+00:00",
@@ -287,7 +265,7 @@
   },
   {
     "title": "Ley Rentas: 59.4% seguirá rentando y 5.6% optaría por Airbnb",
-    "summary": "Tras la aprobación de la Ley de Rentas Justas, 59.4% de los arrendadores encuestados en CDMX prevé seguir rentando sus inmuebles. Otro 5.6% optaría por pasarse a Airbnb.",
+    "summary": "Tras la aprobación de la Ley de Rentas Justas, 59.4% de los arrendadores encuestados en CDMX prevé seguir rentando. Otro 5.6% optaría por Airbnb.",
     "link": "https://www.reforma.com/ley-rentas-59-4-seguira-rentando-y-5-6-optaria-por-airbnb/ar3338206",
     "source": "Reforma",
     "published": "2026-12-24T07:25:20-06:00",
@@ -298,7 +276,7 @@
   },
   {
     "title": "Prevén que fusión favorezca al AIFA",
-    "summary": "La Comisión Antimonopolio fijó condiciones a la fusión de Volaris y Viva, como la apertura de nuevas rutas. Esas condiciones podrían beneficiar al AIFA.",
+    "summary": "Las condiciones fijadas por la Comisión Antimonopolio a la fusión de Volaris y Viva, como abrir nuevas rutas, podrían beneficiar al AIFA.",
     "link": "https://www.reforma.com/preven-que-fusion-favorezca-al-aifa/ar3338293",
     "source": "Reforma",
     "published": "2026-12-24T05:01:35-06:00",
@@ -309,7 +287,7 @@
   },
   {
     "title": "Toca deuda pública récord en 30 años",
-    "summary": "La deuda bruta del Sector Público de México pasó de representar 35.1% del PIB a casi 54% en 30 años, un nivel récord para ese periodo.",
+    "summary": "En 30 años, la deuda bruta del Sector Público de México pasó de 35.1% a casi 54% del PIB.",
     "link": "https://www.reforma.com/toca-deuda-publica-record-en-30-anos/ar3338290",
     "source": "Reforma",
     "published": "2026-12-24T05:01:34-06:00",
@@ -317,16 +295,5 @@
     "relevance_score": 74,
     "language": "es",
     "light": true
-  },
-  {
-    "title": "Wall Street sube y recupera terreno antes de Navidad con el impulso de las tecnológicas",
-    "summary": "Wall Street subió el miércoles impulsado por Nvidia y otras tecnológicas: el S&P 500 avanzó 0,82% y el Nasdaq 1,14%. El mayor gasto de los consumidores y la moderación mensual de la inflación subyacente apoyaron el alza, aunque el mercado mantiene sus apuestas por nuevas subidas de tasas de la Fed.",
-    "link": "https://www.bloomberglinea.com/mercados/wall-street-opera-mixto-mientras-inversionistas-evaluan-datos-de-inflacion-y-restricciones-a-chips/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-23T21:02:50+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
   }
 ]

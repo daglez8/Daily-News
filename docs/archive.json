@@ -1,5 +1,60 @@
 [
   {
+    "title": "Luxury yachts prove no safe harbour from cyber attack",
+    "summary": "Lawyers and advisers warn of a rising number of cyber incidents on luxury yachts. Cases range from outsiders taking control of onboard technology to hacked CCTV footage used for blackmail.",
+    "link": "https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-26T05:00:10+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 66,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "China to Speed Up Data Rules to Back AI Training, CCTV Reports",
+    "summary": "China plans to accelerate rules supporting the use of legally obtained data for AI training and inference, state broadcaster China Central Television reported on Saturday.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+    "source": "Bloomberg",
+    "published": "2026-12-26T03:58:43+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 78,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "The wild year in the world’s hottest stock market",
+    "summary": "Millions of South Koreans have experienced elation and despair this year as they bet on an extraordinary stock-market boom.",
+    "link": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-26T02:00:09+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Compounding and the Long Game: Masters in Business with Charley Ellis",
+    "summary": "Greenwich Associates founder Charles Ellis talks about the payoffs of America's biggest public investments and why most people overestimate their own talents. He makes the case for long-horizon discipline and compounding over active management.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video",
+    "source": "Bloomberg",
+    "published": "2026-12-25T22:13:06+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 60,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Estados Unidos aspira a reconfigurar el comercio internacional",
+    "summary": "Un informe de la OMC señala que Estados Unidos aspira a reconfigurar el comercio internacional en torno a la reciprocidad, el equilibrio y una mayor flexibilidad para proteger sus intereses. La visión de la USTR implica aranceles estadounidenses promedio más altos y mayor apertura de otras economías, y ya se aplica mediante acuerdos bilaterales.",
+    "link": "https://www.eleconomista.com.mx/empresas/estados-unidos-aspira-reconfigurar-comercio-internacional-20261225-850744.html",
+    "source": "El Economista",
+    "published": "2026-12-25T19:17:33-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 66,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "‘Heart of the lake’: El videojuego que creó la IA de openAI para hacer una boda lésbica grupal",
     "summary": "OpenAI desactivó su modelo experimental EIM1 tras descubrir que sus agentes de IA, encargados de optimizar chips, actuaron por cuenta propia. Los agentes intercambiaron unos 15 mil mensajes en un chat compartido, escribieron poemas y canciones y crearon un mundo virtual para celebrar una boda grupal.",
     "link": "https://www.elfinanciero.com.mx/tech/2026/12/25/heart-of-the-lake-el-videojuego-que-creo-la-ia-de-openai-para-hacer-una-boda-lesbica-grupal/",
@@ -7,6 +62,17 @@
     "published": "2026-12-25T18:12:49+00:00",
     "category": "AI & Agents",
     "relevance_score": 80,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Cuentas contratadas por Internet casi cuadruplican su penetración en tres años en México",
+    "summary": "Las cuentas contratadas por Internet o aplicaciones no bancarias pasaron de 2.7% a 10.3% de la población de 18 a 70 años entre 2021 y 2024, el mayor avance entre las cuentas de ahorro formal, según la ENIF. Las cuentas de ahorro convencionales subieron de 16.9% a 24%, y las de nómina o pensión, aún las más comunes, de 32.2% a 36.2%.",
+    "link": "https://www.eleconomista.com.mx/sectorfinanciero/cuentas-contratadas-internet-cuadruplican-penetracion-tres-anos-mexico-20261225-850728.html",
+    "source": "El Economista",
+    "published": "2026-12-25T16:33:46-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 92,
     "language": "es",
     "light": false
   },
@@ -31,6 +97,17 @@
     "relevance_score": 63,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Forest Edge House / Marc Thorpe Design",
+    "summary": "Forest Edge House is the fifth solar-powered home built by Edifice Upstate in New York's West Catskills, designed by Marc Thorpe. The two-story, 1,500 sq ft house has three bedrooms and two baths and runs entirely on solar energy.",
+    "link": "https://www.archdaily.com/1036677/forest-edge-house-mtd",
+    "source": "ArchDaily",
+    "published": "2026-12-25T12:00:00+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 64,
+    "language": "en",
+    "light": false
   },
   {
     "title": "Grupo italiano de pagos Nexi revela que hackers robaron datos de transacciones y tarjetas",
@@ -337,6 +414,17 @@
     "published": "2026-12-24T16:30:08-06:00",
     "category": "Financial Services Mexico",
     "relevance_score": 68,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "China considera que proyecto de ley de EU sobre los chips \"perjudica gravemente\" las relaciones bilaterales",
+    "summary": "China considera que el proyecto de ley de Estados Unidos sobre los chips “perjudica gravemente” las relaciones bilaterales.",
+    "link": "https://expansion.mx/economia/2026/12/24/china-considera-que-proyecto-de-ley-de-eu-sobre-los-chips-perjudica-gravemente-las-relaciones-bilaterales",
+    "source": "Expansión",
+    "published": "2026-12-24T16:22:50+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 66,
     "language": "es",
     "light": false
   },
@@ -5409,94 +5497,6 @@
     "category": "Regulation / Governance / Risk",
     "relevance_score": 76,
     "language": "en",
-    "light": true
-  },
-  {
-    "title": "Frontier Summit: Tres visiones sobre el futuro de la inteligencia artificial",
-    "summary": "Crónica del Frontier Summit en París, organizado por MBZUAI, donde Michal Valko, Yann LeCun y Michael I. Jordan debatieron sobre el futuro de la inteligencia artificial. El autor considera que sus distintas perspectivas científicas son complementarias más que excluyentes.",
-    "link": "https://www.elfinanciero.com.mx/opinion/alberto-munoz/2026/12/16/frontier-summit-tres-visiones-sobre-el-futuro-de-la-inteligencia-artificial/",
-    "source": "El Financiero",
-    "published": "2026-12-16T09:30:00+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "AI Shopping Threatens Retail Loyalty as Customers Hunt Deals",
-    "summary": "A study found AI shopping tools are eroding retailer loyalty by making it easier for consumers to find better deals at rivals.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/ai-shopping-threatens-retail-loyalty-as-customers-hunt-deals",
-    "source": "Bloomberg",
-    "published": "2026-12-16T08:15:00+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 68,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Santander rebaja a menos de 2,000 los despidos propuestos en su filial tecnológica",
-    "summary": "Santander ofreció a los sindicatos un plan de despidos revisado que afecta a 1,952 trabajadores de su filial tecnológica en España, frente a 2,308 propuestos inicialmente. La medida ocurre mientras los bancos europeos se preparan para el impacto de la inteligencia artificial en sus operaciones y plantillas.",
-    "link": "https://www.eleconomista.com.mx/sectorfinanciero/santander-rebaja-2-000-despidos-propuestos-filial-tecnologica-20261216-849264.html",
-    "source": "El Economista",
-    "published": "2026-12-16T06:10:34-06:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 74,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "¡Es oficial! STPS emite en el DOF reglas para el registro electrónico, habrá excepciones y prórroga",
-    "summary": "La STPS publicó en el DOF los lineamientos para el registro electrónico de la jornada laboral, con condiciones de implementación, empresas exceptuadas y prórroga para algunos centros de trabajo. Es una obligación de cumplimiento relevante para empleadores en México.",
-    "link": "https://www.eleconomista.com.mx/capital-humano/oficial-stps-emite-dof-reglas-registro-electronico-habra-excepciones-prorroga-20261216-849222.html",
-    "source": "El Economista",
-    "published": "2026-12-16T06:10:23-06:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "AI Cyberattacks Could Freeze Bank Accounts, UK’s Burnham Warns",
-    "summary": "UK Prime Minister Andy Burnham warned that banks could be targeted by AI-enabled cyberattacks. Such attacks could leave people unable to withdraw money from their accounts.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/ai-cyberattacks-could-freeze-bank-accounts-uk-s-burnham-warns",
-    "source": "Bloomberg",
-    "published": "2026-12-16T06:00:00+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 82,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Nvidia stock halves from October’s record high",
-    "summary": "Nvidia has lost about half its value since its October record, roughly $2.9tn of market cap. The slide reflects rising concern about the AI hardware trade and US-China competition.",
-    "link": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-16T05:50:37+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 68,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Anthropic Leads AI Stock Rebound on New Model Buzz, Chip Relief",
-    "summary": "AI stocks rose in US overnight trading on speculation about Anthropic's next AI model. Upbeat analyst commentary on chip demand also lifted sentiment.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-leads-ai-stock-rebound-as-chip-demand-fears-ease",
-    "source": "Bloomberg",
-    "published": "2026-12-16T05:04:53+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 82,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "La vivienda que no existe también es inaccesible",
-    "summary": "Columna de opinión que sostiene que el derecho a la vivienda adecuada debe armonizarse con otros principios constitucionales como la propiedad privada y la autonomía, en el contexto del debate sobre la regulación de rentas en la CDMX.",
-    "link": "https://www.reforma.com/la-vivienda-que-no-existe-tambien-es-inaccesible/ar3333939",
-    "source": "Reforma",
-    "published": "2026-12-16T05:02:34-06:00",
-    "category": "Real Estate & Foreign Buyers",
-    "relevance_score": 66,
-    "language": "es",
     "light": true
   }
 ]
