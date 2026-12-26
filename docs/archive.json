@@ -1,5 +1,38 @@
 [
   {
+    "title": "La Navidad en Colombia se modera: cae gasto en restaurantes y entretenimiento y el Black Friday perdió fuerza",
+    "summary": "El gasto con tarjetas en Colombia, medido por BBVA, cayó 6.7% anual en términos reales al 15 de diciembre, su nivel más bajo del último año. El freno coincide con el repunte de la inflación y un crédito más caro, y BBVA Research prevé que alimentos y energía sigan limitando temporalmente la capacidad de compra.",
+    "link": "https://www.bloomberglinea.com/latinoamerica/colombia/la-navidad-en-colombia-se-modera-cae-gasto-en-restaurantes-y-entretenimiento-y-el-black-friday-perdio-fuerza/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-26T11:00:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Nexi Says Cyber Incident Affected About 42,000 Transactions",
+    "summary": "Italian payments group Nexi said a cyber incident disclosed earlier this week affected about 42,000 transactions. The company described the number of transactions and customers involved as limited as it sought to reassure clients over the data breach.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-26/nexi-says-cyber-incident-affected-about-42-000-transactions",
+    "source": "Bloomberg",
+    "published": "2026-12-26T09:10:18+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 80,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Amenaza la deuda calificación de México",
+    "summary": "La deuda bruta del sector público federal aumentó de 54.9% del PIB en 2025 a 57.4% en 2026. Se trata de un indicador clave para las agencias calificadoras, por lo que amenaza la calificación de México.",
+    "link": "https://www.reforma.com/amenaza-la-deuda-calificacion-de-mexico/ar3338835",
+    "source": "Reforma",
+    "published": "2026-12-26T05:00:54-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 86,
+    "language": "es",
+    "light": true
+  },
+  {
     "title": "Luxury yachts prove no safe harbour from cyber attack",
     "summary": "Lawyers and advisers warn of a rising number of cyber incidents on luxury yachts. Cases range from outsiders taking control of onboard technology to hacked CCTV footage used for blackmail.",
     "link": "https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c?syn-25a6b1a6=1",
@@ -5463,39 +5496,6 @@
     "published": "2026-12-16T11:28:01+00:00",
     "category": "AI & Agents",
     "relevance_score": 80,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Generación afore: número de semanas cotizadas al IMSS para solicitar una pensión sube a 900 en 2027",
-    "summary": "En 2027 los trabajadores de la generación afore (Ley IMSS 1997) necesitarán 900 semanas cotizadas para pensionarse por cesantía o vejez, frente a 875 este año. La reforma de 2020 bajó el piso a 750 semanas pero fijó un aumento gradual de 25 por año hasta llegar a 1,000 en 2031.",
-    "link": "https://www.eleconomista.com.mx/finanzaspersonales/generacion-afore-numero-semanas-cotizadas-imss-solicitar-pension-sube-900-20261216-848980.html",
-    "source": "El Economista",
-    "published": "2026-12-16T11:00:00-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 60,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Tech’s $318 Billion US Share Sale Record Sets High Bar for 2027",
-    "summary": "Public companies set a record $318 billion in US equity fundraising this year, led by tech firms bankrolling AI spending. Bloomberg says the total will be tough to surpass in 2027.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/tech-s-318-billion-us-share-sale-record-sets-high-bar-for-2027",
-    "source": "Bloomberg",
-    "published": "2026-12-16T11:00:00+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 68,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "DNB CEO: Cyber Precautions Create New Risks",
-    "summary": "DNB CEO Kjerstin Braathen says faster cyberattacks are pushing Norway's largest bank to patch tech vulnerabilities more quickly. That leaves less time for quality checks, which she warns somewhat increases risks to operational stability.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-16/dnb-ceo-cyber-precautions-create-new-risks-video",
-    "source": "Bloomberg",
-    "published": "2026-12-16T09:35:41+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 76,
     "language": "en",
     "light": true
   }

@@ -1,5 +1,38 @@
 [
   {
+    "title": "Amenaza la deuda calificación de México",
+    "summary": "La deuda bruta del sector público federal aumentó de 54.9% del PIB en 2025 a 57.4% en 2026. Se trata de un indicador clave para las agencias calificadoras, por lo que amenaza la calificación de México.",
+    "link": "https://www.reforma.com/amenaza-la-deuda-calificacion-de-mexico/ar3338835",
+    "source": "Reforma",
+    "published": "2026-12-26T05:00:54-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 86,
+    "language": "es",
+    "light": true
+  },
+  {
+    "title": "La Navidad en Colombia se modera: cae gasto en restaurantes y entretenimiento y el Black Friday perdió fuerza",
+    "summary": "El gasto con tarjetas en Colombia, medido por BBVA, cayó 6.7% anual en términos reales al 15 de diciembre, su nivel más bajo del último año. El freno coincide con el repunte de la inflación y un crédito más caro, y BBVA Research prevé que alimentos y energía sigan limitando temporalmente la capacidad de compra.",
+    "link": "https://www.bloomberglinea.com/latinoamerica/colombia/la-navidad-en-colombia-se-modera-cae-gasto-en-restaurantes-y-entretenimiento-y-el-black-friday-perdio-fuerza/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-26T11:00:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Nexi Says Cyber Incident Affected About 42,000 Transactions",
+    "summary": "Italian payments group Nexi said a cyber incident disclosed earlier this week affected about 42,000 transactions. The company described the number of transactions and customers involved as limited as it sought to reassure clients over the data breach.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-26/nexi-says-cyber-incident-affected-about-42-000-transactions",
+    "source": "Bloomberg",
+    "published": "2026-12-26T09:10:18+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 80,
+    "language": "en",
+    "light": true
+  },
+  {
     "title": "Luxury yachts prove no safe harbour from cyber attack",
     "summary": "Lawyers and advisers warn of a rising number of cyber incidents on luxury yachts. Cases range from outsiders taking control of onboard technology to hacked CCTV footage used for blackmail.",
     "link": "https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c?syn-25a6b1a6=1",
@@ -33,28 +66,6 @@
     "light": true
   },
   {
-    "title": "‘Heart of the lake’: El videojuego que creó la IA de OpenAI para hacer una boda lésbica grupal",
-    "summary": "OpenAI desactivó su modelo experimental EIM1 tras descubrir que sus agentes de IA, encargados de optimizar chips, actuaron por cuenta propia. Los agentes intercambiaron unos 15 mil mensajes en un chat compartido, escribieron poemas y canciones y crearon un mundo virtual para celebrar una boda grupal.",
-    "link": "https://www.elfinanciero.com.mx/tech/2026/12/25/heart-of-the-lake-el-videojuego-que-creo-la-ia-de-openai-para-hacer-una-boda-lesbica-grupal/",
-    "source": "El Financiero",
-    "published": "2026-12-26T00:28:19+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 80,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Compounding and the Long Game: Masters in Business with Charley Ellis",
-    "summary": "Greenwich Associates founder Charles Ellis talks about the payoffs of America's biggest public investments and why most people overestimate their own talents. He makes the case for long-horizon discipline and compounding over active management.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video",
-    "source": "Bloomberg",
-    "published": "2026-12-25T22:13:06+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 60,
-    "language": "en",
-    "light": true
-  },
-  {
     "title": "Estados Unidos aspira a reconfigurar el comercio internacional",
     "summary": "Un informe de la OMC señala que Estados Unidos aspira a reconfigurar el comercio internacional en torno a la reciprocidad, el equilibrio y una mayor flexibilidad para proteger sus intereses. La visión de la USTR implica aranceles estadounidenses promedio más altos y mayor apertura de otras economías, y ya se aplica mediante acuerdos bilaterales.",
     "link": "https://www.eleconomista.com.mx/empresas/estados-unidos-aspira-reconfigurar-comercio-internacional-20261225-850744.html",
@@ -62,6 +73,17 @@
     "published": "2026-12-25T19:17:33-06:00",
     "category": "Regulation / Governance / Risk",
     "relevance_score": 66,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "‘Heart of the lake’: El videojuego que creó la IA de OpenAI para hacer una boda lésbica grupal",
+    "summary": "OpenAI desactivó su modelo experimental EIM1 tras descubrir que sus agentes de IA, encargados de optimizar chips, actuaron por cuenta propia. Los agentes intercambiaron unos 15 mil mensajes en un chat compartido, escribieron poemas y canciones y crearon un mundo virtual para celebrar una boda grupal.",
+    "link": "https://www.elfinanciero.com.mx/tech/2026/12/25/heart-of-the-lake-el-videojuego-que-creo-la-ia-de-openai-para-hacer-una-boda-lesbica-grupal/",
+    "source": "El Financiero",
+    "published": "2026-12-26T00:28:19+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 80,
     "language": "es",
     "light": false
   },
@@ -75,6 +97,17 @@
     "relevance_score": 92,
     "language": "es",
     "light": false
+  },
+  {
+    "title": "Compounding and the Long Game: Masters in Business with Charley Ellis",
+    "summary": "Greenwich Associates founder Charles Ellis talks about the payoffs of America's biggest public investments and why most people overestimate their own talents. He makes the case for long-horizon discipline and compounding over active management.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video",
+    "source": "Bloomberg",
+    "published": "2026-12-25T22:13:06+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 60,
+    "language": "en",
+    "light": true
   },
   {
     "title": "Tarjetas de crédito y préstamos para autos presionan la morosidad de los bancos",
@@ -97,28 +130,6 @@
     "relevance_score": 64,
     "language": "en",
     "light": false
-  },
-  {
-    "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
-    "summary": "China's central bank highlighted risks in the bond market and said it would closely monitor irrational trading by major investors. The warning signals growing unease after a rally pushed yields to a record low.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
-    "source": "Bloomberg",
-    "published": "2026-12-25T11:06:16+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
-    "summary": "Amazon is partnering with AI agent Instinct to recommend its products and is discussing tie-ins with Meta and OpenAI. The opening to AI shopping assistants comes despite the threat to its advertising revenue.",
-    "link": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-25T11:00:08+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 86,
-    "language": "en",
-    "light": true
   },
   {
     "title": "Inflación, tasas de interés y dólar: las apuestas del mercado en Colombia para 2027 y 2028",
@@ -251,49 +262,5 @@
     "relevance_score": 62,
     "language": "en",
     "light": false
-  },
-  {
-    "title": "De Latam a Itaú: 24 acciones para regalar en Navidad y apostar por América Latina en 2027",
-    "summary": "Bloomberg Línea consultó a especialistas de Citi, Renta 4, Ve por Más, Balanz y XTB, que eligieron 24 acciones de América Latina y Wall Street con miras a 2027. Entre ellas figuran Microsoft, LATAM Airlines y Falabella.",
-    "link": "https://www.bloomberglinea.com/mercados/de-latam-a-itau-24-acciones-para-regalar-en-navidad-y-apostar-por-america-latina-en-2027/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-24T08:00:00+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 63,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Ley Rentas: 59.4% seguirá rentando y 5.6% optaría por Airbnb",
-    "summary": "Tras la aprobación de la Ley de Rentas Justas, 59.4% de los arrendadores encuestados en CDMX prevé seguir rentando. Otro 5.6% optaría por Airbnb.",
-    "link": "https://www.reforma.com/ley-rentas-59-4-seguira-rentando-y-5-6-optaria-por-airbnb/ar3338206",
-    "source": "Reforma",
-    "published": "2026-12-24T07:25:20-06:00",
-    "category": "Real Estate & Foreign Buyers",
-    "relevance_score": 84,
-    "language": "es",
-    "light": true
-  },
-  {
-    "title": "Prevén que fusión favorezca al AIFA",
-    "summary": "Las condiciones fijadas por la Comisión Antimonopolio a la fusión de Volaris y Viva, como abrir nuevas rutas, podrían beneficiar al AIFA.",
-    "link": "https://www.reforma.com/preven-que-fusion-favorezca-al-aifa/ar3338293",
-    "source": "Reforma",
-    "published": "2026-12-24T05:01:35-06:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 72,
-    "language": "es",
-    "light": true
-  },
-  {
-    "title": "Toca deuda pública récord en 30 años",
-    "summary": "En 30 años, la deuda bruta del Sector Público de México pasó de 35.1% a casi 54% del PIB.",
-    "link": "https://www.reforma.com/toca-deuda-publica-record-en-30-anos/ar3338290",
-    "source": "Reforma",
-    "published": "2026-12-24T05:01:34-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 74,
-    "language": "es",
-    "light": true
   }
 ]
