@@ -1,5 +1,82 @@
 [
   {
+    "title": "Can America beat China in open AI models?",
+    "summary": "The Economist asks whether America can beat China in open AI models. Amazon, Nvidia and others are taking up the fight.",
+    "link": "https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
+    "source": "The Economist",
+    "published": "2026-12-27T17:29:32+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 84,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "AI debt insurance cost surges to record level",
+    "summary": "The cost of credit default swaps linked to AI debt has climbed to a record level. It has risen throughout the year and reached new highs in recent weeks, according to the FT.",
+    "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-27T17:00:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 86,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "ChatGPT’s Memory Feature Raises Privacy Concerns",
+    "summary": "Bloomberg's Davey Alba discusses her reporting on how ChatGPT's memory feature retains sensitive personal information, including details about users' health and relationships. She examines how aware users are of the data collection and the implications for advertising, legal proceedings and unauthorized disclosure.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-27/chatgpt-s-memory-feature-raises-privacy-concerns-video",
+    "source": "Bloomberg",
+    "published": "2026-12-27T14:52:45+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 80,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Intensa actividad del segmento MICE para el Caribe mexicano en 2027",
+    "summary": "Cancún, Riviera Maya, Tulum y Cozumel tienen confirmados al menos 15 congresos y convenciones internacionales para 2027. El segmento aporta 7.83% del PIB de Quintana Roo y una derrama estimada de más de 700 millones de dólares al año. MPI estima que 30% de la ocupación hotelera del destino proviene de grupos y convenciones.",
+    "link": "https://www.eleconomista.com.mx/estados/intensa-actividad-segmento-mice-caribe-mexicano-20261227-850830.html",
+    "source": "El Economista",
+    "published": "2026-12-27T12:31:40-06:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 64,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Estados Unidos activa dos mecanismos laborales contra Jumex y Javid de México; suman 57 casos en el T-MEC",
+    "summary": "Estados Unidos activó dos Mecanismos Laborales de Respuesta Rápida del T-MEC contra Javid de México y Jugomex, razón social de Jumex, por presuntas violaciones a la libertad sindical y la negociación colectiva. También ordenó suspender la liquidación de las mercancías de ambas plantas. Suman 57 casos desde la entrada en vigor del tratado.",
+    "link": "https://www.eleconomista.com.mx/empresas/estados-unidos-activa-dos-mecanismos-laborales-jumex-javid-mexico-suman-57-casos-t-mec-20261227-850828.html",
+    "source": "El Economista",
+    "published": "2026-12-27T12:05:58-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Wass House / Studio MM Architect",
+    "summary": "Studio MM Architect renovated a gabled house in Accord, New York, turning it into a multi-volume home with a courtyard and pool. It sits in a sloping meadow surrounded by dense forest and was designed for a creative couple to host children and future grandchildren.",
+    "link": "https://www.archdaily.com/1037210/wass-house-studio-mm-architect",
+    "source": "ArchDaily",
+    "published": "2026-12-27T11:00:00+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 62,
+    "language": "en",
+    "light": false
+  },
+  {
+    "title": "Propósitos 2027: no dejes tu retiro al azar y registra tu cuenta afore",
+    "summary": "Más de 17 millones de cuentas seguían asignadas a una afore al cierre de septiembre de 2026 sin que sus titulares hubieran formalizado el registro, según la Consar. El primer paso recomendado para 2027 es identificar qué afore administra la cuenta y registrarla en la que más convenga.",
+    "link": "https://www.eleconomista.com.mx/finanzaspersonales/propositos-2027-dejes-retiro-azar-registra-cuenta-afore-20261227-850751.html",
+    "source": "El Economista",
+    "published": "2026-12-27T10:00:00-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 70,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Por qué el nuevo 4x1.000 sí podría funcionar donde fracasó la reforma de 2022",
     "summary": "La Ley de Rescate Económico de Colombia permitirá desde 2027 mover dinero entre cuentas propias en distintas entidades sin pagar el 4x1.000. Camilo Poveda, CEO de Mono, sostiene que esta vez sí funcionará porque los bancos podrán monitorear los traslados entre cuentas de un mismo titular sin depender de la interoperabilidad que exigía la reforma de 2022.",
     "link": "https://www.bloomberglinea.com/latinoamerica/colombia/por-que-el-nuevo-4x1000-si-podria-funcionar-donde-fracaso-la-reforma-de-2022/",
@@ -7,6 +84,28 @@
     "published": "2026-12-27T10:00:00+00:00",
     "category": "Regulation / Governance / Risk",
     "relevance_score": 72,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "La deuda crece y también la dependencia alimentaria",
+    "summary": "México destinará 1.575 billones de pesos en 2027 al costo financiero de la deuda pública, casi 15 de cada 100 pesos del presupuesto federal. En paralelo crece la dependencia alimentaria: entre enero y noviembre de 2026 el país importó 23.61 millones de toneladas de maíz, 5.3% más que un año antes.",
+    "link": "https://www.eleconomista.com.mx/opinion/deuda-crece-dependencia-alimentaria-20261227-850822.html",
+    "source": "El Economista",
+    "published": "2026-12-27T09:36:41-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 68,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "¿Terminaste de pagar tu crédito Fovissste? Así puedes cancelar la hipoteca de tu vivienda",
+    "summary": "Liquidar un crédito Fovissste no elimina por sí mismo la inscripción de la garantía hipotecaria: hay que cancelar la hipoteca ante el Registro Público de la Propiedad. Con la Constancia de Finiquito, el trámite puede hacerse ante notario o por la vía administrativa, esta última solo en las entidades cuya legislación lo permite.",
+    "link": "https://www.eleconomista.com.mx/econohabitat/terminaste-pagar-credito-fovissste-asi-puedes-cancelar-hipoteca-vivienda-20261227-850771.html",
+    "source": "El Economista",
+    "published": "2026-12-27T09:00:00-06:00",
+    "category": "Mortgage / Housing Finance",
+    "relevance_score": 84,
     "language": "es",
     "light": false
   },
@@ -5399,104 +5498,5 @@
     "relevance_score": 70,
     "language": "en",
     "light": true
-  },
-  {
-    "title": "Menos del 10% de proyectos tecnológicos se materializan en México: Gobierno alista fondo millonario para impulsarlos",
-    "summary": "Menos del 10% de los proyectos tecnológicos en México llegan a materializarse. El gobierno prepara un fondo millonario para impulsarlos.",
-    "link": "https://expansion.mx/tecnologia/2026/12/16/mexico-innovacion-tecnologica-500-mdp-convocatoria-2027",
-    "source": "Expansión",
-    "published": "2026-12-16T21:09:08+00:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 60,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Chinese researcher uses OpenAI’s new model to find cracks in encryption",
-    "summary": "A Chinese researcher says he used OpenAI's new model to find a theoretical attack on elliptic curve encryption, which underpins modern digital systems. The case raises AI-cybersecurity concerns.",
-    "link": "https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-16T20:25:34+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "AMIS rechaza investigación de Comisión Nacional Antimonopolio; niega barreras de competencia en gastos médicos",
-    "summary": "La AMIS rechazó la investigación de la Comisión Nacional Antimonopolio sobre seguros de gastos médicos. La asociación niega que existan barreras a la competencia en el sector.",
-    "link": "https://expansion.mx/economia/2026/12/16/amis-rechaza-investigacion-de-comision-nacional-antimonopolio-niega-barreras-de-competencia-en-gastos-medicos",
-    "source": "Expansión",
-    "published": "2026-12-16T20:14:36+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "The Race to Control AI Has Less Than A Year Left, Ex-Cyber Director Says",
-    "summary": "A former US cyber director says the race to control AI has less than a year left — a matter of months, not years.",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-12-16/the-race-to-control-ai-has-less-than-a-year-left-ex-cyber-director-says",
-    "source": "Bloomberg",
-    "published": "2026-12-16T18:38:46+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Cuatro estados de EU demandan a las principales empresas de IA estadounidenses y chinas: ¿Qué piden?",
-    "summary": "Fiscales generales de Rhode Island, Kentucky, Nuevo México y Nuevo Hampshire demandaron a OpenAI, Anthropic, Meta, Google, SpaceX y a las chinas Alibaba, DeepSeek, Moonshot AI y Z.ai por desarrollar modelos cada vez más avanzados sin atender riesgos de seguridad. Piden supervisión independiente, responsabilidad objetiva por daños de modelos de alto riesgo y protección a denunciantes.",
-    "link": "https://www.elfinanciero.com.mx/mundo/2026/12/16/cuatro-estados-de-eu-demandan-a-las-principales-empresas-de-ia-estadounidenses-y-chinas-que-piden/",
-    "source": "El Financiero",
-    "published": "2026-12-16T18:35:25+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 80,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Ley de Rentas Justas en CDMX: ¿Hasta cuánto pueden aumentarte el alquiler por año?",
-    "summary": "El Congreso de la CDMX aprobó con 47 votos a favor y 17 en contra la Ley de Rentas Justas impulsada por Clara Brugada, que limita los aumentos de alquiler a uno por año y sin superar la inflación del año anterior. La medida busca frenar la gentrificación y el desplazamiento de familias, en medio de protestas por los desalojos.",
-    "link": "https://www.elfinanciero.com.mx/cdmx/2026/12/16/ley-de-rentas-justas-en-cdmx-hasta-cuanto-pueden-aumentarte-el-alquiler-por-ano/",
-    "source": "El Financiero",
-    "published": "2026-12-16T18:27:02+00:00",
-    "category": "Mortgage / Housing Finance",
-    "relevance_score": 84,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Felipe Calderón critica Ley de Rentas Justas: ‘Se encarecerá la vivienda disponible’",
-    "summary": "El expresidente Felipe Calderón criticó la Ley de Rentas Justas de la CDMX, argumentando que la sobrerregulación y la prohibición de aumentos reales inhibirán la construcción de vivienda para renta. Según él, esto encarecerá la vivienda disponible, como ocurrió con una disposición similar en las décadas de 1970 y 1980.",
-    "link": "https://www.elfinanciero.com.mx/cdmx/2026/12/16/felipe-calderon-critica-ley-de-rentas-justas-se-encarecera-la-vivienda-disponible/",
-    "source": "El Financiero",
-    "published": "2026-12-16T18:19:40+00:00",
-    "category": "Real Estate & Foreign Buyers",
-    "relevance_score": 72,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "La batalla contra el fraude cambió de arena",
-    "summary": "El fraude financiero migró de vulnerar sistemas bancarios a manipular directamente al cliente mediante ingeniería social. Según Banco Plata, hasta el 90% de los casos de fraude que atiende involucran una llamada telefónica, lo que obliga a la banca a replantear su estrategia de prevención.",
-    "link": "https://www.elfinanciero.com.mx/mundo-empresa/2026/12/16/la-batalla-contra-el-fraude-cambio-de-arena/",
-    "source": "El Financiero",
-    "published": "2026-12-16T17:53:04+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 78,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "CNA investiga mercado de seguros de gastos médicos y hospitales privados ante indicios de falta de competencia",
-    "summary": "La Comisión Nacional Antimonopolio investiga el mercado de seguros de gastos médicos mayores y hospitales privados por indicios de falta de competencia. La indagatoria apunta a posibles barreras en el sector asegurador mexicano.",
-    "link": "https://expansion.mx/economia/2026/12/16/cna-investiga-mercado-de-seguros-de-gastos-medicos-y-hospitales-privados-ante-indicios-de-falta-de-competencia",
-    "source": "Expansión",
-    "published": "2026-12-16T17:42:14+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
   }
 ]
