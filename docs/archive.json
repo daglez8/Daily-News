@@ -1,5 +1,115 @@
 [
   {
+    "title": "Wall Street’s value stocks beat growth by widest margin in decades",
+    "summary": "Value stocks have beaten growth stocks by their widest margin in decades, according to the FT. Shares seen as protection against downturns have soared as the AI rally has unwound.",
+    "link": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-27T05:00:20+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 74,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
+    "summary": "Pablo Hernández de Cos takes the helm of the European Central Bank in February facing what the FT calls a “baptism of fire” over public debt and inflation. Economists polled by the paper cite a potential sovereign debt crisis among his biggest challenges.",
+    "link": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-27T05:00:20+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 68,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Inside Ukraine’s $12bn scam call centre industry",
+    "summary": "The FT looks inside Ukraine's scam call centre industry, which it puts at $12bn. It follows Dmytro, who took what looked like an ordinary corporate office job and found himself in a criminal underworld.",
+    "link": "https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-27T05:00:11+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "South Korea’s Yonsei University Says Hack Exposed Bank Details",
+    "summary": "South Korea's Yonsei University has asked Seoul police to investigate a data breach. The hack exposed national ID numbers, bank account numbers and military service records.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-27/south-korea-s-yonsei-university-says-hack-exposed-bank-details",
+    "source": "Bloomberg",
+    "published": "2026-12-27T03:32:46+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 62,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "China Payment Accounts Hit in Christmas Eve Cyberattacks: Caixin",
+    "summary": "Hackers using AI tools attacked settlement accounts linked to more than 50 third-party payment institutions in China on Christmas Eve, Caixin reported, citing industry sources. One company lost several million yuan.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin",
+    "source": "Bloomberg",
+    "published": "2026-12-27T02:53:41+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 84,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry",
+    "summary": "SK Hynix has begun mass-producing HBM4E, its next generation of high-bandwidth memory, ahead of schedule. The move comes as competition with Samsung intensifies in the race to supply makers of AI accelerators.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
+    "source": "Bloomberg",
+    "published": "2026-12-27T02:16:55+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 72,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "China’s Industrial Profits Rise 14.8% on Continued Demand for AI",
+    "summary": "China's industrial profits rose 14.8% in the first 11 months of 2026 from a year earlier, according to the National Bureau of Statistics. Sustained demand for AI-related equipment supported the gain.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai",
+    "source": "Bloomberg",
+    "published": "2026-12-27T02:08:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 66,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Forget humanoids for routine factory work, says Japanese robotics boss",
+    "summary": "The chief of Kawasaki Heavy Industries says humanoid robots should be forgotten for routine factory work. Robots' ability to shake up manufacturing is far from certain, according to the executive.",
+    "link": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-27T02:00:10+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 66,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Inteligencia artificial busca detectar el cansancio de los pilotos antes de que comprometa un vuelo",
+    "summary": "Investigadores checos liderados por la Universidad Tecnológica de Brno, con la colaboración de Lockheed Martin, desarrollan una aplicación de IA que busca detectar la fatiga de los pilotos por el sonido de su voz. Según un estudio de la ECA entre 7,200 pilotos europeos, más de tres de cada cuatro dicen haber sufrido microsueños recientemente y casi uno de cada cuatro ha estado al mando cansado sin informarlo.",
+    "link": "https://www.eleconomista.com.mx/tecnologia/inteligencia-artificial-busca-detectar-cansancio-pilotos-comprometa-vuelo-20261226-850742.html",
+    "source": "El Economista",
+    "published": "2026-12-26T18:00:00-06:00",
+    "category": "AI & Agents",
+    "relevance_score": 68,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Afirma SHCP que deuda de 56.4% del PIB es sostenible",
+    "summary": "La SHCP afirmó que la deuda pública de México, de 56.4% del PIB, es sostenible. Según la dependencia, se ubica en niveles congruentes con la capacidad de pago del país.",
+    "link": "https://www.reforma.com/afirma-shcp-que-deuda-de-56-4-del-pib-es-sostenible/ar3339068",
+    "source": "Reforma",
+    "published": "2026-12-26T17:31:57-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 82,
+    "language": "es",
+    "light": true
+  },
+  {
     "title": "El negocio de los fideicomisos crece bajo la lupa de Banxico y el GAFI",
     "summary": "La industria fiduciaria mexicana, que administraba 11.2 billones de pesos al cierre de octubre según la CNBV, enfrentará en 2027 mayores exigencias contra el lavado de dinero por una nueva circular de Banxico y las observaciones del GAFI. Los bancos deberán identificar a los beneficiarios finales y el origen de los recursos. Tras la salida de CIBanco, Actinver, Invex y Multiva concentran 39.7% del patrimonio en fideicomisos.",
     "link": "https://expansion.mx/economia/2026/12/26/el-negocio-de-los-fideicomisos-crece-bajo-la-lupa-de-banxico-y-el-gafi",
@@ -20,6 +130,17 @@
     "relevance_score": 82,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "La multimillonaria heredera de una empresa de papas fritas quiere abandonar la empresa por tensiones familiares",
+    "summary": "Eleanor McCain, dueña de 9% de la sociedad matriz de McCain Foods, demandó este año a la sociedad de cartera familiar. Alega que el consejo y sus parientes accionistas la marginaron cuando intentó asumir un papel más activo. El caso ilustra las tensiones de gobierno corporativo en las empresas familiares.",
+    "link": "https://www.bloomberglinea.com/negocios/la-multimillonaria-heredera-de-una-empresa-de-papas-fritas-quiere-abandonar-la-empresa-por-tensiones-familiares/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-26T13:54:33+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 66,
+    "language": "es",
+    "light": false
   },
   {
     "title": "Konecta, Lenders Find Deal to Cut €1.1 Billion Debt, Raise Money",
@@ -5377,126 +5498,5 @@
     "relevance_score": 62,
     "language": "es",
     "light": false
-  },
-  {
-    "title": "Google to Pay $1 Billion, Let Schools Limit AI in Searches",
-    "summary": "Google agreed to pay a $1 billion penalty and let parents and schools opt out of its AI tools as part of a settlement with the FTC, the main US privacy regulator.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal",
-    "source": "Bloomberg",
-    "published": "2026-12-16T16:49:54+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Top Fed official warns of threat to financial stability from AI boom",
-    "summary": "Fed vice-chair for supervision Michelle Bowman warned that the AI boom poses a threat to financial stability. Equities could tumble if returns on tech investments fall short.",
-    "link": "https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-16T16:29:09+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 82,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Altria, Japan Tobacco Sweeten Imperial Bid to £28.5 Billion",
-    "summary": "Altria and Japan Tobacco submitted a sweetened £28.5 billion ($36.3 billion) offer for Imperial Brands after two earlier bids were rejected.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/altria-japan-tobacco-offer-28-5-billion-for-imperial-brands",
-    "source": "Bloomberg",
-    "published": "2026-12-16T16:17:50+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "La Cepal eleva a 2.3% su previsión de crecimiento para México en 2027",
-    "summary": "La Cepal elevó a 2.3% su previsión de crecimiento económico para México en 2027.",
-    "link": "https://expansion.mx/economia/2026/12/16/la-cepal-eleva-a-2-3-su-prevision-de-crecimiento-para-mexico-en-2027",
-    "source": "Expansión",
-    "published": "2026-12-16T16:12:41+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Anthropic, Arm Partner on Standard for AI to Operate Devices",
-    "summary": "Anthropic is partnering with Arm Holdings on a software standard that lets AI tools like Claude work better with robotics, science, manufacturing and other hardware. The goal is to let its models control devices across industries.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-arm-partner-on-standard-for-ai-to-operate-devices",
-    "source": "Bloomberg",
-    "published": "2026-12-16T16:00:00+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 84,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "AI Fuels $4.9 Trillion Dealmaking Boom",
-    "summary": "Global dealmaking reached about $4.9 trillion this year, driven by AI, despite a weak finish for stocks. Activity slowed in the second half compared with the first.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-16/ai-fuels-4-9-trillion-dealmaking-boom-video",
-    "source": "Bloomberg",
-    "published": "2026-12-16T15:10:53+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 76,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Loma Sagrada House / Salagnac Arquitectos",
-    "summary": "Loma Sagrada House by Salagnac Arquitectos turns livestock-damaged land into a regenerative hillside project with minimal earth movement and pile foundations. Several eco-friendly structures allow quick natural regeneration around the buildings.",
-    "link": "https://www.archdaily.com/1013430/loma-sagrada-house-salagnac-arquitectos",
-    "source": "ArchDaily",
-    "published": "2026-12-16T15:00:00+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 62,
-    "language": "en",
-    "light": false
-  },
-  {
-    "title": "OpenAI Says More Websites Grant Access to ChatGPT AI Agents",
-    "summary": "OpenAI said it has persuaded more website owners to unblock its ChatGPT assistant. The shift is key to its push to bring AI agents into the mainstream.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents",
-    "source": "Bloomberg",
-    "published": "2026-12-16T14:44:46+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 80,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Ramp Hits $78 Billion Valuation in Coatue-Led Funding Round",
-    "summary": "Corporate spend-management fintech Ramp raised a new round led by Coatue at a $78 billion valuation. It is the company's third large financing of the year, cementing it among the world's most valuable startups.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/ramp-hits-78-billion-valuation-in-coatue-led-funding-round",
-    "source": "Bloomberg",
-    "published": "2026-12-16T13:00:14+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 80,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Cyberattacks Top Market Risks in 2027: Deutsche Bank Survey",
-    "summary": "Cyberattacks are investors' greatest fear heading into 2027, according to a Deutsche Bank survey, eclipsing surprise rate hikes, French political turmoil and ballooning government debt.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/cyberattacks-top-market-risks-in-2027-deutsche-bank-survey-says",
-    "source": "Bloomberg",
-    "published": "2026-12-16T12:58:12+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 76,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Lenders Get Upper Hand in Leveraged Loan Market as Borrowers Cede Ground",
-    "summary": "Lenders are gaining leverage in the US leveraged loan market as borrowers cede ground on terms. A $1.35 billion debt deal for an Australian plumbing-parts supplier illustrates the pressures reshaping corporate credit.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/lenders-get-upper-hand-in-leveraged-loan-market-as-borrowers-cede-ground",
-    "source": "Bloomberg",
-    "published": "2026-12-16T12:42:02+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
   }
 ]
