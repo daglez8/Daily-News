@@ -1,5 +1,16 @@
 [
   {
+    "title": "Por qué el nuevo 4x1.000 sí podría funcionar donde fracasó la reforma de 2022",
+    "summary": "La Ley de Rescate Económico de Colombia permitirá desde 2027 mover dinero entre cuentas propias en distintas entidades sin pagar el 4x1.000. Camilo Poveda, CEO de Mono, sostiene que esta vez sí funcionará porque los bancos podrán monitorear los traslados entre cuentas de un mismo titular sin depender de la interoperabilidad que exigía la reforma de 2022.",
+    "link": "https://www.bloomberglinea.com/latinoamerica/colombia/por-que-el-nuevo-4x1000-si-podria-funcionar-donde-fracaso-la-reforma-de-2022/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-27T10:00:00+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 72,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Wall Street’s value stocks beat growth by widest margin in decades",
     "summary": "Value stocks have beaten growth stocks by their widest margin in decades, according to the FT. Shares seen as protection against downturns have soared as the AI rally has unwound.",
     "link": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
@@ -7,17 +18,6 @@
     "published": "2026-12-27T05:00:20+00:00",
     "category": "Capital Markets & M&A",
     "relevance_score": 74,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
-    "summary": "Pablo Hernández de Cos takes the helm of the European Central Bank in February facing what the FT calls a “baptism of fire” over public debt and inflation. Economists polled by the paper cite a potential sovereign debt crisis among his biggest challenges.",
-    "link": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-27T05:00:20+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 68,
     "language": "en",
     "light": true
   },
@@ -33,6 +33,17 @@
     "light": true
   },
   {
+    "title": "China’s Stock Market Group Calls for Coordinated Support: Report",
+    "summary": "A report by China's securities industry group proposes closer coordination between state-backed stabilization funds and central bank liquidity facilities. The aim is to steady the stock market during periods of abnormal volatility, Securities Times said.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
+    "source": "Bloomberg",
+    "published": "2026-12-27T04:15:02+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 64,
+    "language": "en",
+    "light": true
+  },
+  {
     "title": "South Korea’s Yonsei University Says Hack Exposed Bank Details",
     "summary": "South Korea's Yonsei University has asked Seoul police to investigate a data breach. The hack exposed national ID numbers, bank account numbers and military service records.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-27/south-korea-s-yonsei-university-says-hack-exposed-bank-details",
@@ -44,8 +55,8 @@
     "light": true
   },
   {
-    "title": "China Payment Accounts Hit in Christmas Eve Cyberattacks: Caixin",
-    "summary": "Hackers using AI tools attacked settlement accounts linked to more than 50 third-party payment institutions in China on Christmas Eve, Caixin reported, citing industry sources. One company lost several million yuan.",
+    "title": "Asia Nations Face New Cyber Attacks as Hackers Expand Targets",
+    "summary": "Hackers struck new targets across Asia over the holiday weekend, from China's payment systems to Japanese government data. The attacks came even as regulators and companies had stepped up vigilance for the festive period.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin",
     "source": "Bloomberg",
     "published": "2026-12-27T02:53:41+00:00",
@@ -62,17 +73,6 @@
     "published": "2026-12-27T02:16:55+00:00",
     "category": "AI & Agents",
     "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "China’s Industrial Profits Rise 14.8% on Continued Demand for AI",
-    "summary": "China's industrial profits rose 14.8% in the first 11 months of 2026 from a year earlier, according to the National Bureau of Statistics. Sustained demand for AI-related equipment supported the gain.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai",
-    "source": "Bloomberg",
-    "published": "2026-12-27T02:08:00+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 66,
     "language": "en",
     "light": true
   },
@@ -99,15 +99,26 @@
     "light": false
   },
   {
-    "title": "Afirma SHCP que deuda de 56.4% del PIB es sostenible",
-    "summary": "La SHCP afirmó que la deuda pública de México, de 56.4% del PIB, es sostenible. Según la dependencia, se ubica en niveles congruentes con la capacidad de pago del país.",
-    "link": "https://www.reforma.com/afirma-shcp-que-deuda-de-56-4-del-pib-es-sostenible/ar3339068",
+    "title": "Defiende la SHCP deuda 'sostenible'",
+    "summary": "La SHCP afirmó que la deuda pública de México es sostenible. Según la dependencia, se ubica en niveles congruentes con la capacidad de pago del país.",
+    "link": "https://www.reforma.com/defiende-la-shcp-deuda-sostenible/ar3339068",
     "source": "Reforma",
     "published": "2026-12-26T17:31:57-06:00",
     "category": "Financial Services Mexico",
     "relevance_score": 82,
     "language": "es",
     "light": true
+  },
+  {
+    "title": "El mapa de vuelos cambiará en 2027 con Aeroméxico, Volaris, Viva y Mexicana preparan nuevas rutas",
+    "summary": "Aeroméxico sumará en 2027 rutas desde CDMX a Orange County, Fort Lauderdale y Portland en enero, y a Montego Bay, Nassau y Milán en marzo, además de Guadalajara-París en abril. Viva pospuso al 20 de marzo su ruta Nuevo Laredo-Tampico, con escala hacia Cancún, por la inspección de motores Pratt & Whitney. Mexicana priorizará la eficiencia operativa sobre los nuevos destinos.",
+    "link": "https://expansion.mx/empresas/2026/12/26/nuevas-rutas-para-2027-de-aeromexico-volaris-viva-y-mexicana",
+    "source": "Expansión",
+    "published": "2026-12-26T20:06:49+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
   },
   {
     "title": "El negocio de los fideicomisos crece bajo la lupa de Banxico y el GAFI",
@@ -132,28 +143,6 @@
     "light": false
   },
   {
-    "title": "Konecta, Lenders Find Deal to Cut €1.1 Billion Debt, Raise Money",
-    "summary": "Private equity firm ICG has agreed to hand control of outsourcing company Konecta to its founders and lenders. The deal cuts all of the company's senior loans and injects new money, reducing a €1.1 billion debt load.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-26/konecta-lenders-find-deal-to-cut-1-1-billion-debt-raise-money",
-    "source": "Bloomberg",
-    "published": "2026-12-26T12:17:06+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 74,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Amenaza la deuda calificación de México",
-    "summary": "La deuda bruta del sector público federal aumentó de 54.9% del PIB en 2025 a 57.4% en 2026. Se trata de un indicador clave para las agencias calificadoras, por lo que amenaza la calificación de México.",
-    "link": "https://www.reforma.com/amenaza-la-deuda-calificacion-de-mexico/ar3338835",
-    "source": "Reforma",
-    "published": "2026-12-26T05:00:54-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 86,
-    "language": "es",
-    "light": true
-  },
-  {
     "title": "La Navidad en Colombia se modera: cae gasto en restaurantes y entretenimiento y el Black Friday perdió fuerza",
     "summary": "El gasto con tarjetas en Colombia, medido por BBVA, cayó 6.7% anual en términos reales al 15 de diciembre, su nivel más bajo del último año. El freno coincide con el repunte de la inflación y un crédito más caro, y BBVA Research prevé que alimentos y energía sigan limitando temporalmente la capacidad de compra.",
     "link": "https://www.bloomberglinea.com/latinoamerica/colombia/la-navidad-en-colombia-se-modera-cae-gasto-en-restaurantes-y-entretenimiento-y-el-black-friday-perdio-fuerza/",
@@ -174,17 +163,6 @@
     "relevance_score": 68,
     "language": "en",
     "light": false
-  },
-  {
-    "title": "Nexi Says Cyber Incident Affected About 42,000 Transactions",
-    "summary": "Italian payments group Nexi said a cyber incident disclosed earlier this week affected about 42,000 transactions. The company described the number of transactions and customers involved as limited as it sought to reassure clients over the data breach.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-26/nexi-says-cyber-incident-affected-about-42-000-transactions",
-    "source": "Bloomberg",
-    "published": "2026-12-26T09:10:18+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 80,
-    "language": "en",
-    "light": true
   },
   {
     "title": "Cabin Karlsoy / Resell+Nicca",
@@ -216,28 +194,6 @@
     "published": "2026-12-25T14:00:50+00:00",
     "category": "Financial Services Mexico",
     "relevance_score": 92,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Forest Edge House / Marc Thorpe Design",
-    "summary": "Forest Edge House is the fifth solar-powered home built by Edifice Upstate in New York's West Catskills, designed by Marc Thorpe. The two-story, 1,500 sq ft house has three bedrooms and two baths and runs entirely on solar energy.",
-    "link": "https://www.archdaily.com/1036677/forest-edge-house-mtd",
-    "source": "ArchDaily",
-    "published": "2026-12-25T12:00:00+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 64,
-    "language": "en",
-    "light": false
-  },
-  {
-    "title": "Inflación, tasas de interés y dólar: las apuestas del mercado en Colombia para 2027 y 2028",
-    "summary": "Los analistas encuestados por el Banco de la República prevén que Colombia cierre 2027 con inflación de 5.34%, una tasa de política monetaria de 11.05% y un dólar en torno a COP$3,528. Para 2028 anticipan menores presiones inflacionarias y una baja más pronunciada de las tasas.",
-    "link": "https://www.bloomberglinea.com/latinoamerica/colombia/inflacion-tasas-de-interes-y-dolar-las-apuestas-del-mercado-en-colombia-para-2027-y-2028/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-25T11:00:00+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 62,
     "language": "es",
     "light": false
   }
