@@ -1,5 +1,104 @@
 [
   {
+    "title": "AI is making recruiters return to old talent-hunting ways",
+    "summary": "Bot-generated CVs are eroding the value of digital job applications. The Economist reports that AI is pushing recruiters back towards older ways of finding talent.",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/28/ai-is-making-recruiters-return-to-old-talent-hunting-ways",
+    "source": "The Economist",
+    "published": "2026-12-28T18:44:36+00:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 80,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "SEC Defends Ending Decades-Old Rule Backed by Citadel Securities",
+    "summary": "The SEC is defending its rescission of a rule meant to ensure trades were executed at the best displayed price on an exchange. The agency says the measure had not kept up with market developments. Citadel Securities had backed the decades-old rule.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-28/sec-defends-ending-decades-old-rule-backed-by-citadel-securities",
+    "source": "Bloomberg",
+    "published": "2026-12-28T17:42:15+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 72,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Hedge Funds Privately Meet Trump Officials While Betting on Deals",
+    "summary": "Senior US officials met in Washington in October with a select group of Wall Street investors who bet on which corporate deals the government might block or approve. The private meetings took place while the funds were wagering on those outcomes.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-28/hedge-funds-privately-meet-trump-officials-while-betting-on-deals",
+    "source": "Bloomberg",
+    "published": "2026-12-28T17:10:19+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 76,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Peso ‘resiente’ operación militar de Trump contra Cuba: Dólar abre en 19.92 unidades",
+    "summary": "El peso abrió la semana con una depreciación de 0.44%, a 19.93 unidades por dólar, tras los ataques militares de Estados Unidos en Cuba. Monex atribuye la presión a la mayor demanda de activos refugio. Trump advirtió que podría haber nuevos ataques según la respuesta de La Habana.",
+    "link": "https://www.elfinanciero.com.mx/mercados/2026/12/28/peso-dolar-precio-hoy-28-de-diciembre-de-2026/",
+    "source": "El Financiero",
+    "published": "2026-12-28T15:44:57+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 76,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Market Optimism Overlooks AI Spending Risks: Noviskis",
+    "summary": "Jessica Noviskis, portfolio strategist at Marquette Associates, says markets are underestimating the risks in how AI is being financed. She warns that higher borrowing costs and weaker capital spending could hurt economic growth and consumption.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-28/market-optimism-overlooks-ai-spending-risks-noviskis-video",
+    "source": "Bloomberg",
+    "published": "2026-12-28T15:14:10+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 74,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Strategy (MSTR) Pauses BTC Buying, Repurchases $243 Million of Preferred Shares",
+    "summary": "Michael Saylor's Strategy paused its Bitcoin buying after eight consecutive weeks of purchases and repurchased another $243 million of its preferred shares. Unrealized losses at the largest corporate holder of the cryptocurrency have swelled to around $23 billion.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-28/strategy-mstr-pauses-btc-buying-repurchases-243-million-of-preferred-shares",
+    "source": "Bloomberg",
+    "published": "2026-12-28T15:11:42+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 66,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "De 7,999 a 44,000 pesos, probamos Pixel Watch 5, Oura Ring 5 y Eight Sleep para cuidar tu salud en 2027",
+    "summary": "Expansión probó el Pixel Watch 5, el Oura Ring 5 y Eight Sleep, tres opciones para cuidar la salud en 2027. Los precios van de 7,999 a 44,000 pesos.",
+    "link": "https://expansion.mx/tecnologia/2026/12/28/pixel-watch-5-oura-ring-5-eight-sleep-salud-2027-mexico",
+    "source": "Expansión",
+    "published": "2026-12-28T15:00:32+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 72,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "El S&P 500 cae y el dólar sube tras el ataque de EE.UU. a Cuba y restricciones a China",
+    "summary": "Wall Street retrocedía y el dólar se fortalecía tras el ataque de Estados Unidos a Cuba y las nuevas restricciones a la exportación de chips a China. El S&P 500 perdía 0.42% y el Nasdaq 0.70%. La baja liquidez de fin de año podría amplificar la volatilidad, sobre todo en mercados emergentes.",
+    "link": "https://www.bloomberglinea.com/mercados/el-sp-500-cae-y-el-dolar-sube-tras-el-ataque-de-eeuu-a-cuba-y-restricciones-a-china/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-28T14:35:38+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 72,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Construcción de vivienda en la Ciudad de México, en picada",
+    "summary": "La Ciudad de México registró apenas 568 viviendas en construcción de enero a noviembre de 2026, mientras el precio promedio llegó a 4.36 millones de pesos, frente a 1.98 millones a nivel nacional. Especialistas lo atribuyen al costo del suelo, al desequilibrio entre oferta y demanda y a permisos que tardan entre 12 y 36 meses. Las condiciones del mercado también frenan el programa Vivienda para el Bienestar, con un precio de referencia cercano a 627,000 pesos.",
+    "link": "https://www.eleconomista.com.mx/econohabitat/construccion-vivienda-ciudad-mexico-picada-20261228-850950.html",
+    "source": "El Economista",
+    "published": "2026-12-28T12:24:08-06:00",
+    "category": "Mortgage / Housing Finance",
+    "relevance_score": 91,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Restaurantes y hoteles en México: del sueño mundialista de 2026 al desafío de sobrevivir en 2027",
     "summary": "La ocupación hotelera en México bajó a 56.1% entre enero y septiembre de 2026, desde 58% un año antes, pese al Mundial; los destinos de playa cayeron de 64.7% a 61.8%. Para 2027, el autor calcula que el alza de 10.5% al salario mínimo y la jornada de 46 horas elevarán cerca de 15.3% el costo por hora de quien gana el mínimo.",
     "link": "https://expansion.mx/opinion/2026/12/28/restaurantes-y-hoteles-en-mexico-del-sueno-mundialista-de-2026-al-desafio-de-sobrevivir-en-2027",
@@ -33,6 +132,17 @@
     "light": true
   },
   {
+    "title": "Highbank Residence / Bohlin Cywinski Jackson",
+    "summary": "Bohlin Cywinski Jackson designed this family retreat on a bluff above a clear lake in northern Iowa. Inspired by the clients' childhood summers there, it accommodates multiple generations for recreational gatherings.",
+    "link": "https://www.archdaily.com/1190981/highbank-residence-bohlin-cywinski-jackson",
+    "source": "ArchDaily",
+    "published": "2026-12-28T12:00:00+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 62,
+    "language": "en",
+    "light": false
+  },
+  {
     "title": "Energía, agua y la presión en Querétaro, los cinco retos que definirán a los data centers en México en 2027",
     "summary": "México opera 484 megavatios en centros de datos y requiere habilitar 1,730 adicionales hacia 2031, según la Mexdc. Los retos para 2027 son el suministro eléctrico, las exigencias técnicas de la IA, el agua, el talento y la diversificación geográfica. Querétaro concentra 72% de la capacidad nacional, lo que presiona sus redes eléctrica e hídrica.",
     "link": "https://expansion.mx/tecnologia/2026/12/28/retos-data-centers-mexico-2027-energia-agua-queretaro-mexdc",
@@ -64,6 +174,28 @@
     "relevance_score": 85,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Kapital impulsa inversión de Corea y Japón en México para 2027",
+    "summary": "Kapital Grupo Financiero realizó una gira por Corea del Sur y Japón del 11 al 20 de diciembre para promover a México como destino de inversión. La delegación, encabezada por su cofundador René Saúl, se reunió con más de 30 empresas automotrices, tecnológicas, manufactureras y logísticas. También analizó mecanismos de acompañamiento financiero para compañías que buscan iniciar o ampliar operaciones en el país.",
+    "link": "https://www.eleconomista.com.mx/empresas/kapital-impulsa-inversion-corea-japon-mexico-20261228-850503.html",
+    "source": "El Economista",
+    "published": "2026-12-28T10:55:07-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 85,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Investigadores mexicanos prueban IA para analizar 10,000 mastografías en una computadora portátil",
+    "summary": "Investigadores del CICESE y la Universidad de Sonora desarrollaron un método de IA que clasifica mastografías según la sospecha de cáncer, con sensibilidad de hasta 96% en pruebas experimentales. Lo hicieron en una MacBook Air con 8 GB de memoria y 10,000 imágenes. Buscan que eventualmente sirva en hospitales públicos con recursos tecnológicos limitados.",
+    "link": "https://www.eleconomista.com.mx/tecnologia/investigadores-mexicanos-prueban-ia-analizar-10-000-mastografias-computadora-portatil-20261228-850842.html",
+    "source": "El Economista",
+    "published": "2026-12-28T10:00:00-06:00",
+    "category": "AI & Agents",
+    "relevance_score": 66,
+    "language": "es",
+    "light": false
   },
   {
     "title": "Ataque de Donald Trump a Cuba deprecia al peso mexicano y ‘tira’ Wall Street: Así reaccionaron los mercados",
@@ -185,6 +317,17 @@
     "relevance_score": 72,
     "language": "es",
     "light": true
+  },
+  {
+    "title": "Los mejores relojes de lujo de 2026, según 45 expertos: solo un Rolex entró en la lista",
+    "summary": "El Chronograph Flyback de la firma independiente Rexhep Rexhepi encabezó la encuesta anual de GQ sobre los mejores relojes, con 43 votos. Superó a casas como Rolex, que solo colocó un modelo en la lista; también figuran Vacheron Constantin y Breguet.",
+    "link": "https://www.bloomberglinea.com/estilo-de-vida/los-mejores-relojes-de-lujo-de-2026-segun-45-expertos-solo-un-rolex-entro-en-la-lista/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-28T05:00:00+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
   },
   {
     "title": "Why sleep is a leadership superpower",
@@ -5353,149 +5496,6 @@
     "published": "2026-12-17T12:30:24+00:00",
     "category": "Regulation / Governance / Risk",
     "relevance_score": 76,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "¿Los agentes de IA van en el presupuesto de tecnología o en el de nómina?",
-    "summary": "Expansión analiza si los agentes de IA deben presupuestarse como gasto de tecnología o como nómina. La discusión refleja cómo los agentes empiezan a sustituir o complementar tareas de personal en las organizaciones.",
-    "link": "https://expansion.mx/opinion/2026/12/17/los-agentes-de-ia-van-en-el-presupuesto-de-tecnologia-o-en-el-de-nomina",
-    "source": "Expansión",
-    "published": "2026-12-17T12:11:03+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 80,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "AI Gives Teenage Hackers Skills Once Reserved for Nations",
-    "summary": "Cyera co-founder and ex-Mossad cyber expert Yotam Segev says AI is democratizing hacking capabilities once reserved for nation-states. He warns that individual amateurs can now carry out attacks of that sophistication.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-17/ai-gives-teen-hackers-skills-once-reserved-for-nations-video",
-    "source": "Bloomberg",
-    "published": "2026-12-17T12:08:45+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 74,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "¿Podrá México mantener la resiliencia en 2027?",
-    "summary": "Análisis de Expansión sobre si México podrá mantener su resiliencia económica en 2027. Revisa el panorama macro de cara al próximo año.",
-    "link": "https://expansion.mx/opinion/2026/12/17/podra-mexico-mantener-la-resiliencia-en-2027",
-    "source": "Expansión",
-    "published": "2026-12-17T12:06:30+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "La regla de oro de la IA agéntica: sin control no hay autonomía",
-    "summary": "Columna de Expansión sobre la 'regla de oro' de la IA agéntica: sin mecanismos de control no debe haber autonomía. Plantea la gobernanza y supervisión como condición para desplegar agentes en las empresas.",
-    "link": "https://expansion.mx/opinion/2026/12/17/la-regla-de-oro-de-la-ia-agentica-sin-control-no-hay-autonomia",
-    "source": "Expansión",
-    "published": "2026-12-17T12:04:12+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 80,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "OpenAI Keeps The Personal Information You Tell ChatGPT",
-    "summary": "OpenAI's ChatGPT retains more sensitive personal information from users than many realize. The piece raises privacy and data-governance questions about consumer AI assistants.",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-12-17/openai-keeps-the-personal-information-you-tell-chatgpt",
-    "source": "Bloomberg",
-    "published": "2026-12-17T12:02:01+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Israeli Spyware Firm Used AI to Hack WeChat Users, Report Says",
-    "summary": "Researchers found Israeli spyware firm Candiru used AI tools to exploit a vulnerability in Tencent's WeChat. It is one of the first known cases of spyware companies deploying artificial intelligence in attacks.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-17/israeli-spyware-firm-used-ai-to-hack-wechat-users-report-says",
-    "source": "Bloomberg",
-    "published": "2026-12-17T12:00:00+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Los mayores salarios y la depreciación del peso presionarán la inflación en 2027",
-    "summary": "Expansión anticipa que los mayores salarios y la depreciación del peso presionarán la inflación en 2027. El panorama complica la trayectoria de recortes de tasas y el costo del crédito.",
-    "link": "https://expansion.mx/economia/2026/12/17/inflacion-2027-banxico-meta-riesgos-alza",
-    "source": "Expansión",
-    "published": "2026-12-17T11:50:21+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 70,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "De automóviles a servidores, ¿nuevo motor de la manufactura mexicana?",
-    "summary": "En el primer semestre de 2026, las exportaciones de equipo de cómputo alcanzaron 23.9% del total nacional, superando a vehículos y autopartes. El auge de servidores ligado a la nube y la IA perfila un segundo motor manufacturero, con impacto en la demanda inmobiliaria industrial por nearshoring.",
-    "link": "https://www.eleconomista.com.mx/opinion/automoviles-servidores-nuevo-motor-manufactura-mexicana-20261217-849549.html",
-    "source": "El Economista",
-    "published": "2026-12-17T11:43:26-06:00",
-    "category": "Real Estate & Foreign Buyers",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Explicador: ¿Cómo se regula la inteligencia artificial en el mundo y qué propone México?",
-    "summary": "México busca aprobar su primera ley general de inteligencia artificial con un enfoque basado en riesgo, similar al de la Unión Europea y Perú. El explicador compara la propuesta mexicana con las legislaciones vigentes en otros países y sus límites al uso de la IA.",
-    "link": "https://www.eleconomista.com.mx/explicadores/regulacion-inteligencia-artifical-mundo-mexico-explicada-20261217-849546.html",
-    "source": "El Economista",
-    "published": "2026-12-17T11:31:11-06:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 82,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Rising Living Costs Drive Lower-Income Americans to Tap Home Equity",
-    "summary": "Lower-income Americans are tapping their home equity significantly faster than wealthier homeowners. The borrowing is helping them cope with rising living costs.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-17/rising-living-costs-drive-lower-income-americans-to-tap-home-equity",
-    "source": "Bloomberg",
-    "published": "2026-12-17T11:30:00+00:00",
-    "category": "Mortgage / Housing Finance",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "How Chipotle Is Using AI to Make Fast Food Faster",
-    "summary": "Chipotle, like its rivals, is deploying AI to speed up operations and improve margins. A case study in applied enterprise AI for operations.",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-12-17/how-chipotle-is-using-ai-to-make-fast-food-faster",
-    "source": "Bloomberg",
-    "published": "2026-12-17T11:28:01+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "CDMX busca más vivienda: Brugada y empresarios preparan nueva ley para atraer inversión",
-    "summary": "El Consejo Coordinador Empresarial y el Gobierno de la CDMX trabajarán en una nueva Ley de Fomento a la Inversión en Vivienda para ampliar la oferta habitacional y dar certeza a la inversión. José Medina Mora (CCE) planteó el objetivo de más inversión, mayor oferta y vivienda asequible.",
-    "link": "https://www.elfinanciero.com.mx/economia/2026/12/17/cdmx-busca-mas-vivienda-brugada-y-empresarios-preparan-nueva-ley-para-atraer-inversion/",
-    "source": "El Financiero",
-    "published": "2026-12-17T11:16:42+00:00",
-    "category": "Mortgage / Housing Finance",
-    "relevance_score": 80,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Falta de vivienda en CDMX: culpa de todos",
-    "summary": "Columna que critica la nueva Ley de Rentas Justas de la CDMX: advierte que traerá muchas leyes y poca vivienda nueva. Sostiene que ampliar la oferta, sobre todo de interés social, requiere mucho más que nuevos marcos legales.",
-    "link": "https://www.elfinanciero.com.mx/opinion/jeanette-leyva/2026/12/17/falta-de-vivienda-en-cdmx-culpa-de-todos/",
-    "source": "El Financiero",
-    "published": "2026-12-17T11:09:57+00:00",
-    "category": "Mortgage / Housing Finance",
-    "relevance_score": 72,
     "language": "es",
     "light": false
   }

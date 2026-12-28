@@ -1,7 +1,128 @@
 [
   {
+    "title": "AI is making recruiters return to old talent-hunting ways",
+    "summary": "Bot-generated CVs are eroding the value of digital job applications. The Economist reports that AI is pushing recruiters back towards older ways of finding talent.",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/28/ai-is-making-recruiters-return-to-old-talent-hunting-ways",
+    "source": "The Economist",
+    "published": "2026-12-28T18:44:36+00:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 80,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Construcción de vivienda en la Ciudad de México, en picada",
+    "summary": "La Ciudad de México registró apenas 568 viviendas en construcción de enero a noviembre de 2026, mientras el precio promedio llegó a 4.36 millones de pesos, frente a 1.98 millones a nivel nacional. Especialistas lo atribuyen al costo del suelo, al desequilibrio entre oferta y demanda y a permisos que tardan entre 12 y 36 meses. Las condiciones del mercado también frenan el programa Vivienda para el Bienestar, con un precio de referencia cercano a 627,000 pesos.",
+    "link": "https://www.eleconomista.com.mx/econohabitat/construccion-vivienda-ciudad-mexico-picada-20261228-850950.html",
+    "source": "El Economista",
+    "published": "2026-12-28T12:24:08-06:00",
+    "category": "Mortgage / Housing Finance",
+    "relevance_score": 91,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "SEC Defends Ending Decades-Old Rule Backed by Citadel Securities",
+    "summary": "The SEC is defending its rescission of a rule meant to ensure trades were executed at the best displayed price on an exchange. The agency says the measure had not kept up with market developments. Citadel Securities had backed the decades-old rule.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-28/sec-defends-ending-decades-old-rule-backed-by-citadel-securities",
+    "source": "Bloomberg",
+    "published": "2026-12-28T17:42:15+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 72,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Hedge Funds Privately Meet Trump Officials While Betting on Deals",
+    "summary": "Senior US officials met in Washington in October with a select group of Wall Street investors who bet on which corporate deals the government might block or approve. The private meetings took place while the funds were wagering on those outcomes.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-28/hedge-funds-privately-meet-trump-officials-while-betting-on-deals",
+    "source": "Bloomberg",
+    "published": "2026-12-28T17:10:19+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 76,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Kapital impulsa inversión de Corea y Japón en México para 2027",
+    "summary": "Kapital Grupo Financiero realizó una gira por Corea del Sur y Japón del 11 al 20 de diciembre para promover a México como destino de inversión. La delegación, encabezada por su cofundador René Saúl, se reunió con más de 30 empresas automotrices, tecnológicas, manufactureras y logísticas. También analizó mecanismos de acompañamiento financiero para compañías que buscan iniciar o ampliar operaciones en el país.",
+    "link": "https://www.eleconomista.com.mx/empresas/kapital-impulsa-inversion-corea-japon-mexico-20261228-850503.html",
+    "source": "El Economista",
+    "published": "2026-12-28T10:55:07-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 85,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Investigadores mexicanos prueban IA para analizar 10,000 mastografías en una computadora portátil",
+    "summary": "Investigadores del CICESE y la Universidad de Sonora desarrollaron un método de IA que clasifica mastografías según la sospecha de cáncer, con sensibilidad de hasta 96% en pruebas experimentales. Lo hicieron en una MacBook Air con 8 GB de memoria y 10,000 imágenes. Buscan que eventualmente sirva en hospitales públicos con recursos tecnológicos limitados.",
+    "link": "https://www.eleconomista.com.mx/tecnologia/investigadores-mexicanos-prueban-ia-analizar-10-000-mastografias-computadora-portatil-20261228-850842.html",
+    "source": "El Economista",
+    "published": "2026-12-28T10:00:00-06:00",
+    "category": "AI & Agents",
+    "relevance_score": 66,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Peso ‘resiente’ operación militar de Trump contra Cuba: Dólar abre en 19.92 unidades",
+    "summary": "El peso abrió la semana con una depreciación de 0.44%, a 19.93 unidades por dólar, tras los ataques militares de Estados Unidos en Cuba. Monex atribuye la presión a la mayor demanda de activos refugio. Trump advirtió que podría haber nuevos ataques según la respuesta de La Habana.",
+    "link": "https://www.elfinanciero.com.mx/mercados/2026/12/28/peso-dolar-precio-hoy-28-de-diciembre-de-2026/",
+    "source": "El Financiero",
+    "published": "2026-12-28T15:44:57+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 76,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Market Optimism Overlooks AI Spending Risks: Noviskis",
+    "summary": "Jessica Noviskis, portfolio strategist at Marquette Associates, says markets are underestimating the risks in how AI is being financed. She warns that higher borrowing costs and weaker capital spending could hurt economic growth and consumption.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-28/market-optimism-overlooks-ai-spending-risks-noviskis-video",
+    "source": "Bloomberg",
+    "published": "2026-12-28T15:14:10+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 74,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Strategy (MSTR) Pauses BTC Buying, Repurchases $243 Million of Preferred Shares",
+    "summary": "Michael Saylor's Strategy paused its Bitcoin buying after eight consecutive weeks of purchases and repurchased another $243 million of its preferred shares. Unrealized losses at the largest corporate holder of the cryptocurrency have swelled to around $23 billion.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-28/strategy-mstr-pauses-btc-buying-repurchases-243-million-of-preferred-shares",
+    "source": "Bloomberg",
+    "published": "2026-12-28T15:11:42+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 66,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "De 7,999 a 44,000 pesos, probamos Pixel Watch 5, Oura Ring 5 y Eight Sleep para cuidar tu salud en 2027",
+    "summary": "Expansión probó el Pixel Watch 5, el Oura Ring 5 y Eight Sleep, tres opciones para cuidar la salud en 2027. Los precios van de 7,999 a 44,000 pesos.",
+    "link": "https://expansion.mx/tecnologia/2026/12/28/pixel-watch-5-oura-ring-5-eight-sleep-salud-2027-mexico",
+    "source": "Expansión",
+    "published": "2026-12-28T15:00:32+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 72,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "El S&P 500 cae y el dólar sube tras el ataque de EE.UU. a Cuba y restricciones a China",
+    "summary": "Wall Street retrocedía y el dólar se fortalecía tras el ataque de Estados Unidos a Cuba y las nuevas restricciones a la exportación de chips a China. El S&P 500 perdía 0.42% y el Nasdaq 0.70%. La baja liquidez de fin de año podría amplificar la volatilidad, sobre todo en mercados emergentes.",
+    "link": "https://www.bloomberglinea.com/mercados/el-sp-500-cae-y-el-dolar-sube-tras-el-ataque-de-eeuu-a-cuba-y-restricciones-a-china/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-28T14:35:38+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 72,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Restaurantes y hoteles en México: del sueño mundialista de 2026 al desafío de sobrevivir en 2027",
-    "summary": "La ocupación hotelera en México bajó a 56.1% entre enero y septiembre de 2026, desde 58% un año antes, pese al Mundial; los destinos de playa cayeron de 64.7% a 61.8%. Para 2027, el autor calcula que el alza de 10.5% al salario mínimo y la jornada de 46 horas elevarán cerca de 15.3% el costo por hora de quien gana el mínimo.",
+    "summary": "Restaurantes y hoteles en México pasan de las expectativas del Mundial de 2026 a un 2027 en el que el desafío será sobrevivir, según Expansión.",
     "link": "https://expansion.mx/opinion/2026/12/28/restaurantes-y-hoteles-en-mexico-del-sueno-mundialista-de-2026-al-desafio-de-sobrevivir-en-2027",
     "source": "Expansión",
     "published": "2026-12-28T12:04:50+00:00",
@@ -12,7 +133,7 @@
   },
   {
     "title": "Anthropic Faces Greater Scrutiny in 2027 on Sales and AI Safety",
-    "summary": "After a record-breaking IPO, Anthropic is getting used to life as a public company. Bloomberg reports the AI model maker faces greater scrutiny in 2027 over its sales and AI safety.",
+    "summary": "Following a record-breaking IPO, Anthropic is adjusting to life as a public company. Bloomberg expects the AI model maker to face greater scrutiny in 2027 over its sales and AI safety.",
     "link": "https://www.bloomberg.com/news/newsletters/2026-12-28/anthropic-faces-greater-scrutiny-in-2027-on-sales-and-ai-safety",
     "source": "Bloomberg",
     "published": "2026-12-28T12:02:01+00:00",
@@ -22,19 +143,19 @@
     "light": true
   },
   {
-    "title": "Banco Guayaquil Braces for Loan Losses as El Niño Pounds Ecuador",
-    "summary": "Banco Guayaquil is setting aside more money to cover potential loan losses. A historic El Niño is battering Ecuador's farmers and shrimp producers.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-28/banco-guayaquil-braces-for-loan-losses-as-el-nino-pounds-ecuador",
-    "source": "Bloomberg",
+    "title": "Highbank Residence / Bohlin Cywinski Jackson",
+    "summary": "Bohlin Cywinski Jackson designed this family retreat on a bluff above a clear lake in northern Iowa. Inspired by the clients' childhood summers there, it accommodates multiple generations for recreational gatherings.",
+    "link": "https://www.archdaily.com/1190981/highbank-residence-bohlin-cywinski-jackson",
+    "source": "ArchDaily",
     "published": "2026-12-28T12:00:00+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 70,
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 62,
     "language": "en",
-    "light": true
+    "light": false
   },
   {
     "title": "Energía, agua y la presión en Querétaro, los cinco retos que definirán a los data centers en México en 2027",
-    "summary": "México opera 484 megavatios en centros de datos y requiere habilitar 1,730 adicionales hacia 2031, según la Mexdc. Los retos para 2027 son el suministro eléctrico, las exigencias técnicas de la IA, el agua, el talento y la diversificación geográfica. Querétaro concentra 72% de la capacidad nacional, lo que presiona sus redes eléctrica e hídrica.",
+    "summary": "Expansión identifica cinco retos que definirán a los data centers en México en 2027. Entre ellos destacan la energía, el agua y la presión sobre Querétaro.",
     "link": "https://expansion.mx/tecnologia/2026/12/28/retos-data-centers-mexico-2027-energia-agua-queretaro-mexdc",
     "source": "Expansión",
     "published": "2026-12-28T11:55:43+00:00",
@@ -45,7 +166,7 @@
   },
   {
     "title": "México encara un 2027 de inflación persistente, presiones fiscales y tensiones comerciales",
-    "summary": "Economistas consultados por Expansión prevén que México crezca entre 1.8% y 2% en 2027, con inflación cercana a 4% y presiones sobre el peso. Finamex estima que el diferencial de tasas con Estados Unidos podría reducirse a entre 175 y 200 puntos base. Bajar el déficit a 3.9% del PIB y la revisión del T-MEC serán los principales retos.",
+    "summary": "México entra a 2027 con tres frentes económicos abiertos: inflación persistente, presiones fiscales y tensiones comerciales, de acuerdo con Expansión.",
     "link": "https://expansion.mx/economia/2026/12/28/mexico-2027-inflacion-presiones-fiscales-tmec",
     "source": "Expansión",
     "published": "2026-12-28T11:55:20+00:00",
@@ -55,19 +176,8 @@
     "light": false
   },
   {
-    "title": "CLO Market’s ‘Next Version’ Fueled by Wall Street-Backed Startup",
-    "summary": "Collateralized loan obligations, which package leveraged loans into bonds, have long relied on old-school credit picking. At least one manager, a Wall Street-backed startup, is now handing much of that work to algorithms.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-28/clo-market-s-next-version-fueled-by-wall-street-backed-startup",
-    "source": "Bloomberg",
-    "published": "2026-12-28T11:30:00+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 85,
-    "language": "en",
-    "light": true
-  },
-  {
     "title": "Viven aseguradoras bonanza y pesadilla",
-    "summary": "Las aseguradoras médicas muestran resultados contrastantes. Unas acumulan ganancias millonarias, mientras otras reportan pérdidas por mayores costos.",
+    "summary": "Las aseguradoras médicas tienen resultados contrastantes: unas acumulan ganancias millonarias y otras reportan pérdidas por mayores costos.",
     "link": "https://www.reforma.com/viven-aseguradoras-bonanza-y-pesadilla/ar3339356",
     "source": "Reforma",
     "published": "2026-12-28T05:00:38-06:00",
@@ -77,19 +187,8 @@
     "light": true
   },
   {
-    "title": "Ataque de Donald Trump a Cuba deprecia al peso mexicano y ‘tira’ Wall Street: Así reaccionaron los mercados",
-    "summary": "El dólar llegó a 19.97 pesos la madrugada del lunes tras el ataque de Estados Unidos a Cuba, desde un cierre de 19.84 el 24 de diciembre, y luego se moderó a alrededor de 19.91. Los futuros del S&P 500 cayeron 0.6% y los del Nasdaq 100, 1.4%, también por la preocupación sobre las exportaciones de chips a Asia.",
-    "link": "https://www.elfinanciero.com.mx/mercados/2026/12/28/donald-trump-ataca-a-cuba-y-sube-el-precio-del-dolar-peso-mexicano-se-deprecia/",
-    "source": "El Financiero",
-    "published": "2026-12-28T08:22:04+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 74,
-    "language": "es",
-    "light": false
-  },
-  {
     "title": "EQT Lifts Kakaku Offer Again, Prolonging Battle With Bain, Oasis",
-    "summary": "EQT raised its offer for Kakaku.com again, extending its campaign to take the Japanese internet company private. Key investor Oasis Management had signaled support for a rival bid by Bain Capital.",
+    "summary": "EQT raised its offer for Japan's Kakaku.com again, extending its campaign to take the internet services company private. The move comes even after key investor Oasis Management signaled support for a rival bid by Bain Capital.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-28/eqt-lifts-kakaku-offer-again-prolonging-battle-with-bain-oasis",
     "source": "Bloomberg",
     "published": "2026-12-28T08:01:43+00:00",
@@ -100,95 +199,51 @@
   },
   {
     "title": "Dólar en América Latina: dónde caería en 2027 y qué monedas preocupan a Wall Street",
-    "summary": "Wall Street prevé que en 2027 el dólar pierda terreno en Chile y Perú y se fortalezca en Colombia y Argentina, con menos consenso sobre las monedas de Brasil y México. Tasas estadounidenses elevadas por más tiempo restarían atractivo a las divisas de la región. Para Bloomberg Intelligence, ninguna moneda surge como clara ganadora.",
+    "summary": "Wall Street prevé que en 2027 el dólar pierda terreno en Chile y Perú y se fortalezca en Colombia y Argentina, con menos consenso sobre las monedas de Brasil y México. Tasas estadounidenses elevadas podrían restar atractivo a las divisas de la región. Bloomberg Intelligence no ve una clara ganadora.",
     "link": "https://www.bloomberglinea.com/mercados/dolar-en-america-latina-donde-caeria-en-2027-y-que-monedas-preocupan-a-wall-street/",
     "source": "Bloomberg Línea",
     "published": "2026-12-28T08:00:00+00:00",
     "category": "Capital Markets & M&A",
-    "relevance_score": 74,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Los 10 principales pronósticos de los mercados financieros para 2027",
-    "summary": "Bursamétrica proyecta al S&P 500 en 8,450 puntos al cierre de 2027, un avance cercano a 14%, impulsado por las utilidades ligadas a la IA. Su escenario base combina la expansión de la IA y los centros de datos con una inflación persistente que obliga a los bancos centrales a mantener una postura restrictiva.",
-    "link": "https://www.elfinanciero.com.mx/opinion/ernesto-o-farrill-santoscoy/2026/12/28/los-10-principales-pronosticos-de-los-mercados-financieros-para-2027/",
-    "source": "El Financiero",
-    "published": "2026-12-28T07:40:00+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 74,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Nuestros datos personales no deben exponerse por fracaso del control antispam",
-    "summary": "El autor advierte que los próximos lineamientos antispam podrían exponer datos personales si amplían la revisión de comunicaciones. Propone fortalecer y articular el REPEP de Profeco y el REUS de Condusef, con una base nacional de exclusión y consentimiento acreditable de quien envía publicidad. También cuestiona quién auditará el filtrado de mensajes previsto en el convenio de interconexión de Telcel para 2027.",
-    "link": "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/28/nuestros-datos-personales-no-deben-exponerse-por-fracaso-del-control-antispam/",
-    "source": "El Financiero",
-    "published": "2026-12-28T07:30:00+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 72,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "2026 en cuatro números y una fecha",
-    "summary": "México cierra 2026 como principal proveedor de Estados Unidos, con importaciones desde el país 22.5% mayores en los primeros diez meses, pero con poco avance para reducir los aranceles a autos, autopartes, acero y aluminio. El autor advierte que la oferta exportadora sigue poco diversificada y vulnerable a Trump. Alrededor de 85% de los productos mexicanos cumple las reglas de origen del T-MEC.",
-    "link": "https://www.elfinanciero.com.mx/opinion/jorge-molina-larrondo/2026/12/28/2026-en-cuatro-numeros-y-una-fecha/",
-    "source": "El Financiero",
-    "published": "2026-12-28T07:00:00+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Informalidad y baja creación de empleo marcan el 2026",
-    "summary": "La población ocupada creció en 632,080 personas entre diciembre de 2025 y noviembre de 2026, apenas 52.6% de los 1.2 millones de empleos que México requiere al año. La informalidad sumó 836,269 ocupaciones, mientras el trabajo formal perdió 204,189, según el Inegi.",
-    "link": "https://www.eleconomista.com.mx/capital-humano/informalidad-baja-creacion-empleo-marcan-20261228-850904.html",
-    "source": "El Economista",
-    "published": "2026-12-28T00:46:14-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 70,
+    "relevance_score": 75,
     "language": "es",
     "light": false
   },
   {
     "title": "India Police Arrest Couple After Banks Face Rash of Cyberattacks",
-    "summary": "Indian police made arrests in connection with a cyberattack on state-run Bank of Maharashtra. It is one of several recent incidents at the country's lenders that underscore the challenge of securing an increasingly digital financial system.",
+    "summary": "Indian police made arrests in connection with a cyberattack on state-run Bank of Maharashtra. It is one of several recent incidents at the country's lenders, underscoring the challenge of securing an increasingly digital financial system.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-28/india-police-arrest-shruti-mayur-bafna-banks-maharashtra-cyberattacks",
     "source": "Bloomberg",
     "published": "2026-12-28T06:19:50+00:00",
     "category": "Regulation / Governance / Risk",
-    "relevance_score": 78,
+    "relevance_score": 76,
     "language": "en",
     "light": true
   },
   {
-    "title": "Hacienda destaca que nivel de la deuda pública es sostenible: ‘Hay capacidad de pago del país’",
-    "summary": "La deuda bruta del sector público federal llegó a 56.4% del PIB al cierre de octubre, nivel que Hacienda considera sostenible; en términos netos, el SHRFSP se ubicó en 51.7%. El déficit presupuestario de enero a octubre fue menor al programado en un monto equivalente a 0.9% del PIB, lo que redujo las necesidades de financiamiento.",
-    "link": "https://www.elfinanciero.com.mx/economia/2026/12/28/hacienda-destaca-que-nivel-de-la-deuda-publica-es-sostenible-hay-capacidad-de-pago-del-pais/",
-    "source": "El Financiero",
-    "published": "2026-12-28T06:09:11+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 74,
-    "language": "es",
-    "light": false
-  },
-  {
     "title": "Quantum Computing Threat Offers Thales Years of Hardware Demand",
-    "summary": "Thales expects to benefit from a multibillion-dollar wave of spending as companies upgrade their encryption. The upgrades are meant to guard against threats posed by quantum computing.",
+    "summary": "Thales expects to benefit from a multibillion-dollar wave of spending as companies upgrade their encryption. The upgrades are intended to guard against threats posed by quantum computing.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-28/quantum-computing-threat-offers-thales-years-of-hardware-demand",
     "source": "Bloomberg",
     "published": "2026-12-28T05:15:00+00:00",
     "category": "Regulation / Governance / Risk",
-    "relevance_score": 70,
+    "relevance_score": 69,
     "language": "en",
     "light": true
   },
   {
+    "title": "Los mejores relojes de lujo de 2026, según 45 expertos: solo un Rolex entró en la lista",
+    "summary": "El Chronograph Flyback de la firma independiente Rexhep Rexhepi encabezó la encuesta anual de GQ sobre los mejores relojes, con 43 votos. Superó a casas como Rolex, que solo colocó un modelo en la lista; también figuran Vacheron Constantin y Breguet.",
+    "link": "https://www.bloomberglinea.com/estilo-de-vida/los-mejores-relojes-de-lujo-de-2026-segun-45-expertos-solo-un-rolex-entro-en-la-lista/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-28T05:00:00+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 62,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "AI Supply Chain Firms Crowd Hong Kong’s Year-End IPO Rush",
-    "summary": "Chip suppliers Alkaidsemi Technologies and XTX Technology lead a pack of Hong Kong IPOs in the year's final trading week. The rush caps a blowout year for first-time share sales in the city.",
+    "summary": "Chip suppliers Alkaidsemi Technologies and XTX Technology are leading a group of Hong Kong IPOs in the year's final trading week. The rush caps a blowout year for first-time share sales in the city.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush",
     "source": "Bloomberg",
     "published": "2026-12-28T03:49:15+00:00",
@@ -199,12 +254,12 @@
   },
   {
     "title": "Megaspeed Charged by Singapore for Smuggling Nvidia Chips",
-    "summary": "Singapore became the first country to bring criminal charges against Megaspeed International, accused of smuggling Nvidia AI chips to China. The move signals the city-state's resolve to clamp down on the trade.",
+    "summary": "Singapore became the first country to bring criminal charges against Megaspeed International. The case signals its resolve to clamp down on the smuggling of Nvidia AI chips to China.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges",
     "source": "Bloomberg",
     "published": "2026-12-28T02:29:38+00:00",
     "category": "AI & Agents",
-    "relevance_score": 72,
+    "relevance_score": 71,
     "language": "en",
     "light": true
   },
@@ -221,7 +276,7 @@
   },
   {
     "title": "Trump will not sign China export controls bill but says it will become law",
-    "summary": "Trump said he won't sign the China export controls bill but that it will become law anyway. He reversed an earlier pledge to sign it, calling the legislation 'bad and dangerous' for the US.",
+    "summary": "President Trump said he will not sign the China export controls bill but that it will become law anyway. He reversed an earlier pledge to sign it, calling the legislation 'bad and dangerous' for the US.",
     "link": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-27T23:35:47+00:00",
@@ -231,19 +286,8 @@
     "light": true
   },
   {
-    "title": "Dollar Gains, Equity Futures Fall as US Hits Cuba: Markets Wrap",
-    "summary": "US equity futures declined and the dollar gained after the US launched a 'precision strike' against Cuba. The move ratcheted up geopolitical tensions at the start of the last trading week of the year.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
-    "source": "Bloomberg",
-    "published": "2026-12-27T22:04:48+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 70,
-    "language": "en",
-    "light": true
-  },
-  {
     "title": "Ahorro voluntario en las Afores choca con brecha salarial y educativa, dice Consar",
-    "summary": "Solo 12% de los trabajadores ahorra de forma voluntaria en las Afores: 8.5 millones de 70.5 millones de cuentas al cierre de septiembre, con saldo promedio de 30,872 pesos. Un estudio de la Consar halla que tener posgrado eleva más de cinco veces la probabilidad de ahorrar. También influyen el ingreso y poseer vivienda o vehículo.",
+    "summary": "El ahorro voluntario en las Afores choca con la brecha salarial y educativa, de acuerdo con la Consar, el regulador del sistema de ahorro para el retiro.",
     "link": "https://expansion.mx/economia/2026/12/27/ahorro-voluntario-en-las-afores-choca-con-brecha-salarial-y-educativa-informo-la-consar",
     "source": "Expansión",
     "published": "2026-12-27T20:00:29+00:00",
@@ -254,7 +298,7 @@
   },
   {
     "title": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
-    "summary": "Mistral AI said it suffered a 'security incident' in November. The French startup said the incident affected some of its so-called sandboxes.",
+    "summary": "French AI startup Mistral said it suffered a 'security incident' in November. The company said the breach affected some of its so-called sandboxes.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
     "source": "Bloomberg",
     "published": "2026-12-27T19:46:03+00:00",
@@ -275,57 +319,13 @@
     "light": true
   },
   {
-    "title": "Aleph House / Estudio Galera",
-    "summary": "Estudio Galera's Aleph House stands at the entrance to the golf course in Cariló, on an irregular plot surrounded by three streets. The project preserves plant species that attract hummingbirds and includes a dedicated viewing area for them.",
-    "link": "https://www.archdaily.com/1190871/aleph-house-estudio-galera",
-    "source": "ArchDaily",
-    "published": "2026-12-27T16:00:00+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 62,
-    "language": "en",
-    "light": false
-  },
-  {
-    "title": "Wass House / Studio MM Architect",
-    "summary": "Studio MM Architect renovated a gabled house in Accord, New York, turning it into a multi-volume home with a courtyard and pool. It sits in a sloping meadow surrounded by dense forest and was designed for a creative couple to host children and future grandchildren.",
-    "link": "https://www.archdaily.com/1037210/wass-house-studio-mm-architect",
-    "source": "ArchDaily",
-    "published": "2026-12-27T11:00:00+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 62,
-    "language": "en",
-    "light": false
-  },
-  {
     "title": "Por qué el nuevo 4x1.000 sí podría funcionar donde fracasó la reforma de 2022",
-    "summary": "La Ley de Rescate Económico de Colombia permitirá desde 2027 mover dinero entre cuentas propias en distintas entidades sin pagar el 4x1.000. Camilo Poveda, CEO de Mono, sostiene que esta vez sí funcionará porque los bancos podrán monitorear los traslados entre cuentas de un mismo titular sin depender de la interoperabilidad que exigía la reforma de 2022.",
+    "summary": "A partir de 2027, personas y empresas en Colombia podrán mover dinero entre sus propias cuentas en distintas entidades sin pagar el 4x1.000. Camilo Poveda, CEO de la fintech Mono, sostiene que esta reforma es más viable que la de 2022 porque no exige interoperabilidad entre bancos.",
     "link": "https://www.bloomberglinea.com/latinoamerica/colombia/por-que-el-nuevo-4x1000-si-podria-funcionar-donde-fracaso-la-reforma-de-2022/",
     "source": "Bloomberg Línea",
     "published": "2026-12-27T10:00:00+00:00",
     "category": "Regulation / Governance / Risk",
-    "relevance_score": 72,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "El mapa de vuelos cambiará en 2027 con Aeroméxico, Volaris, Viva y Mexicana preparan nuevas rutas",
-    "summary": "Aeroméxico sumará en 2027 rutas desde CDMX a Orange County, Fort Lauderdale y Portland en enero, y a Montego Bay, Nassau y Milán en marzo, además de Guadalajara-París en abril. Viva pospuso al 20 de marzo su ruta Nuevo Laredo-Tampico, con escala hacia Cancún, por la inspección de motores Pratt & Whitney. Mexicana priorizará la eficiencia operativa sobre los nuevos destinos.",
-    "link": "https://expansion.mx/empresas/2026/12/26/nuevas-rutas-para-2027-de-aeromexico-volaris-viva-y-mexicana",
-    "source": "Expansión",
-    "published": "2026-12-26T20:06:49+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "El negocio de los fideicomisos crece bajo la lupa de Banxico y el GAFI",
-    "summary": "La industria fiduciaria mexicana, que administraba 11.2 billones de pesos al cierre de octubre según la CNBV, enfrentará en 2027 mayores exigencias contra el lavado de dinero por una nueva circular de Banxico y las observaciones del GAFI. Los bancos deberán identificar a los beneficiarios finales y el origen de los recursos. Tras la salida de CIBanco, Actinver, Invex y Multiva concentran 39.7% del patrimonio en fideicomisos.",
-    "link": "https://expansion.mx/economia/2026/12/26/el-negocio-de-los-fideicomisos-crece-bajo-la-lupa-de-banxico-y-el-gafi",
-    "source": "Expansión",
-    "published": "2026-12-26T15:30:30+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 90,
+    "relevance_score": 70,
     "language": "es",
     "light": false
   }
