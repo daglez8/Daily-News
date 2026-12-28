@@ -1,5 +1,126 @@
 [
   {
+    "title": "Restaurantes y hoteles en México: del sueño mundialista de 2026 al desafío de sobrevivir en 2027",
+    "summary": "La ocupación hotelera en México bajó a 56.1% entre enero y septiembre de 2026, desde 58% un año antes, pese al Mundial; los destinos de playa cayeron de 64.7% a 61.8%. Para 2027, el autor calcula que el alza de 10.5% al salario mínimo y la jornada de 46 horas elevarán cerca de 15.3% el costo por hora de quien gana el mínimo.",
+    "link": "https://expansion.mx/opinion/2026/12/28/restaurantes-y-hoteles-en-mexico-del-sueno-mundialista-de-2026-al-desafio-de-sobrevivir-en-2027",
+    "source": "Expansión",
+    "published": "2026-12-28T12:04:50+00:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 65,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Anthropic Faces Greater Scrutiny in 2027 on Sales and AI Safety",
+    "summary": "After a record-breaking IPO, Anthropic is getting used to life as a public company. Bloomberg reports the AI model maker faces greater scrutiny in 2027 over its sales and AI safety.",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-28/anthropic-faces-greater-scrutiny-in-2027-on-sales-and-ai-safety",
+    "source": "Bloomberg",
+    "published": "2026-12-28T12:02:01+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 90,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Banco Guayaquil Braces for Loan Losses as El Niño Pounds Ecuador",
+    "summary": "Banco Guayaquil is setting aside more money to cover potential loan losses. A historic El Niño is battering Ecuador's farmers and shrimp producers.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-28/banco-guayaquil-braces-for-loan-losses-as-el-nino-pounds-ecuador",
+    "source": "Bloomberg",
+    "published": "2026-12-28T12:00:00+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 70,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Energía, agua y la presión en Querétaro, los cinco retos que definirán a los data centers en México en 2027",
+    "summary": "México opera 484 megavatios en centros de datos y requiere habilitar 1,730 adicionales hacia 2031, según la Mexdc. Los retos para 2027 son el suministro eléctrico, las exigencias técnicas de la IA, el agua, el talento y la diversificación geográfica. Querétaro concentra 72% de la capacidad nacional, lo que presiona sus redes eléctrica e hídrica.",
+    "link": "https://expansion.mx/tecnologia/2026/12/28/retos-data-centers-mexico-2027-energia-agua-queretaro-mexdc",
+    "source": "Expansión",
+    "published": "2026-12-28T11:55:43+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 76,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "México encara un 2027 de inflación persistente, presiones fiscales y tensiones comerciales",
+    "summary": "Economistas consultados por Expansión prevén que México crezca entre 1.8% y 2% en 2027, con inflación cercana a 4% y presiones sobre el peso. Finamex estima que el diferencial de tasas con Estados Unidos podría reducirse a entre 175 y 200 puntos base. Bajar el déficit a 3.9% del PIB y la revisión del T-MEC serán los principales retos.",
+    "link": "https://expansion.mx/economia/2026/12/28/mexico-2027-inflacion-presiones-fiscales-tmec",
+    "source": "Expansión",
+    "published": "2026-12-28T11:55:20+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 88,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "CLO Market’s ‘Next Version’ Fueled by Wall Street-Backed Startup",
+    "summary": "Collateralized loan obligations, which package leveraged loans into bonds, have long relied on old-school credit picking. At least one manager, a Wall Street-backed startup, is now handing much of that work to algorithms.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-28/clo-market-s-next-version-fueled-by-wall-street-backed-startup",
+    "source": "Bloomberg",
+    "published": "2026-12-28T11:30:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 85,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Ataque de Donald Trump a Cuba deprecia al peso mexicano y ‘tira’ Wall Street: Así reaccionaron los mercados",
+    "summary": "El dólar llegó a 19.97 pesos la madrugada del lunes tras el ataque de Estados Unidos a Cuba, desde un cierre de 19.84 el 24 de diciembre, y luego se moderó a alrededor de 19.91. Los futuros del S&P 500 cayeron 0.6% y los del Nasdaq 100, 1.4%, también por la preocupación sobre las exportaciones de chips a Asia.",
+    "link": "https://www.elfinanciero.com.mx/mercados/2026/12/28/donald-trump-ataca-a-cuba-y-sube-el-precio-del-dolar-peso-mexicano-se-deprecia/",
+    "source": "El Financiero",
+    "published": "2026-12-28T08:22:04+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 74,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "EQT Lifts Kakaku Offer Again, Prolonging Battle With Bain, Oasis",
+    "summary": "EQT raised its offer for Kakaku.com again, extending its campaign to take the Japanese internet company private. Key investor Oasis Management had signaled support for a rival bid by Bain Capital.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-28/eqt-lifts-kakaku-offer-again-prolonging-battle-with-bain-oasis",
+    "source": "Bloomberg",
+    "published": "2026-12-28T08:01:43+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 74,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Dólar en América Latina: dónde caería en 2027 y qué monedas preocupan a Wall Street",
+    "summary": "Wall Street prevé que en 2027 el dólar pierda terreno en Chile y Perú y se fortalezca en Colombia y Argentina, con menos consenso sobre las monedas de Brasil y México. Tasas estadounidenses elevadas por más tiempo restarían atractivo a las divisas de la región. Para Bloomberg Intelligence, ninguna moneda surge como clara ganadora.",
+    "link": "https://www.bloomberglinea.com/mercados/dolar-en-america-latina-donde-caeria-en-2027-y-que-monedas-preocupan-a-wall-street/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-28T08:00:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 74,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Los 10 principales pronósticos de los mercados financieros para 2027",
+    "summary": "Bursamétrica proyecta al S&P 500 en 8,450 puntos al cierre de 2027, un avance cercano a 14%, impulsado por las utilidades ligadas a la IA. Su escenario base combina la expansión de la IA y los centros de datos con una inflación persistente que obliga a los bancos centrales a mantener una postura restrictiva.",
+    "link": "https://www.elfinanciero.com.mx/opinion/ernesto-o-farrill-santoscoy/2026/12/28/los-10-principales-pronosticos-de-los-mercados-financieros-para-2027/",
+    "source": "El Financiero",
+    "published": "2026-12-28T07:40:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 74,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Nuestros datos personales no deben exponerse por fracaso del control antispam",
+    "summary": "El autor advierte que los próximos lineamientos antispam podrían exponer datos personales si amplían la revisión de comunicaciones. Propone fortalecer y articular el REPEP de Profeco y el REUS de Condusef, con una base nacional de exclusión y consentimiento acreditable de quien envía publicidad. También cuestiona quién auditará el filtrado de mensajes previsto en el convenio de interconexión de Telcel para 2027.",
+    "link": "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/28/nuestros-datos-personales-no-deben-exponerse-por-fracaso-del-control-antispam/",
+    "source": "El Financiero",
+    "published": "2026-12-28T07:30:00+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 72,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "2026 en cuatro números y una fecha",
     "summary": "México cierra 2026 como principal proveedor de Estados Unidos, con importaciones desde el país 22.5% mayores en los primeros diez meses, pero con poco avance para reducir los aranceles a autos, autopartes, acero y aluminio. El autor advierte que la oferta exportadora sigue poco diversificada y vulnerable a Trump. Alrededor de 85% de los productos mexicanos cumple las reglas de origen del T-MEC.",
     "link": "https://www.elfinanciero.com.mx/opinion/jorge-molina-larrondo/2026/12/28/2026-en-cuatro-numeros-y-una-fecha/",
@@ -52,6 +173,17 @@
     "category": "Regulation / Governance / Risk",
     "relevance_score": 70,
     "language": "en",
+    "light": true
+  },
+  {
+    "title": "Viven aseguradoras bonanza y pesadilla",
+    "summary": "Las aseguradoras médicas muestran resultados contrastantes. Unas acumulan ganancias millonarias, mientras otras reportan pérdidas por mayores costos.",
+    "link": "https://www.reforma.com/viven-aseguradoras-bonanza-y-pesadilla/ar3339356",
+    "source": "Reforma",
+    "published": "2026-12-28T05:00:38-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 72,
+    "language": "es",
     "light": true
   },
   {
@@ -251,6 +383,17 @@
     "relevance_score": 86,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Aleph House / Estudio Galera",
+    "summary": "Estudio Galera's Aleph House stands at the entrance to the golf course in Cariló, on an irregular plot surrounded by three streets. The project preserves plant species that attract hummingbirds and includes a dedicated viewing area for them.",
+    "link": "https://www.archdaily.com/1190871/aleph-house-estudio-galera",
+    "source": "ArchDaily",
+    "published": "2026-12-27T16:00:00+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 62,
+    "language": "en",
+    "light": false
   },
   {
     "title": "ChatGPT’s Memory Feature Raises Privacy Concerns",
@@ -5353,149 +5496,6 @@
     "published": "2026-12-17T11:09:57+00:00",
     "category": "Mortgage / Housing Finance",
     "relevance_score": 72,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Inteligencia artificial: gigantes tecnológicos sacuden Wall Street",
-    "summary": "En uno de los mayores ciclos de inversión de la historia de EE.UU., la demanda de capital de las tecnológicas para IA está abriendo una nueva era de volatilidad en Wall Street.",
-    "link": "https://www.bloomberg.com/news/features/2026-12-17/inteligencia-artificial-gigantes-tecnologicos-sacuden-wall-street",
-    "source": "Bloomberg",
-    "published": "2026-12-17T11:00:27+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "¿Rentas justas?",
-    "summary": "Columna sobre la aprobación de la Ley de Rentas Justas en la CDMX, que limita los incrementos anuales de alquiler a la inflación. El gobierno la presenta como medida contra la gentrificación y el desplazamiento.",
-    "link": "https://www.elfinanciero.com.mx/opinion/claudia-olguin/2026/12/17/rentas-justas/",
-    "source": "El Financiero",
-    "published": "2026-12-17T11:00:00+00:00",
-    "category": "Real Estate & Foreign Buyers",
-    "relevance_score": 70,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Europe Fines TikTok Record €1.9 Billion for Addictive Design",
-    "summary": "The EU fined ByteDance's TikTok a record €1.91 billion ($2 billion) for addictive features that keep users hooked. It is the largest fine yet under the bloc's online content rulebook.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-17/europe-fines-tiktok-record-1-9-billion-for-addictive-design",
-    "source": "Bloomberg",
-    "published": "2026-12-17T11:00:00+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Mexicanos usan más los meses sin intereses para financiar sus compras: son 28.3% de la deuda en TC",
-    "summary": "Los meses sin intereses ya representan 28.3% de la deuda en tarjetas de crédito en México, frente a 21% en 2015, según Banxico. El esquema permite pagar en hasta 72 parcialidades al mismo precio, y su creciente peso cambia la dinámica de ingresos y riesgo del crédito al consumo.",
-    "link": "https://www.eleconomista.com.mx/finanzaspersonales/mexicanos-meses-intereses-financiar-compras-son-28-3-deuda-tc-20261217-849242.html",
-    "source": "El Economista",
-    "published": "2026-12-17T10:55:00-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 78,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Días de quincena, los de mayor número de fraudes: 7 formas en las que te engañan y cómo protegerte",
-    "summary": "La Condusef identifica diciembre como el mes con más reclamaciones por posible fraude, impulsado por aguinaldos y compras de temporada. La nota describe siete modalidades de engaño en canales digitales y físicos y cómo protegerse.",
-    "link": "https://www.eleconomista.com.mx/finanzaspersonales/dias-quincena-mayor-numero-fraudes-7-formas-te-enganan-protegerte-20261217-849421.html",
-    "source": "El Economista",
-    "published": "2026-12-17T10:50:00-06:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 64,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "México atenderá recomendaciones del GAFI ante deficiencias en lucha vs lavado de dinero",
-    "summary": "Hacienda afirmó que México atenderá las recomendaciones del GAFI tras las deficiencias detectadas en la lucha contra el lavado de dinero y el financiamiento al terrorismo. La SHCP prometió trabajo conjunto entre instituciones nacionales y el sector privado para fortalecer la prevención, lo que anticipa mayor exigencia de PLD para entidades financieras.",
-    "link": "https://www.eleconomista.com.mx/sectorfinanciero/mexico-atendera-recomendaciones-gafi-deficiencias-lucha-vs-lavado-dinero-20261217-849539.html",
-    "source": "El Economista",
-    "published": "2026-12-17T10:32:23-06:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 84,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "AI will redraw the boundaries of companies",
-    "summary": "The Economist argues AI will reshape where companies draw their boundaries — what they do in-house versus buy or outsource — while asking how exactly that will play out. Headline/blurb only.",
-    "link": "https://www.economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-boundaries-of-companies",
-    "source": "The Economist",
-    "published": "2026-12-17T10:26:02+00:00",
-    "category": "Leadership & Future of Work",
-    "relevance_score": 78,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Rentas justas, ¿para quién?",
-    "summary": "El Congreso de la CDMX aprobó tras más de 20 horas de sesión la Ley de Rentas Justas, que limita el aumento anual de los alquileres a la inflación del año anterior. Lo novedoso es que el tope aplica incluso cuando cambia el inquilino; la columna cuestiona que el debate se reduzca a si topar rentas funciona o no.",
-    "link": "https://www.elfinanciero.com.mx/opinion/raquel-lopez-portillo-maltos/2026/12/17/rentas-justas-para-quien/",
-    "source": "El Financiero",
-    "published": "2026-12-17T09:30:00+00:00",
-    "category": "Real Estate & Foreign Buyers",
-    "relevance_score": 76,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Why Australia Is an Attractive Target for Hackers",
-    "summary": "Hackers accessed data on over 14 million people in about a week and wiped billions off the value of Australia's largest retailer. Bloomberg explains why Australia has become an attractive target and the lessons for other countries.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-17/why-australia-is-an-attractive-target-for-hackers-video",
-    "source": "Bloomberg",
-    "published": "2026-12-17T09:17:57+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Así cerró la inflación de noviembre 2026 en América Latina, de México a Argentina",
-    "summary": "La inflación ha subido gradualmente en la mayoría de las grandes economías latinoamericanas en noviembre de 2026, impulsada por los combustibles. Venezuela, pese a cerrar en 306.8% anual, muestra una desaceleración importante.",
-    "link": "https://www.bloomberglinea.com/latinoamerica/asi-cerro-la-inflacion-de-noviembre-2026-en-america-latina-de-mexico-a-argentina/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-17T09:00:00+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 68,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Ley de Rentas, son los jóvenes... los jóvenes pobres",
-    "summary": "Columna sobre la recién aprobada Ley de Rentas de la CDMX, que el autor califica como un terremoto para los derechos de los propietarios al fijar condiciones de arrendamiento. La ley se inscribe en el 'derecho al arraigo' impulsado por Clara Brugada e impone un mecanismo de control sobre las rentas.",
-    "link": "https://www.elfinanciero.com.mx/opinion/salvador-camarena/2026/12/17/ley-de-rentas-son-los-jovenes-los-jovenes-pobres/",
-    "source": "El Financiero",
-    "published": "2026-12-17T06:48:21+00:00",
-    "category": "Mortgage / Housing Finance",
-    "relevance_score": 76,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Anthropic suspende su colaboración con Mercor tras un ciberataque",
-    "summary": "Anthropic suspendió su colaboración con Mercor, startup que provee datos para entrenar modelos de IA, después de que ésta sufriera un ciberataque, según Forbes. Un portavoz de Anthropic dijo que no hay pruebas de que el ataque haya permitido acceder a sus modelos o a datos de clientes.",
-    "link": "https://www.eleconomista.com.mx/tecnologia/anthropic-suspende-colaboracion-mercor-ciberataque-20261217-849498.html",
-    "source": "El Economista",
-    "published": "2026-12-17T06:22:08-06:00",
-    "category": "AI & Agents",
-    "relevance_score": 85,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Trump dice que Amazon y Microsoft podrán suscribir Acuerdo de la Casa Blanca sobre Superinteligencia",
-    "summary": "Trump dijo que Amazon y Microsoft firmarán el Acuerdo de la Casa Blanca sobre Superinteligencia, ya suscrito por Nvidia y OpenAI. El acuerdo no es jurídicamente vinculante, aunque Trump lo describe como 'moralmente vinculante' y busca coordinar a las empresas con la llamada Fuerza de Superinteligencia.",
-    "link": "https://www.eleconomista.com.mx/internacionales/trump-dice-amazon-microsoft-podran-suscribir-acuerdo-casa-blanca-sobre-superinteligencia-20261217-849497.html",
-    "source": "El Economista",
-    "published": "2026-12-17T06:15:58-06:00",
-    "category": "AI & Agents",
-    "relevance_score": 78,
     "language": "es",
     "light": false
   }
