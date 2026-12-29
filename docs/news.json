@@ -1,5 +1,170 @@
 [
   {
+    "title": "A nivel récord: Auge en inversiones de IA dispara déficit comercial de EU",
+    "summary": "El déficit comercial de bienes de Estados Unidos subió 8.7% mensual en noviembre, a un récord de 162,706 millones de dólares, cuando los economistas esperaban una reducción. Lo impulsaron las importaciones de bienes de capital ligadas a infraestructura de IA, que crecieron 76.9% anual y ya representan 48.6% del total importado.",
+    "link": "https://www.elfinanciero.com.mx/economia/2026/12/29/a-nivel-record-auge-en-inversiones-de-ia-dispara-deficit-comercial-de-eu/",
+    "source": "El Financiero",
+    "published": "2026-12-29T06:08:20+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 74,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "La nueva prioridad de los bancos: la ciberseguridad",
+    "summary": "El aumento de los ciberataques lleva a directivos bancarios a reorientar inversión y recursos tecnológicos hacia la protección de sus entidades. La IA agrava el dilema: los bancos invierten en ella para ganar eficiencia, pero también facilita los ataques y obliga a gastar más en defensa. Los inversionistas tienen poca visibilidad sobre el costo final.",
+    "link": "https://www.eleconomista.com.mx/sectorfinanciero/nueva-prioridad-bancos-ciberseguridad-20261228-851064.html",
+    "source": "El Economista",
+    "published": "2026-12-28T23:51:37-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 90,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Bancos chinos aumentarán gasto en protección digital",
+    "summary": "Los mayores bancos estatales de China elevarán su presupuesto de ciberseguridad en 2027 para defenderse de ataques asistidos por IA, según tres fuentes. ICBC, ABC y CCB prevén aumentos de entre 10 y 15%, que incluyen pruebas de cifrado más resistente.",
+    "link": "https://www.eleconomista.com.mx/sectorfinanciero/bancos-chinos-aumentaran-gasto-proteccion-digital-20261228-851063.html",
+    "source": "El Economista",
+    "published": "2026-12-28T23:48:27-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 82,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "¿Un colapso de la IA provocaría una grave recesión mundial?",
+    "summary": "Un desplome de las acciones tecnológicas es, según esta columna, el riesgo más grave para la economía global en 2027. La mayoría de los analistas anticipa que la recesión resultante sería peor que la de 2001, pero menos dolorosa que la de 2008, porque el golpe podría no amplificarse a través del sistema financiero.",
+    "link": "https://www.eleconomista.com.mx/opinion/colapso-ia-provocaria-grave-recesion-mundial-20261228-851062.html",
+    "source": "El Economista",
+    "published": "2026-12-28T23:44:51-06:00",
+    "category": "AI & Agents",
+    "relevance_score": 78,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "European IPOs buck global trend to shrink in 2026",
+    "summary": "European IPOs shrank in 2026, bucking the global trend. Many candidates changed their plans because of volatile geopolitics and turmoil in key sectors such as software and defence.",
+    "link": "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-29T05:00:12+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 76,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "HKMA Overnight Lending to Banks Hits Record After Lender Outage",
+    "summary": "The Hong Kong Monetary Authority lent banks a record amount through its overnight liquidity facility on Monday. The demand followed payment delays at a local lender that disrupted interbank fund flows.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/hkma-overnight-lending-to-banks-hits-record-after-lender-outage",
+    "source": "Bloomberg",
+    "published": "2026-12-29T04:49:56+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 70,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears",
+    "summary": "US Treasuries declined across the curve as the attack on Cuba added to concerns over America's fiscal health and inflation.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears",
+    "source": "Bloomberg",
+    "published": "2026-12-29T03:58:23+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 68,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Singapore Wealth Manager Endowus Reports Hack of Client Data",
+    "summary": "Endowus, a Singapore investment platform with more than S$17 billion in group assets under advice as of June, told clients that some of their personal details were accessed in a Christmas Eve hack.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/singapore-wealth-manager-endowus-reports-hack-of-client-data",
+    "source": "Bloomberg",
+    "published": "2026-12-29T03:23:14+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 80,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Ant Unit Robbyant Raises $898 Million for Humanoid Expansion",
+    "summary": "Robbyant, a unit of Ant Group, has raised about 6 billion yuan ($898 million). The money will fund its humanoid robot expansion and the development of its foundation models.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/ant-unit-robbyant-raises-898-million-for-humanoid-expansion",
+    "source": "Bloomberg",
+    "published": "2026-12-29T02:00:00+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 73,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Chinese AI Companion App Barred by Apple Scores $1 Billion Value",
+    "summary": "Chinese AI companion app Tipsy Chat doubled its valuation to more than $1 billion in a funding round. The two-year-old company's raise reflects investor appetite for practical AI products that can generate revenue.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value",
+    "source": "Bloomberg",
+    "published": "2026-12-29T01:26:23+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 70,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026",
+    "summary": "Chinese stocks have been hit by what the FT's headline quotes as an \"absolutely brutal\" tech sell-off in 2026. The CSI 300 index is on track for its biggest annual slide since the pandemic.",
+    "link": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-29T01:00:01+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 67,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "US Removes Chinese Memory Firm CXMT from Pentagon Blacklist",
+    "summary": "The Pentagon removed Chinese memory maker CXMT from a blacklist of companies accused of aiding China's military. The surprise decision came after Beijing and Washington clashed over impending restrictions on AI chips.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/us-removes-chinese-memory-linchpin-cxmt-from-pentagon-blacklist",
+    "source": "Bloomberg",
+    "published": "2026-12-29T00:23:31+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 67,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Japan’s AI Trade Shifts Toward Small-Cap Software, Cyber Firms",
+    "summary": "Japanese stock investors are turning to smaller technology companies in their search for AI winners. They are betting that growing adoption will boost earnings at cybersecurity and software firms.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-28/japan-s-ai-trade-shifts-toward-small-cap-software-cyber-firms",
+    "source": "Bloomberg",
+    "published": "2026-12-28T23:11:42+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 68,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Nextdc Rejects Goodman, Digital Realty Bid to Take Board Seats",
+    "summary": "Australian data center operator Nextdc rejected a proposal from Goodman Group and Digital Realty to reshape its board and business. It accused the two rivals of trying to seize control without paying shareholders a premium.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-28/nextdc-rejects-goodman-digital-realty-bid-to-take-board-seats",
+    "source": "Bloomberg",
+    "published": "2026-12-28T22:09:22+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 73,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "S&P 500 rompe racha de dos días al alza tras ataque a Cuba y restricciones a chips para China",
+    "summary": "El S&P 500 cayó 0.16% y el Nasdaq 0.38% el lunes, tras el ataque de Estados Unidos a Cuba y las nuevas restricciones a la exportación de chips a China. Los índices recortaron parte de las pérdidas por la tarde y el dólar se fortaleció como refugio. La baja participación de fin de año podría amplificar los movimientos.",
+    "link": "https://www.bloomberglinea.com/mercados/el-sp-500-cae-y-el-dolar-sube-tras-el-ataque-de-eeuu-a-cuba-y-restricciones-a-china/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-28T21:36:08+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 72,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "AI is making recruiters return to old talent-hunting ways",
     "summary": "Bot-generated CVs are eroding the value of digital job applications. The Economist reports that AI is pushing recruiters back towards older ways of finding talent.",
     "link": "https://www.economist.com/finance-and-economics/2026/12/28/ai-is-making-recruiters-return-to-old-talent-hunting-ways",
@@ -11,67 +176,12 @@
     "light": true
   },
   {
-    "title": "Construcción de vivienda en la Ciudad de México, en picada",
-    "summary": "La Ciudad de México registró apenas 568 viviendas en construcción de enero a noviembre de 2026, mientras el precio promedio llegó a 4.36 millones de pesos, frente a 1.98 millones a nivel nacional. Especialistas lo atribuyen al costo del suelo, al desequilibrio entre oferta y demanda y a permisos que tardan entre 12 y 36 meses. Las condiciones del mercado también frenan el programa Vivienda para el Bienestar, con un precio de referencia cercano a 627,000 pesos.",
-    "link": "https://www.eleconomista.com.mx/econohabitat/construccion-vivienda-ciudad-mexico-picada-20261228-850950.html",
-    "source": "El Economista",
-    "published": "2026-12-28T12:24:08-06:00",
-    "category": "Mortgage / Housing Finance",
-    "relevance_score": 91,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "SEC Defends Ending Decades-Old Rule Backed by Citadel Securities",
-    "summary": "The SEC is defending its rescission of a rule meant to ensure trades were executed at the best displayed price on an exchange. The agency says the measure had not kept up with market developments. Citadel Securities had backed the decades-old rule.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-28/sec-defends-ending-decades-old-rule-backed-by-citadel-securities",
-    "source": "Bloomberg",
-    "published": "2026-12-28T17:42:15+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Hedge Funds Privately Meet Trump Officials While Betting on Deals",
-    "summary": "Senior US officials met in Washington in October with a select group of Wall Street investors who bet on which corporate deals the government might block or approve. The private meetings took place while the funds were wagering on those outcomes.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-28/hedge-funds-privately-meet-trump-officials-while-betting-on-deals",
-    "source": "Bloomberg",
-    "published": "2026-12-28T17:10:19+00:00",
+    "title": "Dólar sube en América Latina tras el ataque de EE.UU. a Cuba: las monedas que más pierden",
+    "summary": "Las principales monedas de América Latina perdían terreno frente al dólar el lunes, tras el ataque de Estados Unidos a Cuba. El índice DXY subía 0.34%, a 106.42 puntos, y el real brasileño se depreciaba 0.46% hacia las 10:10 ET. Un operador de Monex ve margen para más ganancias del dólar de cara al nuevo año.",
+    "link": "https://www.bloomberglinea.com/mercados/dolar-sube-en-america-latina-tras-el-ataque-de-eeuu-a-cuba-las-monedas-que-mas-pierden/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-28T15:34:13+00:00",
     "category": "Capital Markets & M&A",
-    "relevance_score": 76,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Kapital impulsa inversión de Corea y Japón en México para 2027",
-    "summary": "Kapital Grupo Financiero realizó una gira por Corea del Sur y Japón del 11 al 20 de diciembre para promover a México como destino de inversión. La delegación, encabezada por su cofundador René Saúl, se reunió con más de 30 empresas automotrices, tecnológicas, manufactureras y logísticas. También analizó mecanismos de acompañamiento financiero para compañías que buscan iniciar o ampliar operaciones en el país.",
-    "link": "https://www.eleconomista.com.mx/empresas/kapital-impulsa-inversion-corea-japon-mexico-20261228-850503.html",
-    "source": "El Economista",
-    "published": "2026-12-28T10:55:07-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 85,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Investigadores mexicanos prueban IA para analizar 10,000 mastografías en una computadora portátil",
-    "summary": "Investigadores del CICESE y la Universidad de Sonora desarrollaron un método de IA que clasifica mastografías según la sospecha de cáncer, con sensibilidad de hasta 96% en pruebas experimentales. Lo hicieron en una MacBook Air con 8 GB de memoria y 10,000 imágenes. Buscan que eventualmente sirva en hospitales públicos con recursos tecnológicos limitados.",
-    "link": "https://www.eleconomista.com.mx/tecnologia/investigadores-mexicanos-prueban-ia-analizar-10-000-mastografias-computadora-portatil-20261228-850842.html",
-    "source": "El Economista",
-    "published": "2026-12-28T10:00:00-06:00",
-    "category": "AI & Agents",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Peso ‘resiente’ operación militar de Trump contra Cuba: Dólar abre en 19.92 unidades",
-    "summary": "El peso abrió la semana con una depreciación de 0.44%, a 19.93 unidades por dólar, tras los ataques militares de Estados Unidos en Cuba. Monex atribuye la presión a la mayor demanda de activos refugio. Trump advirtió que podría haber nuevos ataques según la respuesta de La Habana.",
-    "link": "https://www.elfinanciero.com.mx/mercados/2026/12/28/peso-dolar-precio-hoy-28-de-diciembre-de-2026/",
-    "source": "El Financiero",
-    "published": "2026-12-28T15:44:57+00:00",
-    "category": "Financial Services Mexico",
     "relevance_score": 76,
     "language": "es",
     "light": false
@@ -88,34 +198,12 @@
     "light": true
   },
   {
-    "title": "Strategy (MSTR) Pauses BTC Buying, Repurchases $243 Million of Preferred Shares",
-    "summary": "Michael Saylor's Strategy paused its Bitcoin buying after eight consecutive weeks of purchases and repurchased another $243 million of its preferred shares. Unrealized losses at the largest corporate holder of the cryptocurrency have swelled to around $23 billion.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-28/strategy-mstr-pauses-btc-buying-repurchases-243-million-of-preferred-shares",
-    "source": "Bloomberg",
-    "published": "2026-12-28T15:11:42+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
     "title": "De 7,999 a 44,000 pesos, probamos Pixel Watch 5, Oura Ring 5 y Eight Sleep para cuidar tu salud en 2027",
     "summary": "Expansión probó el Pixel Watch 5, el Oura Ring 5 y Eight Sleep, tres opciones para cuidar la salud en 2027. Los precios van de 7,999 a 44,000 pesos.",
     "link": "https://expansion.mx/tecnologia/2026/12/28/pixel-watch-5-oura-ring-5-eight-sleep-salud-2027-mexico",
     "source": "Expansión",
     "published": "2026-12-28T15:00:32+00:00",
     "category": "Personal Interest Watchlist",
-    "relevance_score": 72,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "El S&P 500 cae y el dólar sube tras el ataque de EE.UU. a Cuba y restricciones a China",
-    "summary": "Wall Street retrocedía y el dólar se fortalecía tras el ataque de Estados Unidos a Cuba y las nuevas restricciones a la exportación de chips a China. El S&P 500 perdía 0.42% y el Nasdaq 0.70%. La baja liquidez de fin de año podría amplificar la volatilidad, sobre todo en mercados emergentes.",
-    "link": "https://www.bloomberglinea.com/mercados/el-sp-500-cae-y-el-dolar-sube-tras-el-ataque-de-eeuu-a-cuba-y-restricciones-a-china/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-28T14:35:38+00:00",
-    "category": "Capital Markets & M&A",
     "relevance_score": 72,
     "language": "es",
     "light": false
@@ -209,83 +297,6 @@
     "light": false
   },
   {
-    "title": "India Police Arrest Couple After Banks Face Rash of Cyberattacks",
-    "summary": "Indian police made arrests in connection with a cyberattack on state-run Bank of Maharashtra. It is one of several recent incidents at the country's lenders, underscoring the challenge of securing an increasingly digital financial system.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-28/india-police-arrest-shruti-mayur-bafna-banks-maharashtra-cyberattacks",
-    "source": "Bloomberg",
-    "published": "2026-12-28T06:19:50+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 76,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Quantum Computing Threat Offers Thales Years of Hardware Demand",
-    "summary": "Thales expects to benefit from a multibillion-dollar wave of spending as companies upgrade their encryption. The upgrades are intended to guard against threats posed by quantum computing.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-28/quantum-computing-threat-offers-thales-years-of-hardware-demand",
-    "source": "Bloomberg",
-    "published": "2026-12-28T05:15:00+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 69,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Los mejores relojes de lujo de 2026, según 45 expertos: solo un Rolex entró en la lista",
-    "summary": "El Chronograph Flyback de la firma independiente Rexhep Rexhepi encabezó la encuesta anual de GQ sobre los mejores relojes, con 43 votos. Superó a casas como Rolex, que solo colocó un modelo en la lista; también figuran Vacheron Constantin y Breguet.",
-    "link": "https://www.bloomberglinea.com/estilo-de-vida/los-mejores-relojes-de-lujo-de-2026-segun-45-expertos-solo-un-rolex-entro-en-la-lista/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-28T05:00:00+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "AI Supply Chain Firms Crowd Hong Kong’s Year-End IPO Rush",
-    "summary": "Chip suppliers Alkaidsemi Technologies and XTX Technology are leading a group of Hong Kong IPOs in the year's final trading week. The rush caps a blowout year for first-time share sales in the city.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush",
-    "source": "Bloomberg",
-    "published": "2026-12-28T03:49:15+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 76,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Megaspeed Charged by Singapore for Smuggling Nvidia Chips",
-    "summary": "Singapore became the first country to bring criminal charges against Megaspeed International. The case signals its resolve to clamp down on the smuggling of Nvidia AI chips to China.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges",
-    "source": "Bloomberg",
-    "published": "2026-12-28T02:29:38+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 71,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Maybank Singapore Cyberhack Triggers Unauthorized Transfers",
-    "summary": "Maybank's web banking platform in Singapore suffered a cybersecurity incident that led to unauthorized transfers from customer accounts. It is the latest in a wave of cyberattacks targeting Asian lenders.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-27/maybank-singapore-cyberattack-triggers-unauthorized-transfers",
-    "source": "Bloomberg",
-    "published": "2026-12-27T23:54:14+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 82,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Trump will not sign China export controls bill but says it will become law",
-    "summary": "President Trump said he will not sign the China export controls bill but that it will become law anyway. He reversed an earlier pledge to sign it, calling the legislation 'bad and dangerous' for the US.",
-    "link": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-27T23:35:47+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 76,
-    "language": "en",
-    "light": true
-  },
-  {
     "title": "Ahorro voluntario en las Afores choca con brecha salarial y educativa, dice Consar",
     "summary": "El ahorro voluntario en las Afores choca con la brecha salarial y educativa, de acuerdo con la Consar, el regulador del sistema de ahorro para el retiro.",
     "link": "https://expansion.mx/economia/2026/12/27/ahorro-voluntario-en-las-afores-choca-con-brecha-salarial-y-educativa-informo-la-consar",
@@ -295,17 +306,6 @@
     "relevance_score": 82,
     "language": "es",
     "light": false
-  },
-  {
-    "title": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
-    "summary": "French AI startup Mistral said it suffered a 'security incident' in November. The company said the breach affected some of its so-called sandboxes.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
-    "source": "Bloomberg",
-    "published": "2026-12-27T19:46:03+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 82,
-    "language": "en",
-    "light": true
   },
   {
     "title": "Can America beat China in open AI models?",
