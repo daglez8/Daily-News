@@ -1,5 +1,148 @@
 [
   {
+    "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
+    "summary": "A New York federal judge has temporarily blocked trading of single-stock “perpetual” futures on Kalshi, Coinbase and Kraken-owned Bitnomial.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/court-halts-single-stock-perp-trading-on-kalshi-coinbase",
+    "source": "Bloomberg",
+    "published": "2026-12-29T17:58:09+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 68,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Will the stock market crash at last in 2027?",
+    "summary": "The Economist asks whether stocks will finally crash in 2027. Its answer is not necessarily, though growth in profits looks unsustainably hot.",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/29/will-the-stock-market-crash-at-last-in-2027",
+    "source": "The Economist",
+    "published": "2026-12-29T17:53:05+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 74,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
+    "summary": "Anthropic has disabled a hidden fraud test in Claude after spyware accusations. The December trial sought to identify users who create fake accounts in bulk and resell access to banned regions such as China.",
+    "link": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-29T17:50:04+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 88,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Nu, Sura y Femsa: Jefferies recomienda estas 20 acciones para invertir en América Latina en 2027",
+    "summary": "Jefferies presentó sus 20 acciones recomendadas para América Latina en 2027, entre ellas Nu, Sura y Femsa. Anticipa un mercado de selección que favorece la calidad y la generación de efectivo, con presiones cambiarias y una desaceleración económica en la región, salvo en México y Perú.",
+    "link": "https://www.bloomberglinea.com/mercados/nu-sura-y-femsa-jefferies-recomienda-estas-20-acciones-para-invertir-en-america-latina-en-2027/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-29T16:33:06+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 77,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Cyber Risks Weigh on Bank Stocks for 2027",
+    "summary": "Bloomberg Intelligence analyst Herman Chan sees cybersecurity as the biggest risk for banks in 2027. Revenue growth at global investment banks could slow, with Goldman Sachs and Morgan Stanley particularly exposed, while expense inflation and AI investment weigh on operating leverage. Strong M&A may support advisory fees.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-29/cyber-risks-weigh-on-bank-stocks-for-2027-video",
+    "source": "Bloomberg",
+    "published": "2026-12-29T16:29:27+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 82,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Peso mexicano se deprecia por tensión entre EU y Cuba: Cotiza en 19.91 unidades",
+    "summary": "El peso abrió con una depreciación marginal de 0.07%, en 19.9139 unidades por dólar, mientras el mercado asimila el ataque de Estados Unidos a Cuba. Banco Base advierte que la baja liquidez de fin de año suele amplificar la volatilidad; la atención está en las minutas de la Fed del miércoles 30.",
+    "link": "https://www.elfinanciero.com.mx/mercados/2026/12/29/peso-dolar-precio-hoy-29-de-diciembre-de-2026/",
+    "source": "El Financiero",
+    "published": "2026-12-29T15:56:59+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 78,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Google System Breached by Hacker Who Stole Gemini AI Code",
+    "summary": "Google said a hacker breached a cloud-testing environment hosting its Gemini AI models and stole copies of their code. It is the latest attack against a major AI model developer.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
+    "source": "Bloomberg",
+    "published": "2026-12-29T15:15:16+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 87,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Italy Drops Planned EU AI Data Center Bid Due to Demand Concerns",
+    "summary": "Italy is dropping a bid for EU funding to build a major AI data center, according to people familiar with the matter. The concern is whether there is enough demand to justify the investment.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns",
+    "source": "Bloomberg",
+    "published": "2026-12-29T15:06:39+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 68,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Tomás Milmo reúne 85.97% del capital de Controladora Axtel con su oferta",
+    "summary": "Tomás Milmo reunió 85.97% del capital de Controladora Axtel con su oferta, según Expansión.",
+    "link": "https://expansion.mx/empresas/2026/12/29/tomas-milmo-avanza-regreso-control-axtel-4-tech-plus",
+    "source": "Expansión",
+    "published": "2026-12-29T14:47:59+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 72,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Wall Street banks shrug off IPO trading weakness with fee bonanza",
+    "summary": "Investment banks' revenues from listings rose 55% from the previous year to $3.7bn, even as trading in newly listed shares was weak.",
+    "link": "https://www.ft.com/content/ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-29T14:00:02+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 80,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "AI-driven megadeals push global M&A above $5tn",
+    "summary": "Global M&A has passed $5tn, making this the second-biggest year on record for dealmaking. A rush to add artificial intelligence capabilities helped drive the megadeals.",
+    "link": "https://www.ft.com/content/42597b8f-3f5a-413d-ab12-3b95c2cda3ad?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-29T14:00:02+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 86,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Banco Azteca apuesta por la prevención para combatir el fraude digital",
+    "summary": "Banco Azteca impulsa la campaña “Ponte Atento” para prevenir el fraude digital entre sus clientes. Promueve tres acciones antes de compartir información u operar: detenerse, dudar y verificar, ante engaños que recurren a la urgencia, el miedo o la promesa de un beneficio.",
+    "link": "https://www.elfinanciero.com.mx/mundo-empresa/2026/12/29/banco-azteca-apuesta-por-la-prevencion-para-combatir-el-fraude-digital/",
+    "source": "El Financiero",
+    "published": "2026-12-29T14:00:00+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 79,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "La ciberseguridad en la agenda del CEO",
+    "summary": "Expansión aborda el lugar de la ciberseguridad en la agenda del CEO.",
+    "link": "https://expansion.mx/opinion/2026/12/29/ciberseguridad-agenda-ceo-opinion",
+    "source": "Expansión",
+    "published": "2026-12-29T13:07:45+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 72,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "AI Trade ‘Wobbles’ to Bring Rate Volatility in 2027, Says TD Securities’ Brooks",
     "summary": "Molly Brooks, US rates strategist at TD Securities, warns that a potential slowdown in the AI trade could make US Treasury rates “pretty volatile” in 2027.",
     "link": "https://www.bloomberg.com/news/videos/2026-12-29/ai-wobbles-to-bring-rate-volatility-in-2027-brooks-video",
@@ -20,6 +163,17 @@
     "relevance_score": 70,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Zuckerberg, Musk, Altman y otros directivos de la IA declararán ante el Congreso de EU",
+    "summary": "Sam Altman, Mark Zuckerberg, Sundar Pichai, Dario Amodei y Elon Musk comparecerán el 9 de febrero ante una comisión de la Cámara de Representantes de EU. Los demócratas quieren impulsar reglas para la inteligencia artificial, con límites “firmes y exigibles por ley”, según el legislador Frank Pallone.",
+    "link": "https://www.eleconomista.com.mx/internacionales/zuckerberg-musk-altman-otros-directivos-ia-declararan-congreso-eu-20261229-851127.html",
+    "source": "El Economista",
+    "published": "2026-12-29T12:15:08-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 84,
+    "language": "es",
+    "light": false
   },
   {
     "title": "Nvidia Faces Continuing Pressure From Skeptical Lawmakers, Leery Investors",
@@ -53,6 +207,17 @@
     "relevance_score": 78,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "La IA encuentra las fallas más rápido de lo que las empresas pueden corregirlas",
+    "summary": "La IA de vanguardia ya descubre vulnerabilidades más rápido de lo que casi tres de cada cuatro organizaciones pueden corregirlas, según un informe de Capgemini. El 85% teme verse desbordado por su gestión y casi dos tercios aún requiere hasta 48 horas para corregir fallas críticas.",
+    "link": "https://www.eleconomista.com.mx/tecnologia/ia-encuentra-fallas-rapido-empresas-corregirlas-20261229-851126.html",
+    "source": "El Economista",
+    "published": "2026-12-29T11:51:00-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 86,
+    "language": "es",
+    "light": false
   },
   {
     "title": "US takes record share of private capital fundraising despite Trump turbulence",
@@ -161,6 +326,17 @@
     "published": "2026-12-29T05:00:12+00:00",
     "category": "Capital Markets & M&A",
     "relevance_score": 76,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "10 ‘grey swans’ for markets in 2027",
+    "summary": "The Financial Times sets out 10 “grey swan” scenarios for 2027 that investors might be underpricing.",
+    "link": "https://www.ft.com/content/2ec0916f-3e6b-42b9-9f41-86987fb46fc2?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-29T05:00:12+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 72,
     "language": "en",
     "light": true
   },
@@ -5322,181 +5498,5 @@
     "relevance_score": 72,
     "language": "en",
     "light": true
-  },
-  {
-    "title": "Anthropic’s UK Workers Averaged About £1.2 Million in Pay",
-    "summary": "Anthropic's UK staff earned about £1.2 million ($1.5 million) on average in 2025, more than double the prior year. The figure highlights the extraordinary compensation in the AI talent market.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/anthropic-s-uk-workers-averaged-about-1-2-million-in-pay",
-    "source": "Bloomberg",
-    "published": "2026-12-18T10:10:40+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 70,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "SaaSpocalypse Risk Returns as Huge Debt Wall Meets Higher Rates",
-    "summary": "A $270 billion software debt maturity wall combined with higher borrowing costs is adding pressure on SaaS firms already facing an existential threat from AI. Bloomberg warns of a return of the 'SaaSpocalypse' that roiled markets earlier this year.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/saaspocalypse-risk-returns-as-huge-debt-wall-meets-higher-rates",
-    "source": "Bloomberg",
-    "published": "2026-12-18T10:00:00+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Cyber Threats Emerge As 2027 Market Risk: Market Snapshot",
-    "summary": "Una ola de ciberataques y caídas tecnológicas perfila el riesgo digital como un tema clave de mercado para 2027. La adopción acelerada de IA está armando a una nueva generación de delincuentes, con presión creciente sobre el sector financiero y las aseguradoras.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-18/cyber-threats-emerge-as-2027-market-risk-market-snapshot-video",
-    "source": "Bloomberg",
-    "published": "2026-12-18T09:47:24+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 76,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Tusk Says AI Is Increasingly Used in Cyber Attacks on Poland",
-    "summary": "El primer ministro polaco Donald Tusk dijo que la inteligencia artificial se usa cada vez más en la escalada de ciberataques contra Polonia. Es otra señal del uso de IA en ataques a nivel estatal.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/tusk-says-ai-is-increasingly-used-in-cyber-attacks-on-poland",
-    "source": "Bloomberg",
-    "published": "2026-12-18T09:29:50+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 61,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "India Readies Bill to Raise Foreign Ownership in State Banks",
-    "summary": "India is preparing a bill to raise foreign ownership limits in state-owned banks to attract foreign capital without ceding government control. The reform could open new FIG investment opportunities.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/india-readies-bill-to-raise-foreign-stake-in-state-run-banks",
-    "source": "Bloomberg",
-    "published": "2026-12-18T08:49:13+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Banxico ve pausa prolongada en tasas de interés: 6.25 por ciento se mantendrá",
-    "summary": "La Junta de Gobierno de Banxico mantuvo la tasa objetivo en 6.25% en su última decisión del año, con votación dividida 4 a 1. El banco central reiteró que conservará el referencial en ese nivel por un periodo prolongado y se mantendrá vigilante de la inflación, en línea con lo que descontaban los analistas.",
-    "link": "https://www.elfinanciero.com.mx/economia/2026/12/18/banxico-ve-pausa-prolongada-en-tasas-de-interes-625-por-ciento-se-mantendra/",
-    "source": "El Financiero",
-    "published": "2026-12-18T08:48:29+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 93,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "The Most Anticipated Architecture Projects of 2027",
-    "summary": "ArchDaily previews the most anticipated architecture projects of 2027, from cultural institutions to large-scale urban developments. The list follows its 100 Best Architectural Projects of 2026.",
-    "link": "https://www.archdaily.com/1190188/the-most-anticipated-architecture-projects-of-2027",
-    "source": "ArchDaily",
-    "published": "2026-12-18T07:30:00+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 60,
-    "language": "en",
-    "light": false
-  },
-  {
-    "title": "Día Internacional del Migrante: ¿qué peso tienen las remesas en la economía de las familias mexicanas?",
-    "summary": "Con motivo del Día Internacional del Migrante, El Economista revisa el peso de las remesas en el ingreso de las familias mexicanas. Los recursos cubren gastos de alimentación, salud, educación y vivienda de millones de hogares.",
-    "link": "https://www.eleconomista.com.mx/politica/dia-internacional-migrante-peso-remesas-economia-familias-mexicanas-20261218-849400.html",
-    "source": "El Economista",
-    "published": "2026-12-18T07:00:00-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 61,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Actividad económica de México habría crecido 2.8% en noviembre: IOAE",
-    "summary": "El Indicador Oportuno de la Actividad Económica del INEGI estima que la economía mexicana creció 2.8% anual en noviembre. Frente al mes previo, la actividad habría retrocedido 0.1%.",
-    "link": "https://www.eleconomista.com.mx/economia/actividad-economica-mexico-habria-crecido-2-8-noviembre-ioae-20261218-849714.html",
-    "source": "El Economista",
-    "published": "2026-12-18T06:52:49-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 68,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Singapore Banks Suffer $44 Billion Rout as AI Lending Fears Grow",
-    "summary": "Singapore's top banks have lost $44 billion in market value since the US tightened chip export curbs in mid-November. Investors fear their loan exposure to Southeast Asian data-center developers tied to the AI build-out.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow",
-    "source": "Bloomberg",
-    "published": "2026-12-18T05:22:20+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 75,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Why the world should hope for a ‘Goldilocks’ AI scare",
-    "summary": "An ideological contest over AI threatens to hobble international co-operation on the technology. The FT argues a moderate, 'Goldilocks' AI scare could help align governments on governance.",
-    "link": "https://www.ft.com/content/77c7bd5a-745a-4287-9e54-62a29fc6422f?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-18T05:00:23+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Anthropic debates whether AI chatbot might deserve rights",
-    "summary": "Anthropic staff have debated whether a sentient AI might one day be entitled to moral rights and welfare considerations. The discussion touches the governance questions frontier labs face as models grow more capable.",
-    "link": "https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-18T05:00:04+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 76,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Japan’s Renesas to Buy Software Maker Aras for $2.25 Billion",
-    "summary": "Renesas Electronics is buying US software company Aras for $2.25 billion. It is the Japanese chipmaker's latest push into more lucrative software segments.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/japan-s-renesas-to-buy-us-software-firm-aras-for-2-25-billion",
-    "source": "Bloomberg",
-    "published": "2026-12-18T03:28:14+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Pausa prolongada en Banxico: Analistas consideran prudente dejar tasa en 6.25%",
-    "summary": "Analistas consideran prudente la decisión de Banxico de mantener la tasa en 6.25% y anunciar que permanecerá en ese nivel por un tiempo prolongado. Lo ven como un mensaje positivo ante presiones inflacionarias y una Fed más restrictiva.",
-    "link": "https://www.elfinanciero.com.mx/economia/2026/12/17/pausa-prolongada-en-banxico-analistas-consideran-prudente-dejar-tasa-en-625/",
-    "source": "El Financiero",
-    "published": "2026-12-18T02:36:02+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 90,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Combate al lavado de dinero, ¿cómo va México?",
-    "summary": "La columna atribuye a la llegada de Omar Reyes a la UIF, en lugar de Pablo Gómez, que México evitara la lista gris del GAFI. El país quedó en vigilancia reforzada en vez de ser listado junto a Venezuela, Bolivia y otros 16 países, lo que dio credibilidad al gobierno ante el organismo.",
-    "link": "https://www.eleconomista.com.mx/opinion/combate-lavado-dinero-mexico-20261218-849700.html",
-    "source": "El Economista",
-    "published": "2026-12-18T01:37:34-06:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 79,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "México aprueba evaluación del GAFI",
-    "summary": "México aprobó la evaluación mutua del GAFI en materia de prevención de lavado de dinero y financiamiento al terrorismo. Sin embargo, el informe enciende focos amarillos por deficiencias persistentes en algunas recomendaciones.",
-    "link": "https://www.eleconomista.com.mx/sectorfinanciero/mexico-aprueba-evaluacion-gafi-20261218-849684.html",
-    "source": "El Economista",
-    "published": "2026-12-18T00:45:25-06:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 84,
-    "language": "es",
-    "light": false
   }
 ]
