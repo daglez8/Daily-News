@@ -1,5 +1,126 @@
 [
   {
+    "title": "CoreWeave Prepares for Another Dizzying Year in AI Demand",
+    "summary": "CoreWeave is preparing for another volatile year in AI demand. The neocloud had a roller-coaster 2026 as faith in demand for AI climbed and dived.",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-30/coreweave-prepares-for-another-dizzying-year-in-ai-demand",
+    "source": "Bloomberg",
+    "published": "2026-12-30T12:02:01+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 71,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "On the hunt for AI in productivity statistics",
+    "summary": "The Economist looks for signs of AI in productivity statistics. It finds the evidence elusive, even in places that ought to be leading indicators.",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/30/on-the-hunt-for-ai-in-productivity-statistics",
+    "source": "The Economist",
+    "published": "2026-12-30T11:08:31+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 80,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "AI Warnings Trigger a Push to Replace the World’s Cryptography",
+    "summary": "Recent warnings about threats to some widely used digital security systems have triggered a push to replace the world's cryptography. The issue has put a once-niche corner of math and technology in the spotlight.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-30/ai-warnings-trigger-a-push-to-replace-the-world-s-cryptography",
+    "source": "Bloomberg",
+    "published": "2026-12-30T11:00:00+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 78,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Japan’s SMFG to Get Control of Yes Bank in $5.7 Billion Deal",
+    "summary": "Sumitomo Mitsui Financial Group agreed to acquire a controlling stake in India's Yes Bank in a $5.7 billion deal. It is the biggest foreign investment in India's financial sector and a major expansion of the Japanese lender's presence there.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-30/sumitomo-mitsui-to-take-control-of-yes-bank-in-5-7-billion-deal",
+    "source": "Bloomberg",
+    "published": "2026-12-30T10:00:32+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 87,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Tasas del Banco de la República en 2027: cuándo bajarían, según los analistas, y qué pasaría con los créditos",
+    "summary": "El Banco de la República de Colombia inicia 2027 con su tasa en 12.5%, y al menos ocho entidades proyectan que cerrará el año entre 10% y 11.5%. El recorte no revertiría el alza de 325 puntos base de 2026, y Bancolombia prevé un aumento adicional de 25 puntos antes de los recortes.",
+    "link": "https://www.bloomberglinea.com/latinoamerica/colombia/tasas-del-banco-de-la-republica-en-2027-cuando-bajarian-segun-los-analistas-y-que-pasaria-con-los-creditos/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-30T10:00:00+00:00",
+    "category": "Mortgage / Housing Finance",
+    "relevance_score": 77,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Del papel a la acción: la nueva era antilavado en México",
+    "summary": "Las reformas a la ley antilavado (LFPIORPI), su Reglamento de marzo de 2026 y las Reglas de Carácter General de agosto cambian el cumplimiento: ya no basta con reportar, hay que gestionar riesgos. Cada sujeto obligado debe identificar y documentar sus riesgos, además de mantener su manual, la identificación de clientes y del beneficiario controlador, y los avisos.",
+    "link": "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/30/del-papel-a-la-accion-la-nueva-era-antilavado-en-mexico/",
+    "source": "El Financiero",
+    "published": "2026-12-30T09:33:00+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 90,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "2026, repuntes y boom",
+    "summary": "El sector inmobiliario mexicano cierra 2026 con recuperación selectiva, auge en algunos segmentos y un cambio de portafolios entre fondos institucionales y family offices, muchos con apalancamiento bancario. La columna señala como factores de presión la negociación del T-MEC y la nueva ley de rentas de la Ciudad de México.",
+    "link": "https://www.elfinanciero.com.mx/opinion/claudia-olguin/2026/12/30/2026-repuntes-y-boom/",
+    "source": "El Financiero",
+    "published": "2026-12-30T08:40:00+00:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 85,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "La IA en un fin de año con preguntas y expectativas para 2027",
+    "summary": "El autor anticipa que en 2027 la IA pasará de modelos que responden preguntas a sistemas que investigan, programan, aprenden y se coordinan en torno a un objetivo. Plantea agentes que revisan literatura y ejecutan experimentos en simulación, mientras la persona conserva el criterio y decide qué vale la pena.",
+    "link": "https://www.elfinanciero.com.mx/opinion/alberto-munoz/2026/12/30/la-ia-en-un-fin-de-ano-con-preguntas-y-expectativas-para-2027/",
+    "source": "El Financiero",
+    "published": "2026-12-30T07:40:00+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 74,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "¿Qué le depara 2027 a México?",
+    "summary": "El autor prevé mayor crecimiento para México en 2027, tras un tercer trimestre de 2026 en el que la actividad avanzó 0.9% trimestral y 3.2% anual. Lo atribuye a la inversión y a un consumo resiliente, y espera impulso de nuevas plantas de semiconductores y equipo de cómputo.",
+    "link": "https://www.elfinanciero.com.mx/opinion/gabriel-casillas/2026/12/30/que-le-depara-2027-a-mexico/",
+    "source": "El Financiero",
+    "published": "2026-12-30T07:30:00+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 84,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Las minutas de la Fed detallarán el debate sobre la inflación y cambios económicos a largo plazo",
+    "summary": "La Fed publica hoy las minutas de su reunión de diciembre, en la que subió la tasa un cuarto de punto y sus miembros quedaron divididos entre dos o tres alzas más hacia finales de 2027. La inflación subyacente PCE fue de 3.4% en noviembre, muy por encima del objetivo de 2%.",
+    "link": "https://www.eleconomista.com.mx/sectorfinanciero/minutas-fed-detallaran-debate-sobre-inflacion-cambios-economicos-plazo-20261230-851248.html",
+    "source": "El Economista",
+    "published": "2026-12-30T06:58:43-06:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 78,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "From Trailer Homes to Dream Palaces: \"Copias del abandono\" Traces the Architecture of Migration Across the Mexico–U.S. Border",
+    "summary": "Artist Sandra Calvo's \"Copias del abandono\", shown at the Sharjah Architecture Triennial, explores how migration shapes homes across the Mexico–U.S. border. Developed with architect Javier Hinojosa López and Tlaxcalan families, it links migrants' temporary US housing, the mansions they build and maintain in Wyoming, and the remittance-funded houses they construct in Tlaxcala.",
+    "link": "https://www.archdaily.com/1191095/from-trailer-homes-to-dream-palaces-copias-del-abandono-traces-the-architecture-of-migration-across-the-mexico-border",
+    "source": "ArchDaily",
+    "published": "2026-12-30T06:30:00+00:00",
+    "category": "Personal Interest Watchlist",
+    "relevance_score": 64,
+    "language": "en",
+    "light": false
+  },
+  {
     "title": "Google sufre ciberataque: Roban código de sus modelos de inteligencia artificial Gemini",
     "summary": "Google informó que un pirata informático vulneró un entorno de pruebas en la nube y robó copias del código de sus modelos Gemini 4 Hydrogen y Gemini 4 Carbon. El atacante aprovechó una vulnerabilidad ligada a las credenciales de un empleado. Es uno de los primeros ciberataques exitosos conocidos contra un gran desarrollador de IA.",
     "link": "https://www.elfinanciero.com.mx/tech/2026/12/29/google-sufre-ciberataque-roban-codigo-de-sus-modelos-de-inteligencia-artificial-gemini/",
@@ -22,6 +143,17 @@
     "light": false
   },
   {
+    "title": "México ante el GAFI en dos páginas",
+    "summary": "México concluyó la evaluación del GAFI, pero quedó en seguimiento intensificado y cuatro de sus 11 resultados recibieron la calificación más baja. La columna destaca el contraste entre un delito de lavado bien tipificado y una efectividad baja para investigarlo y llevarlo a juicio.",
+    "link": "https://www.eleconomista.com.mx/opinion/mexico-gafi-dos-paginas-20261230-851132.html",
+    "source": "El Economista",
+    "published": "2026-12-30T06:05:00-06:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 84,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Biggest hedge funds thrive in banner fundraising year for sector",
     "summary": "The largest hedge funds have thrived in a banner fundraising year for the sector. The industry benefited from investor fatigue with private equity after years of low distributions.",
     "link": "https://www.ft.com/content/78924e1b-5bf2-4922-8d6f-031efb6d3e99?syn-25a6b1a6=1",
@@ -29,6 +161,17 @@
     "published": "2026-12-30T05:00:13+00:00",
     "category": "Capital Markets & M&A",
     "relevance_score": 76,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "AI boom puts five tech giants on track to outspend rest of S&P 500 combined",
+    "summary": "Amazon, Alphabet, Meta, Microsoft and Oracle are expected to spend a combined $1.2tn on capital expenditure in 2027. The AI boom puts the five on track to outspend the rest of the S&P 500 combined.",
+    "link": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-30T05:00:13+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 79,
     "language": "en",
     "light": true
   },
@@ -5355,148 +5498,5 @@
     "relevance_score": 70,
     "language": "en",
     "light": true
-  },
-  {
-    "title": "Peso, en problemas: Tipo de cambio se dispara a 20.11 unidades en día después de la decisión del Banxico",
-    "summary": "El tipo de cambio volvió a superar los 20 pesos por dólar y llegó a 20.11 unidades, con una depreciación de 0.97% del peso, un día después de que Banxico mantuvo su tasa en 6.25%. El movimiento sumó 17 centavos respecto al cierre del jueves.",
-    "link": "https://www.elfinanciero.com.mx/mercados/2026/12/18/peso-dolar-precio-hoy-18-de-diciembre-de-2026/",
-    "source": "El Financiero",
-    "published": "2026-12-18T19:01:29+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 80,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "The Mystery Firm Behind a Record $6.3 Billion Heist at Binance",
-    "summary": "Bloomberg investigates CITA Lab, a little-known startup that published cyber-defense advice weeks before hackers stole a record $6.3 billion from crypto exchange Binance.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance",
-    "source": "Bloomberg",
-    "published": "2026-12-18T19:00:09+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "GICSA da un paso adelante en solidez financiera con mejora de calificación",
-    "summary": "S&P Global Ratings elevó la calificación de largo plazo de la desarrolladora inmobiliaria Grupo GICSA de 'mxBB' a 'mxBBB' en escala nacional, devolviéndola al grado de inversión. La agencia citó mayor generación de efectivo, mejores indicadores y una posición de liquidez más sólida.",
-    "link": "https://www.elfinanciero.com.mx/mundo-empresa/2026/12/18/gicsa-da-un-paso-adelante-en-solidez-financiera-con-mejora-de-calificacion/",
-    "source": "El Financiero",
-    "published": "2026-12-18T18:41:13+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 72,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Something Weird Is Going On in Money Markets",
-    "summary": "Bloomberg flags renewed stress in US money markets, a second episode of 'problems in the plumbing' of short-term funding.",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-12-18/something-weird-is-going-on-in-money-markets",
-    "source": "Bloomberg",
-    "published": "2026-12-18T18:40:17+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Avla cierra aumento de capital por US$47 millones para escalar su operación en EE. UU. y Latinoamérica",
-    "summary": "El grupo asegurador Avla cerró un aumento de capital por US$47 millones, casi el doble de su ronda de 2024, para escalar en EE.UU. y Latinoamérica. La ronda fue respaldada por DEG (filial de KfW), Creation Investments y el PE colombiano Altra.",
-    "link": "https://www.eleconomista.com.mx/empresas/avla-cierra-aumento-capital-us-47-millones-escalar-operacion-ee-uu-latinoamerica-20261218-849818.html",
-    "source": "El Economista",
-    "published": "2026-12-18T18:36:06-06:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 72,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Robinhood users trading with Grok AI can opt out of human controls",
-    "summary": "Robinhood permite a usuarios operar con el modelo Grok y optar por desactivar los controles humanos sobre las operaciones del agente de IA. Las casas de bolsa minoristas compiten por llevar inteligencia artificial a los traders, lo que abre preguntas de supervisión y riesgo.",
-    "link": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-18T18:34:38+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 86,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Where Real Estate Investors See Opportunity",
-    "summary": "PGIM Real Estate's Kathy Marcus says higher rates aren't stopping investors from finding opportunities, citing strong fundamentals and rising rental demand. Access to power is becoming a critical constraint for data centers, logistics and advanced manufacturing.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-18/where-real-estate-investors-see-opportunity-video",
-    "source": "Bloomberg",
-    "published": "2026-12-18T18:12:05+00:00",
-    "category": "Real Estate & Foreign Buyers",
-    "relevance_score": 70,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Why BC Partners Walked Away from Liv Golf Deal",
-    "summary": "BC Partners Credit co-founder Ted Goldthorpe explained why the firm walked away from a LIV Golf deal and where it still sees opportunity in golf. He also discussed BDC consolidation, pressure on 2021-vintage loans, and expects a choppy but not severely distressed credit market.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-18/why-bc-partners-walked-away-from-liv-golf-deal-video",
-    "source": "Bloomberg",
-    "published": "2026-12-18T17:39:27+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 70,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Power On: What to Expect from OpenAI’s Voice-Controlled System",
-    "summary": "OpenAI is rolling out a ChatGPT feature, Skydive, that lets users control their computers by voice at human speed. Bloomberg's Mark Gurman shares his hands-on experience on the Power On podcast.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-18/what-to-expect-from-openai-s-voice-controlled-system-video",
-    "source": "Bloomberg",
-    "published": "2026-12-18T17:25:50+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 74,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Prediction Market Plan Stirs Alarm in Derivatives Industry",
-    "summary": "A regulatory proposal to strengthen protections for prediction-market bettors has alarmed Wall Street firms. They fear it could upend the system they've used for decades to trade financial derivatives.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/cftc-prediction-market-plan-stirs-alarm-in-derivatives-industry",
-    "source": "Bloomberg",
-    "published": "2026-12-18T17:00:21+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Microsoft Accelerates Effort to Ward Off AI-Assisted Hacking",
-    "summary": "Microsoft está acelerando el endurecimiento de sus sistemas para defenderse del hackeo asistido por IA. La preocupación de fondo es que la IA pueda llegar a romper el cifrado convencional.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/microsoft-accelerates-effort-to-ward-off-ai-assisted-hacking",
-    "source": "Bloomberg",
-    "published": "2026-12-18T17:00:00+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 74,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Mayakuná Luxury Group proyecta inversión de 2,800 mdp en dos proyectos en Yucatán",
-    "summary": "Mayakuná Luxury Group proyecta invertir 2,800 millones de pesos en dos desarrollos residenciales, hoteleros y comerciales en la costa de Yucatán. Destinará 1,300 millones a Gran Nikté en Sisal y 1,500 millones a Gran Kanan en Telchac.",
-    "link": "https://www.elfinanciero.com.mx/mundo-empresa/2026/12/18/mayakuna-luxury-group-proyecta-inversion-de-2800-mdp-en-dos-proyectos-en-yucatan/",
-    "source": "El Financiero",
-    "published": "2026-12-18T16:50:56+00:00",
-    "category": "Real Estate & Foreign Buyers",
-    "relevance_score": 72,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "La cofundadora de Anthropic se convierte en la empresaria más rica de EU por fortuna propia: ella es Daniela Amodei",
-    "summary": "Daniela Amodei, cofundadora de Anthropic, se convirtió en la empresaria más rica de Estados Unidos por fortuna propia, según Expansión. El hito refleja la valuación alcanzada por la empresa de IA.",
-    "link": "https://expansion.mx/tecnologia/2026/12/18/daniela-amodei-anthropic-mujer-mas-rica-estados-unidos",
-    "source": "Expansión",
-    "published": "2026-12-18T16:26:29+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 68,
-    "language": "es",
-    "light": false
   }
 ]
