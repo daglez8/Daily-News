@@ -1,5 +1,148 @@
 [
   {
+    "title": "Anthropic recopiló datos de las computadoras de sus usuarios de Claude",
+    "summary": "Anthropic canceló una prueba no divulgada que recopilaba datos de las computadoras de algunos usuarios de Claude Desktop, luego de que un desarrollador detectara el código. Operó del 15 al 27 de diciembre en menos del 10% de las cuentas Free, Pro, Max y Ultra; las cuentas Team y Enterprise quedaron excluidas. La empresa dice que buscaba identificar cuentas falsas y reventa de acceso, y reconoce que el código permitía acceder a más información de la necesaria.",
+    "link": "https://expansion.mx/tecnologia/2026/12/30/claude-desktop-recopilacion-datos-usuarios",
+    "source": "Expansión",
+    "published": "2026-12-30T18:26:56+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 85,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "México cierra 2026 con mejores números, pero sin recuperar la confianza empresarial",
+    "summary": "México cierra 2026 con un PIB que creció 3.3% anual en el tercer trimestre y empleo récord ante el IMSS, pero la confianza empresarial suma 21 meses en terreno pesimista. Según Coparmex, 67.8% de sus socios dice que la reforma judicial afectó sus decisiones de inversión y casi tres de cada 10 ya redujeron o pospusieron inversiones.",
+    "link": "https://expansion.mx/economia/2026/12/30/mexico-recuperacion-economica-confianza-empresarial-coparmex",
+    "source": "Expansión",
+    "published": "2026-12-30T18:04:42+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 76,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Peso mexicano cae a 20.03 por dólar; la Fed y Google inquietan a los mercados",
+    "summary": "El peso cayó alrededor de 0.71%, a 20.04 por dólar, ante la expectativa de una Fed más restrictiva en 2027 y las dudas sobre la industria de IA. El diferencial de tasas entre México y Estados Unidos se redujo a 200 puntos base, y el mercado también espera saber quién sustituirá a Jonathan Heath en la Junta de Gobierno de Banxico.",
+    "link": "https://expansion.mx/mercados/2026/12/30/dolar-supera-20-pesos-fed-google-mercados",
+    "source": "Expansión",
+    "published": "2026-12-30T16:59:40+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 80,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "CFTC Clarity to Fuel Prediction-Market Growth",
+    "summary": "A final CFTC rule issued Dec. 4 set out which event contracts are contrary to the public interest. The added clarity should expand product listings and trading volume in 2027 for Kalshi, Robinhood and other prediction-market platforms.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-30/cftc-clarity-to-fuel-prediction-market-growth-video",
+    "source": "Bloomberg",
+    "published": "2026-12-30T16:41:19+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 65,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "La paradoja de la IA, según BofA: tanto su éxito como su fracaso podrían sacudir los mercados",
+    "summary": "Bank of America advierte que la IA es la fuente de dos de los mayores riesgos para los mercados en 2027: una decepción sobre su rentabilidad podría desatar una corrección bursátil, y su expansión podría elevar las tasas de interés en el mundo. El banco prevé crecimiento sólido, inflación a la baja lentamente y dos alzas adicionales de la Fed.",
+    "link": "https://www.bloomberglinea.com/mercados/la-paradoja-de-la-ia-segun-bofa-tanto-su-exito-como-su-fracaso-podrian-sacudir-los-mercados/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-30T16:35:14+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 78,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Record IPO Boom Masks Private Exit Crunch: Freidheim",
+    "summary": "Athena Capital CEO Isabelle Freidheim says record IPO proceeds mask a lack of liquidity across private markets. She notes that 80% of proceeds were concentrated in three companies and that private investors need real exits, not just paper value.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-30/record-ipo-boom-masks-private-exit-crunch-freidheim-video",
+    "source": "Bloomberg",
+    "published": "2026-12-30T16:03:49+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 77,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "SpaceX, Tesla Lose Anthropic AI Access After Reported Covert Model Use",
+    "summary": "Elon Musk said SpaceX and Anthropic have resolved their differences over access to Anthropic's AI models. He disputed a New York Times report that his company had been cut off after using the technology improperly.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
+    "source": "Bloomberg",
+    "published": "2026-12-30T15:58:50+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 80,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "The ‘K’ Comes for Corporate America",
+    "summary": "Bloomberg looks at how the 'K'-shaped divide is reaching corporate America. The blurb points to tighter financing for small businesses.",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-30/the-k-comes-for-corporate-america",
+    "source": "Bloomberg",
+    "published": "2026-12-30T15:54:36+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 64,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Wall Street’s elite investment banks leave rivals in the dust",
+    "summary": "Goldman Sachs captured a record share of the M&A market during a bumper year for dealmaking. The FT reports that Wall Street's elite investment banks are leaving rivals far behind.",
+    "link": "https://www.ft.com/content/bd04fe55-0173-41f9-b2aa-ca587ab2e596?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-30T14:00:03+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 82,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Franklin Templeton apuesta por la IA y los bonos de tres países de América Latina en 2027",
+    "summary": "Franklin Templeton recomienda mantener inversiones en IA, diversificar en bolsa y aprovechar los bonos en moneda local de Colombia, México y Brasil en 2027. La gestora prevé que la economía global siga en expansión, aunque las tasas reales y el retiro gradual de estímulos fiscales restarán impulso.",
+    "link": "https://www.bloomberglinea.com/mercados/franklin-templeton-apuesta-por-la-ia-y-los-bonos-de-tres-paises-de-america-latina-en-2027/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-30T13:48:27+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 71,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "French Premier Says Unprecedented Cyberattack Surge Hits Country",
+    "summary": "French Prime Minister Sébastien Lecornu said the country faces a wave of cyberattacks unprecedented in scale and intensity. He said the surge is enabled by AI.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-30/french-premier-says-unprecedented-cyberattack-surge-hits-country",
+    "source": "Bloomberg",
+    "published": "2026-12-30T13:41:34+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 68,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Morelos alcanza 30% de avance en la meta de Vivienda para el Bienestar",
+    "summary": "Morelos registra un avance de 30% en su meta de 24,000 viviendas del programa Vivienda para el Bienestar, frente a 16.2% en julio, según la Sedatu. La meta se reparte entre Infonavit (13,000), Conavi (8,000) y Fovissste (3,000).",
+    "link": "https://www.eleconomista.com.mx/estados/morelos-alcanza-30-avance-meta-vivienda-bienestar-20261230-851279.html",
+    "source": "El Economista",
+    "published": "2026-12-30T12:20:58-06:00",
+    "category": "Mortgage / Housing Finance",
+    "relevance_score": 83,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "SpaceX utilizó en secreto la IA de Anthropic para entrenar a Grok: NYT",
+    "summary": "Ingenieros de SpaceX usaron de forma encubierta modelos de Anthropic para entrenar a Grok mediante \"destilación\", práctica prohibida en sus condiciones de servicio, según The New York Times. Tras las quejas de Anthropic, el acceso del personal de SpaceX y Tesla se desactivó en noviembre y se paralizaron proyectos con cientos de trabajadores.",
+    "link": "https://www.eleconomista.com.mx/tecnologia/spacex-utilizo-secreto-ia-anthropic-entrenar-grok-nyt-20261230-851275.html",
+    "source": "El Economista",
+    "published": "2026-12-30T12:04:44-06:00",
+    "category": "AI & Agents",
+    "relevance_score": 82,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "CoreWeave Prepares for Another Dizzying Year in AI Demand",
     "summary": "CoreWeave is preparing for another volatile year in AI demand. The neocloud had a roller-coaster 2026 as faith in demand for AI climbed and dived.",
     "link": "https://www.bloomberg.com/news/newsletters/2026-12-30/coreweave-prepares-for-another-dizzying-year-in-ai-demand",
@@ -9,6 +152,39 @@
     "relevance_score": 71,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "China Set to Start With Measured Retaliation Over US Chip Curbs",
+    "summary": "China is likely to take small retaliatory steps when sweeping US chip curbs take effect this weekend. Researchers and advisers to the Chinese government say bigger countermeasures will be kept in reserve.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-30/china-set-to-start-with-measured-retaliation-over-us-chip-curbs",
+    "source": "Bloomberg",
+    "published": "2026-12-30T12:00:00+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 63,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "México pone orden en su industria exportadora para evitar sospechas de Estados Unidos",
+    "summary": "México prepara IMMEX 4.0 y cambios a los PROSEC y la Regla Octava para agilizar las exportaciones y reforzar el control de mercancías. Incluye un padrón de empresas cumplidas y mayor trazabilidad, justo lo que Estados Unidos cuestiona en su investigación de sobrecapacidad industrial y por el uso de insumos chinos.",
+    "link": "https://expansion.mx/economia/2026/12/30/mexico-immex-4-0-presion-estados-unidos",
+    "source": "Expansión",
+    "published": "2026-12-30T11:50:08+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 66,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Deducciones personales 2026: qué revisar de tu afore y PPR antes del 31 de diciembre",
+    "summary": "El 31 de diciembre es la última oportunidad para que las aportaciones voluntarias a la afore o los depósitos a Planes Personales de Retiro cuenten como deducciones de 2026. El tope es 10% de los ingresos acumulables o cinco UMA anuales (213,973.2 pesos), lo que resulte menor, y los PPR tienen además un límite de 152,000 pesos al año.",
+    "link": "https://www.eleconomista.com.mx/finanzaspersonales/deducciones-personales-2026-revisar-afore-ppr-31-diciembre-20261230-851179.html",
+    "source": "El Economista",
+    "published": "2026-12-30T11:13:43-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 68,
+    "language": "es",
+    "light": false
   },
   {
     "title": "On the hunt for AI in productivity statistics",
@@ -22,6 +198,17 @@
     "light": true
   },
   {
+    "title": "AI doesn’t seem to have lifted productivity",
+    "summary": "The Economist finds that AI does not seem to have lifted productivity so far. Even in the most promising places, the technology's impact appears limited.",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+    "source": "The Economist",
+    "published": "2026-12-30T11:08:31+00:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 82,
+    "language": "en",
+    "light": true
+  },
+  {
     "title": "AI Warnings Trigger a Push to Replace the World’s Cryptography",
     "summary": "Recent warnings about threats to some widely used digital security systems have triggered a push to replace the world's cryptography. The issue has put a once-niche corner of math and technology in the spotlight.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-30/ai-warnings-trigger-a-push-to-replace-the-world-s-cryptography",
@@ -31,6 +218,17 @@
     "relevance_score": 78,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Wall Street cae por tercera jornada consecutiva en espera de las minutas de la Fed",
+    "summary": "Wall Street cae por tercera jornada consecutiva en espera de las minutas de la Fed: el S&P 500 cede 0.57% y el Nasdaq 0.69%. Alphabet extiende su baja tras el robo de código de dos modelos Gemini. En diciembre la Fed elevó su tasa 25 puntos base, a un rango de 4% a 4.25%.",
+    "link": "https://www.eleconomista.com.mx/mercados/wall-street-cae-tercera-jornada-consecutiva-espera-minutas-fed-20261230-851266.html",
+    "source": "El Economista",
+    "published": "2026-12-30T10:36:51-06:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 70,
+    "language": "es",
+    "light": false
   },
   {
     "title": "Japan’s SMFG to Get Control of Yes Bank in $5.7 Billion Deal",
@@ -5300,203 +5498,5 @@
     "relevance_score": 62,
     "language": "es",
     "light": false
-  },
-  {
-    "title": "Dólar se dispara a 20.14 pesos; moneda mexicana acumula cinco semanas de depreciación",
-    "summary": "El dólar subió a 20.14 pesos y la moneda mexicana acumula cinco semanas consecutivas de depreciación.",
-    "link": "https://expansion.mx/mercados/2026/12/18/peso-acumula-cinco-semanas-depreciacion-20-14-por-dolar",
-    "source": "Expansión",
-    "published": "2026-12-18T23:31:16+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 68,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Wall Street Regulator Scraps Equities Trade-Through Rule",
-    "summary": "The SEC finalized a measure scrapping the decades-old trade-through rule that ensured investors get the best possible price for their trades.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-regulator-scraps-equities-trade-through-rule",
-    "source": "Bloomberg",
-    "published": "2026-12-18T23:14:46+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months",
-    "summary": "The natural gas pipeline needed to power the data center Oracle is building for OpenAI in New Mexico has been delayed by another three months.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months",
-    "source": "Bloomberg",
-    "published": "2026-12-18T23:05:53+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Goldman’s Top Analysts on Why They Expect Lower Inflation in 2027",
-    "summary": "Goldman Sachs' Jan Hatzius and Ben Snider explain on Odd Lots why they forecast much lower inflation in 2027 and share their market outlook.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-top-analysts-on-why-they-expect-lower-inflation-in-2027",
-    "source": "Bloomberg",
-    "published": "2026-12-18T22:25:39+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Mark Walter Insurers Hit by Downgrades From Credit Rater AM Best",
-    "summary": "AM Best downgraded Mark Walter's life insurers over concerns about the slow unwinding of billions in loans the firms made to his other businesses — a related-party lending governance issue.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/mark-walter-s-insurers-get-credit-ratings-downgraded-by-am-best",
-    "source": "Bloomberg",
-    "published": "2026-12-18T22:19:41+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 70,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Las claves económicas de la semana (14 al 18 de diciembre): De tasas del Banxico y consumo",
-    "summary": "Resumen de la semana del 14 al 18 de diciembre: Banxico dejó la tasa en 6.25% y se publicaron datos de consumo y ventas minoristas en México. En EU, el foco estuvo en el Índice de Precios al Productor.",
-    "link": "https://www.eleconomista.com.mx/economia/claves-economicas-semana-14-18-diciembre-tasas-banxico-consumo-20261218-849836.html",
-    "source": "El Economista",
-    "published": "2026-12-18T22:18:53-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 76,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Flō Networks mejora oferta de Tomás Milmo por Axtel con un aumento de 1,100 mdp",
-    "summary": "Flō Networks mejoró en 1,100 millones de pesos su oferta por Axtel, compitiendo con la propuesta de Tomás Milmo por la empresa de telecomunicaciones regiomontana.",
-    "link": "https://expansion.mx/empresas/2026/12/18/flo-networks-mejora-oferta-tomas-milmo-axtel",
-    "source": "Expansión",
-    "published": "2026-12-18T21:52:27+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 68,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Bumble Taps $300 Million Private Credit Loan for Take-Private",
-    "summary": "Bumble has lined up a $300 million private credit loan to help newly formed Ithaca Holdings take the dating app private.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/bumble-taps-300-million-private-credit-loan-for-take-private",
-    "source": "Bloomberg",
-    "published": "2026-12-18T21:20:49+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "How cyber hackers stole Australia’s Christmas",
-    "summary": "A cyberattack on Woolworths has caused IT chaos in Australia, with farmers dumping produce and shoppers facing empty shelves over Christmas.",
-    "link": "https://www.ft.com/content/b48ce165-7fc3-4e72-97a3-64a7bbca7535",
-    "source": "Financial Times",
-    "published": "2026-12-18T21:00:09+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
-    "summary": "Fed chair Kevin Warsh has shown he is prepared to fight inflation even if it rankles Wall Street and Donald Trump, signaling tighter conditions ahead.",
-    "link": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-18T20:44:52+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 68,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Hacienda apuesta por financiarse en casa y prevé menores necesidades de deuda en 2027",
-    "summary": "Hacienda prevé menores necesidades de deuda para 2027 y apuesta por financiarse principalmente en el mercado local. La estrategia tiene implicaciones para la curva de tasas en pesos y el fondeo doméstico.",
-    "link": "https://expansion.mx/economia/2026/12/18/hacienda-deuda-publica-mexico-financiamiento-2027",
-    "source": "Expansión",
-    "published": "2026-12-18T20:42:30+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 72,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "University of Toronto Tells Staff to Plan to Work Offline During Cyberattacks",
-    "summary": "The University of Toronto told staff to prepare to work offline for the next two months and print critical documents in case of cyber disruptions, as concern about AI-fueled hacking grows worldwide.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/university-of-toronto-tells-staff-to-plan-to-work-offline-during-cyberattacks",
-    "source": "Bloomberg",
-    "published": "2026-12-18T20:38:26+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 72,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Palacio de Hierro obtiene financiamento por 3,500 mdp en la BMV ante presiones en su plan de inversión",
-    "summary": "El Palacio de Hierro obtuvo financiamiento por 3,500 millones de pesos en la BMV ante presiones en su plan de inversión, otra muestra del uso del mercado de deuda local por emisores corporativos.",
-    "link": "https://expansion.mx/mercados/2026/12/18/palacio-hierro-emite-deuda-bmv-presiones-plan-inversiones",
-    "source": "Expansión",
-    "published": "2026-12-18T20:22:24+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 68,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "OpenAI, Anthropic Aim to Set Limits on Self-Improving AI",
-    "summary": "OpenAI and Anthropic are cautioning against fully automating future AI development, aiming to set limits on self-improving AI systems.",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-12-18/openai-anthropic-aim-to-set-limits-on-self-improving-ai",
-    "source": "Bloomberg",
-    "published": "2026-12-18T20:00:01+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 90,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Dólar se fortalece y peso cae más de 2 pesos en 2026",
-    "summary": "El peso mexicano acumula una caída de más de dos pesos frente al dólar en 2026, en un contexto de fortalecimiento de la divisa estadounidense.",
-    "link": "https://www.eleconomista.com.mx/videos/dolar-fortalece-peso-cae-2-pesos-20261218-849825.html",
-    "source": "El Economista",
-    "published": "2026-12-18T19:36:26-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "El mercado mexicano acelera la transición hacia los pagos digitales",
-    "summary": "El mercado mexicano acelera su transición hacia los pagos digitales, con más consumidores y comercios adoptando medios electrónicos frente al efectivo.",
-    "link": "https://expansion.mx/economia/2026/12/18/el-mercado-mexicano-acelera-la-transicion-hacia-los-pagos-digitales",
-    "source": "Expansión",
-    "published": "2026-12-18T19:21:11+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 76,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Anthropic supera por primera vez los 2 billones de dólares en Wall Street",
-    "summary": "Anthropic, creadora de Claude, cerró por primera vez por encima de los 2 billones de dólares de capitalización en Wall Street, un mes después de su salida a bolsa. Sus acciones subieron 12.78% a 155.07 dólares en una sola sesión, sumando unos 200,000 millones de dólares de valor.",
-    "link": "https://www.eleconomista.com.mx/mercados/anthropic-supera-primera-vez-2-billones-dolares-wall-street-20261218-849824.html",
-    "source": "El Economista",
-    "published": "2026-12-18T19:14:47-06:00",
-    "category": "AI & Agents",
-    "relevance_score": 84,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Whistleblower Alleges FAA AI Tool Jeopardizes Flight Safety",
-    "summary": "A whistleblower alleges the FAA's rapid rollout of an AI tool to reduce flight delays is confusing air traffic controllers and putting public safety at risk — a case study in AI deployment and model risk.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety",
-    "source": "Bloomberg",
-    "published": "2026-12-18T19:03:43+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 70,
-    "language": "en",
-    "light": true
   }
 ]
