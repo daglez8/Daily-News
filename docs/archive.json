@@ -1,5 +1,71 @@
 [
   {
+    "title": "US Futures Slump as Surging Copper, Oil Reignite Inflation Fears",
+    "summary": "US stock futures fell on Thursday as new tariffs sent copper soaring and oil jumped on a report that President Trump is considering fresh strikes on Iran. Rising Treasury yields added to the pressure on equities.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
+    "source": "Bloomberg",
+    "published": "2026-12-31T12:44:18+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 70,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Meta Pushes Muse Out Front as AI’s Next Big Thing",
+    "summary": "Meta is pushing Muse to the forefront as AI's next big thing. The company is betting that the consumer AI agent will lead a new way for people to engage online.",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-31/meta-pushes-muse-out-front-as-ai-s-next-big-thing",
+    "source": "Bloomberg",
+    "published": "2026-12-31T12:02:01+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 74,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "El SAT se aleja de su meta de recaudación del 2026, queda a más de medio billón de distancia en noviembre",
+    "summary": "La recaudación tributaria sumó 5.17 billones de pesos de enero a noviembre, 673,364 millones por debajo de la meta anual de 2026. Frente a lo programado para el periodo faltaron 122,477 millones, sobre todo por menor ISR y los subsidios al IEPS de combustibles. Contra 2025, los ingresos crecieron 1.4% real.",
+    "link": "https://expansion.mx/economia/2026/12/31/sat-recaudacion-se-aleja-meta-2026",
+    "source": "Expansión",
+    "published": "2026-12-31T11:50:13+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 67,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "AFORE XXI aumenta participación de mercado al 23.5% de las cuentas individuales",
+    "summary": "Afore XXI Banorte llegó al primer lugar por número de cuentas individuales, con 16.74 millones y 23.5% del total. Su participación en recursos administrados subió de 17.83% a 18.57%, tras ganar la licitación de Consar para operar 9.4 millones de cuentas. También relanzó su app móvil con consulta de saldo, trámites y estimación de pensión.",
+    "link": "https://www.elfinanciero.com.mx/economia/2026/12/31/afore-xxi-aumenta-participacion-de-mercado-al-235-de-las-cuentas-individuales/",
+    "source": "El Financiero",
+    "published": "2026-12-31T11:05:00+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 72,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "El legado de Jonathan Heath: un Banxico más comunicativo y consistencia monetaria",
+    "summary": "Jonathan Heath concluye este 31 de diciembre su mandato como subgobernador de Banxico, con el legado de un banco central más comunicativo y una postura monetaria consistente. En 2020 su equipo diseñó la encuesta EPC-Banxico, única referencia sobre cómo se percibe la comunicación del banco central. La presidenta Sheinbaum evalúa candidatos para relevarlo.",
+    "link": "https://www.bloomberglinea.com/latinoamerica/mexico/el-legado-de-jonathan-heath-tenacidad-por-un-banxico-mas-comunicativo-y-consistencia-monetaria/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-31T10:00:00+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 86,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "La inclusión financiera y el valor de nuestro tiempo",
+    "summary": "La columna plantea que la inclusión financiera no debe medirse solo por el número de cuentas abiertas, un indicador importante pero insuficiente. Con el ejemplo de una pequeña comerciante que deposita en un OXXO y paga desde el celular, sostiene que el objetivo es dar mejores herramientas para la vida cotidiana.",
+    "link": "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/31/la-inclusion-financiera-y-el-valor-de-nuestro-tiempo/",
+    "source": "El Financiero",
+    "published": "2026-12-31T08:00:00+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 72,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Yes Bank Shares Fall After SMFG’s $5.7 Billion Control Deal",
     "summary": "Yes Bank shares fell after Sumitomo Mitsui Financial Group agreed to acquire a controlling stake in a $5.7 billion deal. It is a major expansion of the Japanese lender's presence in India and the biggest foreign investment in the country's financial sector.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-31/japan-s-smfg-to-get-control-of-yes-bank-in-5-7-billion-deal",
@@ -88,6 +154,17 @@
     "light": false
   },
   {
+    "title": "Tomás Milmo recupera el control de Axtel y prepara una nueva etapa enfocada en conectividad y soluciones de IA",
+    "summary": "Tomás Milmo recuperó el control de Axtel tras liquidarse el 30 de diciembre las OPA de 4 Tech Plus, que junto con su grupo de accionistas concentra cerca de 95% de la empresa. El precio fue de 4.25 pesos por CPO, luego de que Flō Networks se retirara de la puja el 22 de diciembre. La nueva etapa se enfocará en infraestructura digital, conectividad e IA.",
+    "link": "https://expansion.mx/empresas/2026/12/30/tomas-milmo-recupera-control-axtel-95-por-ciento-capital",
+    "source": "Expansión",
+    "published": "2026-12-30T23:48:09+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 73,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Maybank Singapore Cyber Hacker Exploited Authentication Gaps",
     "summary": "An attacker exploited security flaws in Maybank's banking platform in Singapore last week to make unauthorized transfers from customer funds, according to authorities. The headline points to gaps in authentication.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-30/maybank-singapore-hacker-exploited-online-authentication-flaws",
@@ -97,6 +174,17 @@
     "relevance_score": 78,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Si rentas una propiedad, el SAT puede multarte con más de un millón de pesos por cobrar en efectivo desde este monto",
+    "summary": "La Ley Antilavado prohíbe cobrar en efectivo rentas mensuales de 376,565 pesos o más (3,210 UMA), con multas de entre 1.17 y 7.6 millones de pesos, o de 10% a 100% del valor de la operación si resulta mayor. Desde 188,282 pesos mensuales, los arrendadores deben identificar al inquilino. Dividir el pago en efectivo no elimina la restricción.",
+    "link": "https://expansion.mx/finanzas-personales/2026/12/30/multa-del-sat-por-cobrar-rentas-efectivo",
+    "source": "Expansión",
+    "published": "2026-12-30T22:32:11+00:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 74,
+    "language": "es",
+    "light": false
   },
   {
     "title": "US urges companies to accelerate efforts to upgrade encryption",
@@ -119,6 +207,17 @@
     "relevance_score": 63,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "Ciberataques por encargo y agentes de IA que hacen el trabajo sucio de los hackers, así serán los ataques en 2027",
+    "summary": "Kaspersky, Lumu e Illumio prevén que los agentes de IA tendrán un papel creciente en los ciberataques de 2027, al reducir costos y conocimientos necesarios para delinquir. Lumu anticipa el primer ransomware ejecutado en su mayor parte por un agente, mientras Illumio ve poco probable que se generalicen los ataques autónomos. También advierten sobre instrucciones maliciosas dirigidas a los asistentes de IA de las empresas.",
+    "link": "https://expansion.mx/tecnologia/2026/12/30/ciberataques-2027-agentes-inteligencia-artificial",
+    "source": "Expansión",
+    "published": "2026-12-30T22:00:50+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 80,
+    "language": "es",
+    "light": false
   },
   {
     "title": "Advierte IP freno a recuperación económica en 2027",
@@ -163,6 +262,17 @@
     "relevance_score": 86,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "La Fed ve margen para subir más las tasas de interés en 2027 ante una inflación persistente",
+    "summary": "Las minutas de diciembre muestran que casi todos los integrantes de la Fed consideran necesarias más alzas, tras elevar la tasa a un rango de 4% a 4.25%. La mayoría cree que el avance contra la inflación se ha estancado. La próxima reunión es el 26 y 27 de enero, y la trayectoria más probable entre los encuestados por la Fed contemplaba otro incremento en marzo.",
+    "link": "https://expansion.mx/economia/2026/12/30/fed-tasa-interes-nuevas-alzas-2027-minutas",
+    "source": "Expansión",
+    "published": "2026-12-30T19:44:54+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 80,
+    "language": "es",
+    "light": false
   },
   {
     "title": "ONTO Álvaro Obregón / CRB Arquitectos",
@@ -5388,115 +5498,5 @@
     "relevance_score": 62,
     "language": "en",
     "light": true
-  },
-  {
-    "title": "Australia’s Home Affairs Unit Hacked in Non-Stop Wave of Attacks",
-    "summary": "Australia's home affairs department was hit by a cyberattack, the highest-profile government target in an unprecedented nationwide wave of hacks. (Summary from blurb.)",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-19/australia-s-home-affairs-unit-hacked-in-non-stop-wave-of-attacks",
-    "source": "Bloomberg",
-    "published": "2026-12-19T23:47:27+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 60,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Alkhalili Concrete house / Studio Hilal Zarzour",
-    "summary": "Set in the mountains of Muscat, this villa arranges seven separate structures linked by bridges around a central courtyard, inspired by old Omani towns. The massing responds to the terrain and frames sea views, giving the house a fort-like presence.",
-    "link": "https://www.archdaily.com/1189536/alkhalili-concrete-house-studio-hilal-zarzour",
-    "source": "ArchDaily",
-    "published": "2026-12-19T21:00:00+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 64,
-    "language": "en",
-    "light": false
-  },
-  {
-    "title": "Bancos advierten mayores costos para empresas ante aumento de salario y depreciación del peso en 2027",
-    "summary": "Los bancos advierten que el aumento al salario mínimo y la depreciación del peso elevarán los costos de las empresas en 2027. La advertencia apunta a mayores presiones sobre márgenes y crédito corporativo el próximo año.",
-    "link": "https://expansion.mx/economia/2026/12/19/bancos-advierten-mayores-costos-para-empresas-ante-aumento-de-salario-y-depreciacion-del-peso-en-2027",
-    "source": "Expansión",
-    "published": "2026-12-19T20:46:56+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 70,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
-    "summary": "Hedge funds are taking a larger role in buying high-grade corporate bonds as Wall Street leans on fast-money investors to absorb an unprecedented wave of AI-related debt issuance. The shift gives these funds more sway over pricing in credit markets.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
-    "source": "Bloomberg",
-    "published": "2026-12-19T20:00:00+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 68,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Gensler Sees Office Demand Returning in 2027",
-    "summary": "Gensler co-CEOs Elizabeth Brink and Jordan Goldstein expect office demand to return in 2027 and describe how AI is transforming the design process. They also cite shifting preferences toward collaborative workplaces, flexible housing and mixed-use districts.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-19/gensler-sees-office-demand-returning-in-2027-video",
-    "source": "Bloomberg",
-    "published": "2026-12-19T18:33:05+00:00",
-    "category": "Real Estate & Foreign Buyers",
-    "relevance_score": 62,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Nuevos ciberataques a empresas en España afectan a Renfe y a GLS",
-    "summary": "Una nueva ola de ciberataques en España afectó a empresas como Renfe y GLS.",
-    "link": "https://expansion.mx/tecnologia/2026/12/19/nuevos-ciberataques-a-empresas-en-espana-afectan-a-renfe-y-a-gls",
-    "source": "Expansión",
-    "published": "2026-12-19T18:28:48+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 61,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "AI Investment Cycle Faces New Financing Challenges",
-    "summary": "Allspring's Ann Miletti argues the AI earnings cycle has peaked as investors scrutinize how AI infrastructure is financed and the returns on capex. She points to opportunities beyond megacap tech, including health care.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-19/ai-investment-cycle-faces-new-financing-challenges-video",
-    "source": "Bloomberg",
-    "published": "2026-12-19T18:24:13+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 68,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Ley de rentas en CDMX amenaza la inversión y puede agravar la escasez de vivienda, advierte Barclays",
-    "summary": "Barclays advierte que la nueva ley de rentas aprobada en la Ciudad de México amenaza la inversión inmobiliaria y podría agravar la escasez de vivienda en la capital. Nota basada en el titular; sin más detalle en el feed.",
-    "link": "https://expansion.mx/economia/2026/12/19/ley-de-rentas-en-cdmx-amenaza-la-inversion-y-puede-agravar-la-escasez-de-vivienda-advierte-barclays",
-    "source": "Expansión",
-    "published": "2026-12-19T17:07:03+00:00",
-    "category": "Real Estate & Foreign Buyers",
-    "relevance_score": 84,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Predial al corriente: qué revisar antes de comprar o vender una vivienda",
-    "summary": "Un predial con adeudos puede obstaculizar la compraventa de una vivienda, pues genera recargos y multas y puede frenar la escrituración. Como la deuda está ligada al inmueble, Kallify recomienda revisar la situación fiscal de la propiedad antes de cerrar la operación.",
-    "link": "https://www.eleconomista.com.mx/econohabitat/predial-corriente-revisar-comprar-vender-vivienda-20261219-849882.html",
-    "source": "El Economista",
-    "published": "2026-12-19T15:11:46-06:00",
-    "category": "Mortgage / Housing Finance",
-    "relevance_score": 70,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "China advierte sobre los riesgos de una carrera sin control por la inteligencia artificial",
-    "summary": "El canciller chino Wang Yi advirtió sobre los riesgos de un desarrollo y una competencia sin control en inteligencia artificial. Pidió salvaguardias internacionales más sólidas para enfrentar los riesgos de esta tecnología.",
-    "link": "https://www.bloomberglinea.com/actualidad/china-advierte-sobre-los-riesgos-de-una-carrera-sin-control-por-la-inteligencia-artificial/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-19T14:53:42+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
   }
 ]
