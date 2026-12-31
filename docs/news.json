@@ -1,5 +1,181 @@
 [
   {
+    "title": "Yes Bank Shares Fall After SMFG’s $5.7 Billion Control Deal",
+    "summary": "Yes Bank shares fell after Sumitomo Mitsui Financial Group agreed to acquire a controlling stake in a $5.7 billion deal. It is a major expansion of the Japanese lender's presence in India and the biggest foreign investment in the country's financial sector.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-31/japan-s-smfg-to-get-control-of-yes-bank-in-5-7-billion-deal",
+    "source": "Bloomberg",
+    "published": "2026-12-31T05:03:29+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 82,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "‘Beaten and exhausted’: hedge funds suffer in AI rout",
+    "summary": "Hedge funds are suffering in the AI rout. Managers are on track for their worst year since the 2022 tech stock sell-off.",
+    "link": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-31T05:00:27+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 70,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Activist short sellers enjoy revival as AI trade unravels",
+    "summary": "Activist short sellers are enjoying a revival as the AI trade unravels. Shares of companies targeted by their campaigns have seen their biggest fall since 2022.",
+    "link": "https://www.ft.com/content/54b703a2-39d9-42c5-94cc-7222caf99e3a?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-31T05:00:09+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 64,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "El dólar cierra su mejor año desde 2015: ¿qué monedas de América Latina lograron vencerlo en 2026?",
+    "summary": "El índice dólar (DXY) acumula un alza de 8.87% en 2026, la mayor desde 2015. De las 12 divisas latinoamericanas que sigue Bloomberg, cuatro se apreciaron y ocho perdieron terreno; el colón costarricense y el peso colombiano encabezaron las ganancias.",
+    "link": "https://www.bloomberglinea.com/mercados/el-dolar-cierra-su-mejor-ano-desde-2015-que-monedas-de-america-latina-lograron-vencerlo-en-2026/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-31T05:00:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 68,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "La economía y el año que acaba",
+    "summary": "La economía mexicana creció 1.9% real en los tres primeros trimestres de 2026, y los analistas encuestados por Banxico esperan esa misma cifra para el año, por encima del 1.15% pronosticado a finales de 2025. El columnista atribuye el avance sobre todo al consumo de los hogares, que creció 2.8%, más que al sector externo.",
+    "link": "https://www.eleconomista.com.mx/opinion/economia-ano-acaba-20261231-851391.html",
+    "source": "El Economista",
+    "published": "2026-12-31T00:46:15-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 70,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak",
+    "summary": "The US Treasury market's benchmark yield is set to end the year above 5% for the first time since 2001. Inflation angst and higher interest rates drove the yearly increase.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
+    "source": "Bloomberg",
+    "published": "2026-12-31T00:23:28+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 74,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Singapore Fines CIMB $1.7 Million for Anti-Laundering Lapses",
+    "summary": "The Monetary Authority of Singapore fined CIMB Bank's Singapore branch S$2.2 million ($1.7 million). The penalty is for breaching anti-money laundering and counter-terrorism financing rules.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-31/singapore-fines-cimb-1-7-million-for-anti-laundering-lapses",
+    "source": "Bloomberg",
+    "published": "2026-12-31T00:01:17+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 68,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Ingresos públicos cayeron 0.5% en enero - noviembre",
+    "summary": "Los ingresos presupuestarios de México sumaron 7.72 billones de pesos en enero-noviembre, una caída real anual de 0.5% y 210,965 millones por debajo de la meta. La recaudación tributaria creció 1.4% real gracias al IVA, los aranceles y el IEPS a refrescos y tabacos, que compensaron la baja del ISR.",
+    "link": "https://www.eleconomista.com.mx/economia/ingresos-publicos-cayeron-0-5-enero-noviembre-20261230-851371.html",
+    "source": "El Economista",
+    "published": "2026-12-30T23:50:26-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 66,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Maybank Singapore Cyber Hacker Exploited Authentication Gaps",
+    "summary": "An attacker exploited security flaws in Maybank's banking platform in Singapore last week to make unauthorized transfers from customer funds, according to authorities. The headline points to gaps in authentication.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-30/maybank-singapore-hacker-exploited-online-authentication-flaws",
+    "source": "Bloomberg",
+    "published": "2026-12-30T23:15:09+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 78,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "US urges companies to accelerate efforts to upgrade encryption",
+    "summary": "The US is urging companies to accelerate efforts to upgrade their encryption. The latest National Security Agency warning highlights rising concern that AI will crack the technology underpinning internet security.",
+    "link": "https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-30T22:27:46+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 72,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Brookfield and CDK Reach Debt Revamp Deal Giving It More Time",
+    "summary": "Brookfield Business Partners has reached a deal to subordinate around $1.2 billion of its debt in CDK Global, according to people familiar with the matter. In exchange, it gets a 2 1/2-year maturity extension.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-30/brookfield-and-cdk-reach-debt-revamp-deal-giving-it-more-time",
+    "source": "Bloomberg",
+    "published": "2026-12-30T22:25:04+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 63,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Advierte IP freno a recuperación económica en 2027",
+    "summary": "Coparmex advierte un freno a la recuperación económica de México en 2027. Señala como causas la incertidumbre jurídica, la baja confianza empresarial, la informalidad y la inseguridad.",
+    "link": "https://www.reforma.com/advierte-ip-freno-a-recuperacion-economica-en-2027/ar3340969",
+    "source": "Reforma",
+    "published": "2026-12-30T21:16:25-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 70,
+    "language": "es",
+    "light": true
+  },
+  {
+    "title": "La Fed y las dudas sobre la IA golpean a Wall Street y el S&P 500 cae en la penúltima sesión de 2026",
+    "summary": "El S&P 500 perdió 0.84% ante el retroceso tecnológico y las actas de la Fed de diciembre, que mostraron amplio respaldo a nuevas alzas de tasas. Todos los funcionarios apoyaron el aumento de 25 puntos base, a un rango de 4% a 4.25%, y dos advirtieron que podrían requerirse incrementos mayores si la inflación no cede.",
+    "link": "https://www.bloomberglinea.com/mercados/sp-500-intenta-recuperarse-tras-dos-dias-de-caidas-a-la-espera-de-las-actas-de-la-fed/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-30T21:02:49+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 76,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Baja la morosidad bancaria en Argentina, pero crecen los créditos impagos que salen de los balances",
+    "summary": "La irregularidad del crédito al sector privado en Argentina bajó a 6.99% en noviembre desde 7.28% en octubre, su tercera caída consecutiva, según la consultora 1816. En las familias descendió de 11.71% a 11.15%, aunque crecen los créditos impagos que salen de los balances bancarios.",
+    "link": "https://www.bloomberglinea.com/latinoamerica/argentina/baja-la-morosidad-bancaria-en-argentina-pero-crecen-los-creditos-impagos-que-salen-de-los-balances/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-30T20:43:56+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 72,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Hacker steals Gemini AI code, alarming security experts",
+    "summary": "A hacker breached a cloud-testing environment and stole copies of code for versions of Google's Gemini 4 Hydrogen and Gemini 4 Carbon AI models. The theft has alarmed security experts.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-30/hacker-steals-gemini-ai-code-alarming-security-experts-video",
+    "source": "Bloomberg",
+    "published": "2026-12-30T20:23:17+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 86,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "ONTO Álvaro Obregón / CRB Arquitectos",
+    "summary": "ONTO Álvaro Obregón, by CRB Arquitectos, is a building in Mexico City's Roma Norte that combines units for sale and for rent. The rentals follow a hotel-like scheme in which investors purchase rooms and the ONTO group manages them.",
+    "link": "https://www.archdaily.com/1191124/onto-alvaro-obregon-crb-arquitectos",
+    "source": "ArchDaily",
+    "published": "2026-12-30T19:00:00+00:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 68,
+    "language": "en",
+    "light": false
+  },
+  {
     "title": "Anthropic recopiló datos de las computadoras de sus usuarios de Claude",
     "summary": "Anthropic canceló una prueba no divulgada que recopilaba datos de las computadoras de algunos usuarios de Claude Desktop, luego de que un desarrollador detectara el código. Operó del 15 al 27 de diciembre en menos del 10% de las cuentas Free, Pro, Max y Ultra; las cuentas Team y Enterprise quedaron excluidas. La empresa dice que buscaba identificar cuentas falsas y reventa de acceso, y reconoce que el código permitía acceder a más información de la necesaria.",
     "link": "https://expansion.mx/tecnologia/2026/12/30/claude-desktop-recopilacion-datos-usuarios",
@@ -7,28 +183,6 @@
     "published": "2026-12-30T18:26:56+00:00",
     "category": "AI & Agents",
     "relevance_score": 85,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Morelos alcanza 30% de avance en la meta de Vivienda para el Bienestar",
-    "summary": "Morelos registra un avance de 30% en su meta de 24,000 viviendas del programa Vivienda para el Bienestar, frente a 16.2% en julio, según la Sedatu. La meta se reparte entre Infonavit (13,000), Conavi (8,000) y Fovissste (3,000).",
-    "link": "https://www.eleconomista.com.mx/estados/morelos-alcanza-30-avance-meta-vivienda-bienestar-20261230-851279.html",
-    "source": "El Economista",
-    "published": "2026-12-30T12:20:58-06:00",
-    "category": "Mortgage / Housing Finance",
-    "relevance_score": 83,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "SpaceX utilizó en secreto la IA de Anthropic para entrenar a Grok: NYT",
-    "summary": "Ingenieros de SpaceX usaron de forma encubierta modelos de Anthropic para entrenar a Grok mediante \"destilación\", práctica prohibida en sus condiciones de servicio, según The New York Times. Tras las quejas de Anthropic, el acceso del personal de SpaceX y Tesla se desactivó en noviembre y se paralizaron proyectos con cientos de trabajadores.",
-    "link": "https://www.eleconomista.com.mx/tecnologia/spacex-utilizo-secreto-ia-anthropic-entrenar-grok-nyt-20261230-851275.html",
-    "source": "El Economista",
-    "published": "2026-12-30T12:04:44-06:00",
-    "category": "AI & Agents",
-    "relevance_score": 82,
     "language": "es",
     "light": false
   },
@@ -44,17 +198,6 @@
     "light": false
   },
   {
-    "title": "Deducciones personales 2026: qué revisar de tu afore y PPR antes del 31 de diciembre",
-    "summary": "El 31 de diciembre es la última oportunidad para que las aportaciones voluntarias a la afore o los depósitos a Planes Personales de Retiro cuenten como deducciones de 2026. El tope es 10% de los ingresos acumulables o cinco UMA anuales (213,973.2 pesos), lo que resulte menor, y los PPR tienen además un límite de 152,000 pesos al año.",
-    "link": "https://www.eleconomista.com.mx/finanzaspersonales/deducciones-personales-2026-revisar-afore-ppr-31-diciembre-20261230-851179.html",
-    "source": "El Economista",
-    "published": "2026-12-30T11:13:43-06:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 68,
-    "language": "es",
-    "light": false
-  },
-  {
     "title": "Peso mexicano cae a 20.03 por dólar; la Fed y Google inquietan a los mercados",
     "summary": "El peso cayó alrededor de 0.71%, a 20.04 por dólar, ante la expectativa de una Fed más restrictiva en 2027 y las dudas sobre la industria de IA. El diferencial de tasas entre México y Estados Unidos se redujo a 200 puntos base, y el mercado también espera saber quién sustituirá a Jonathan Heath en la Junta de Gobierno de Banxico.",
     "link": "https://expansion.mx/mercados/2026/12/30/dolar-supera-20-pesos-fed-google-mercados",
@@ -62,28 +205,6 @@
     "published": "2026-12-30T16:59:40+00:00",
     "category": "Financial Services Mexico",
     "relevance_score": 80,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "CFTC Clarity to Fuel Prediction-Market Growth",
-    "summary": "A final CFTC rule issued Dec. 4 set out which event contracts are contrary to the public interest. The added clarity should expand product listings and trading volume in 2027 for Kalshi, Robinhood and other prediction-market platforms.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-30/cftc-clarity-to-fuel-prediction-market-growth-video",
-    "source": "Bloomberg",
-    "published": "2026-12-30T16:41:19+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 65,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Wall Street cae por tercera jornada consecutiva en espera de las minutas de la Fed",
-    "summary": "Wall Street cae por tercera jornada consecutiva en espera de las minutas de la Fed: el S&P 500 cede 0.57% y el Nasdaq 0.69%. Alphabet extiende su baja tras el robo de código de dos modelos Gemini. En diciembre la Fed elevó su tasa 25 puntos base, a un rango de 4% a 4.25%.",
-    "link": "https://www.eleconomista.com.mx/mercados/wall-street-cae-tercera-jornada-consecutiva-espera-minutas-fed-20261230-851266.html",
-    "source": "El Economista",
-    "published": "2026-12-30T10:36:51-06:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 70,
     "language": "es",
     "light": false
   },
@@ -99,18 +220,7 @@
     "light": false
   },
   {
-    "title": "Record IPO Boom Masks Private Exit Crunch: Freidheim",
-    "summary": "Athena Capital CEO Isabelle Freidheim says record IPO proceeds mask a lack of liquidity across private markets. She notes that 80% of proceeds were concentrated in three companies and that private investors need real exits, not just paper value.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-30/record-ipo-boom-masks-private-exit-crunch-freidheim-video",
-    "source": "Bloomberg",
-    "published": "2026-12-30T16:03:49+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 77,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "SpaceX, Tesla Lose Anthropic AI Access After Reported Covert Model Use",
+    "title": "Musk Says SpaceX’s Anthropic Access Restored After Dispute",
     "summary": "Elon Musk said SpaceX and Anthropic have resolved their differences over access to Anthropic's AI models. He disputed a New York Times report that his company had been cut off after using the technology improperly.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
     "source": "Bloomberg",
@@ -121,62 +231,18 @@
     "light": true
   },
   {
-    "title": "The ‘K’ Comes for Corporate America",
-    "summary": "Bloomberg looks at how the 'K'-shaped divide is reaching corporate America. The blurb points to tighter financing for small businesses.",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-12-30/the-k-comes-for-corporate-america",
+    "title": "Snap Reaches $500 Million Deal With States Over Child Harms",
+    "summary": "Snap agreed to pay as much as $500 million to resolve child-safety claims brought by dozens of state attorneys general. It will also add sweeping new guardrails to Snapchat.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-30/snap-agrees-to-pay-as-much-as-500-million-to-settle-with-states",
     "source": "Bloomberg",
-    "published": "2026-12-30T15:54:36+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Wall Street’s elite investment banks leave rivals in the dust",
-    "summary": "Goldman Sachs captured a record share of the M&A market during a bumper year for dealmaking. The FT reports that Wall Street's elite investment banks are leaving rivals far behind.",
-    "link": "https://www.ft.com/content/bd04fe55-0173-41f9-b2aa-ca587ab2e596?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-30T14:00:03+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 82,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Franklin Templeton apuesta por la IA y los bonos de tres países de América Latina en 2027",
-    "summary": "Franklin Templeton recomienda mantener inversiones en IA, diversificar en bolsa y aprovechar los bonos en moneda local de Colombia, México y Brasil en 2027. La gestora prevé que la economía global siga en expansión, aunque las tasas reales y el retiro gradual de estímulos fiscales restarán impulso.",
-    "link": "https://www.bloomberglinea.com/mercados/franklin-templeton-apuesta-por-la-ia-y-los-bonos-de-tres-paises-de-america-latina-en-2027/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-30T13:48:27+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 71,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "French Premier Says Unprecedented Cyberattack Surge Hits Country",
-    "summary": "French Prime Minister Sébastien Lecornu said the country faces a wave of cyberattacks unprecedented in scale and intensity. He said the surge is enabled by AI.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-30/french-premier-says-unprecedented-cyberattack-surge-hits-country",
-    "source": "Bloomberg",
-    "published": "2026-12-30T13:41:34+00:00",
+    "published": "2026-12-30T14:27:24+00:00",
     "category": "Regulation / Governance / Risk",
-    "relevance_score": 68,
+    "relevance_score": 62,
     "language": "en",
     "light": true
   },
   {
-    "title": "CoreWeave Prepares for Another Dizzying Year in AI Demand",
-    "summary": "CoreWeave is preparing for another volatile year in AI demand. The neocloud had a roller-coaster 2026 as faith in demand for AI climbed and dived.",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-12-30/coreweave-prepares-for-another-dizzying-year-in-ai-demand",
-    "source": "Bloomberg",
-    "published": "2026-12-30T12:02:01+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 71,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "China Set to Start With Measured Retaliation Over US Chip Curbs",
+    "title": "China Set to Start With Measured Retaliation to US Chip Move",
     "summary": "China is likely to take small retaliatory steps when sweeping US chip curbs take effect this weekend. Researchers and advisers to the Chinese government say bigger countermeasures will be kept in reserve.",
     "link": "https://www.bloomberg.com/news/articles/2026-12-30/china-set-to-start-with-measured-retaliation-over-us-chip-curbs",
     "source": "Bloomberg",
@@ -220,39 +286,6 @@
     "light": true
   },
   {
-    "title": "Tasas del Banco de la República en 2027: cuándo bajarían, según los analistas, y qué pasaría con los créditos",
-    "summary": "El Banco de la República de Colombia inicia 2027 con su tasa en 12.5%, y al menos ocho entidades proyectan que cerrará el año entre 10% y 11.5%. El recorte no revertiría el alza de 325 puntos base de 2026, y Bancolombia prevé un aumento adicional de 25 puntos antes de los recortes.",
-    "link": "https://www.bloomberglinea.com/latinoamerica/colombia/tasas-del-banco-de-la-republica-en-2027-cuando-bajarian-segun-los-analistas-y-que-pasaria-con-los-creditos/",
-    "source": "Bloomberg Línea",
-    "published": "2026-12-30T10:00:00+00:00",
-    "category": "Mortgage / Housing Finance",
-    "relevance_score": 77,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Del papel a la acción: la nueva era antilavado en México",
-    "summary": "Las reformas a la ley antilavado (LFPIORPI), su Reglamento de marzo de 2026 y las Reglas de Carácter General de agosto cambian el cumplimiento: ya no basta con reportar, hay que gestionar riesgos. Cada sujeto obligado debe identificar y documentar sus riesgos, además de mantener su manual, la identificación de clientes y del beneficiario controlador, y los avisos.",
-    "link": "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/30/del-papel-a-la-accion-la-nueva-era-antilavado-en-mexico/",
-    "source": "El Financiero",
-    "published": "2026-12-30T09:33:00+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 90,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "2026, repuntes y boom",
-    "summary": "El sector inmobiliario mexicano cierra 2026 con recuperación selectiva, auge en algunos segmentos y un cambio de portafolios entre fondos institucionales y family offices, muchos con apalancamiento bancario. La columna señala como factores de presión la negociación del T-MEC y la nueva ley de rentas de la Ciudad de México.",
-    "link": "https://www.elfinanciero.com.mx/opinion/claudia-olguin/2026/12/30/2026-repuntes-y-boom/",
-    "source": "El Financiero",
-    "published": "2026-12-30T08:40:00+00:00",
-    "category": "Real Estate & Foreign Buyers",
-    "relevance_score": 85,
-    "language": "es",
-    "light": false
-  },
-  {
     "title": "From Trailer Homes to Dream Palaces: \"Copias del abandono\" Traces the Architecture of Migration Across the Mexico–U.S. Border",
     "summary": "Artist Sandra Calvo's \"Copias del abandono\", shown at the Sharjah Architecture Triennial, explores how migration shapes homes across the Mexico–U.S. border. Developed with architect Javier Hinojosa López and Tlaxcalan families, it links migrants' temporary US housing, the mansions they build and maintain in Wyoming, and the remittance-funded houses they construct in Tlaxcala.",
     "link": "https://www.archdaily.com/1191095/from-trailer-homes-to-dream-palaces-copias-del-abandono-traces-the-architecture-of-migration-across-the-mexico-border",
@@ -262,39 +295,6 @@
     "relevance_score": 64,
     "language": "en",
     "light": false
-  },
-  {
-    "title": "Singapore Cyberattacks Expose Millions of Records as AI Fuels Hacking Threats",
-    "summary": "A wave of cyberattacks in Singapore has compromised the personal data of millions of people. The breaches are adding pressure on the financial hub to strengthen its defenses against AI-assisted threats.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-30/singapore-cyberattacks-expose-millions-of-records-as-ai-fuels-hacking-threats",
-    "source": "Bloomberg",
-    "published": "2026-12-30T04:29:15+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 79,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "South Korea Blocks Naver’s Takeover of Top Crypto Exchange",
-    "summary": "South Korean regulators blocked Naver's acquisition of the country's largest cryptocurrency exchange. The decision threatens to derail a deal valued at more than $10 billion.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-blocks-naver-s-takeover-of-top-crypto-exchange",
-    "source": "Bloomberg",
-    "published": "2026-12-30T03:00:00+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 82,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Dollar Caps Best Year Since 2024 as Investors See More Gains",
-    "summary": "The dollar is wrapping up its best year since 2024. Investors are positioned for more strength on expectations of a hawkish Federal Reserve and solid economic growth.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-29/dollar-caps-best-year-since-2024-as-investors-bet-on-more-gains",
-    "source": "Bloomberg",
-    "published": "2026-12-29T23:57:14+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
   },
   {
     "title": "El Congreso de EU llama a Musk, Zuckerberg y Altman para poner límites a la IA",
