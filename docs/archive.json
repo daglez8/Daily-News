@@ -1,5 +1,115 @@
 [
   {
+    "title": "Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis",
+    "summary": "Wall Street has no shortage of predictions for 2027, but the scenarios missing from those forecasts may prove the most consequential. Bloomberg's list of risks to watch ranges from AI chaos to a debt crisis.",
+    "link": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
+    "source": "Bloomberg",
+    "published": "2027-01-01T06:15:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 72,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Major economies set to withstand AI jobs disruption in 2027, FT poll finds",
+    "summary": "Economists polled by the FT expect major economies to withstand disruption to jobs from AI in 2027, though they see younger workers as vulnerable. They also flag AI over-investment and cyber attacks as risks to global growth.",
+    "link": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2027-01-01T05:00:19+00:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 80,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Switzerland’s surplus bankers: unemployment in sector hits record high",
+    "summary": "Unemployment in Switzerland's banking sector has hit a record high. The collapse of Credit Suisse and the adoption of AI are reshaping the jobs market in one of the world's leading financial centres.",
+    "link": "https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2027-01-01T05:00:09+00:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 74,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Chinese Court Declares Evergrande’s Main Onshore Unit Bankrupt",
+    "summary": "A Chinese court declared China Evergrande Group's main onshore property unit bankrupt. It is another step in the dismantling of what was once one of the country's largest real estate developers.",
+    "link": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt",
+    "source": "Bloomberg",
+    "published": "2027-01-01T04:35:14+00:00",
+    "category": "Real Estate & Foreign Buyers",
+    "relevance_score": 72,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "El algoritmo en el estrado",
+    "summary": "Columna sobre el uso de la inteligencia artificial en los tribunales de América Latina. Plantea que el debate de fondo no es la velocidad, sino qué pasa con la igualdad ante la ley y el criterio humano al delegar tareas críticas a un software. También ve potencial para detectar criterios judiciales contradictorios mediante el rastreo masivo de jurisprudencia.",
+    "link": "https://www.elfinanciero.com.mx/opinion/gustavo-de-hoyos-walther/2026/12/31/el-algoritmo-en-el-estrado/",
+    "source": "El Financiero",
+    "published": "2027-01-01T03:05:00+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 68,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "La IA ampliará la automatización, pero las fábricas sin humanos aún están lejos: Siemens",
+    "summary": "Rainer Brehm, presidente global de Automatización de Siemens, prevé que la IA permita automatizar lotes pequeños de producción y tareas no programadas de antemano. Eso favorecería el regreso de fábricas a regiones más cercanas a los mercados de consumo, aunque las plantas sin intervención humana siguen lejos para buena parte de la industria.",
+    "link": "https://www.bloomberglinea.com/negocios/la-ia-ampliara-la-automatizacion-pero-las-fabricas-sin-humanos-aun-estan-lejos-siemens/",
+    "source": "Bloomberg Línea",
+    "published": "2027-01-01T03:00:00+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 68,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "AI Chip Supply Constraints May Persist Through 2027: Sandra Rivera",
+    "summary": "Sandra Rivera, Equinix board member and former head of Intel's data center and AI group, expects semiconductor demand to keep accelerating in 2027. That would leave demand well ahead of supply.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-31/why-ai-chip-supply-constraints-may-persist-through-2027-video",
+    "source": "Bloomberg",
+    "published": "2026-12-31T21:13:22+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 70,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Wall Street cierra 2026 con pérdidas y el S&P 500 registra su peor año desde 2022",
+    "summary": "El S&P 500 cayó 0.90% en la última jornada de 2026, a 7,265.60 puntos, y cerró el año con un alza cercana al 6%, la menor desde 2022. El repunte del petróleo y el cobre reavivó los temores de inflación y de nuevas alzas de tasas. Por primera vez desde que hay registros, en 1941, el índice perdió en septiembre, octubre, noviembre y diciembre de un mismo año.",
+    "link": "https://www.bloomberglinea.com/mercados/wall-street-cae-en-la-ultima-sesion-de-2026-tras-la-disparada-del-cobre-y-el-petroleo/",
+    "source": "Bloomberg Línea",
+    "published": "2026-12-31T21:11:41+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 71,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "The Year Ahead in AI: More Agents, IPOs and Wake-Up Calls",
+    "summary": "Bloomberg offers five predictions for AI in 2027. The headline themes are more agents, IPOs and wake-up calls.",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-31/the-year-ahead-in-ai-more-agents-ipos-and-wake-up-calls",
+    "source": "Bloomberg",
+    "published": "2026-12-31T21:00:01+00:00",
+    "category": "AI & Agents",
+    "relevance_score": 82,
+    "language": "en",
+    "light": true
+  },
+  {
+    "title": "Gary Gensler on IPO Market Outlook for 2027",
+    "summary": "Former SEC chair Gary Gensler says the IPO market was sharply divided, with a handful of major offerings, including SpaceX, Anthropic and SK Hynix, making up about 80% of dollar volume. More than 10,000 private-equity- and venture-backed companies are still awaiting an exit.",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-on-ipo-market-outlook-for-2027-video",
+    "source": "Bloomberg",
+    "published": "2026-12-31T20:50:47+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 80,
+    "language": "en",
+    "light": true
+  },
+  {
     "title": "The CEO Job Is Being Rewritten",
     "summary": "Corporate leaders are now expected to do more than deliver business results. Ivanhoe Electric's Robert Friedland, HealthEquity CEO Scott Cutler and BHS CEO Bess Freedman discuss the rising demands on CEOs and what it takes to lead today.",
     "link": "https://www.bloomberg.com/news/videos/2026-12-31/the-ceo-job-is-being-rewritten-video",
@@ -9,6 +119,17 @@
     "relevance_score": 70,
     "language": "en",
     "light": true
+  },
+  {
+    "title": "México aceleraría su crecimiento en 2027, pero por debajo del promedio de la región",
+    "summary": "La Cepal prevé que el PIB de México crezca 2.3% en 2027, frente a 1.9% estimado para 2026 y 0.5% en 2025, apoyado en la recuperación de la inversión y un entorno externo más favorable. El avance quedaría ligeramente por debajo del promedio regional de 2.4%, en la posición 19 de 33 economías.",
+    "link": "https://www.eleconomista.com.mx/economia/mexico-aceleraria-crecimiento-2027-debajo-promedio-region-20261231-851181.html",
+    "source": "El Economista",
+    "published": "2026-12-31T18:06:44-06:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 78,
+    "language": "es",
+    "light": false
   },
   {
     "title": "Groq seeks to dismiss employee lawsuit over $20bn Nvidia licensing deal",
@@ -27,6 +148,39 @@
     "link": "https://www.bloomberglinea.com/mercados/ni-el-oro-fue-refugio-ni-la-ia-una-garantia-ocho-lecciones-de-2026-para-invertir-en-2027/",
     "source": "Bloomberg Línea",
     "published": "2026-12-31T17:00:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 72,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "10 tendencias que impactarán a las empresas y el empleo en México en 2027",
+    "summary": "La inteligencia artificial (68%), la ciberseguridad (42%) y el bajo o desigual crecimiento global (40%) encabezan las tendencias que impactarán a las empresas y el empleo en México, según el informe Futuro del Empleo 2027 del WEF analizado por el IMCO. El 89% de los empleadores identifica al menos una tendencia tecnológica, y 26% señala las tasas más altas y el mayor costo del capital.",
+    "link": "https://www.eleconomista.com.mx/capital-humano/10-tendencias-impactaran-empresas-empleo-mexico-20261231-851478.html",
+    "source": "El Economista",
+    "published": "2026-12-31T16:30:03-06:00",
+    "category": "Leadership & Future of Work",
+    "relevance_score": 82,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Si no has actualizado tu iPhone, los hackers podrían acceder a tus cuentas sin conocer tus contraseñas",
+    "summary": "Investigadores de iVerify y Report URI identificaron d0wnp0ur, una herramienta maliciosa en desarrollo que aprovecha dos fallas de iOS y podría dar acceso a cuentas sin contraseña ni doble factor con solo visitar una página web. Unos 350 millones de iPhone serían potencialmente vulnerables. Apple publicó el 14 de diciembre iOS 27.3, con correcciones de seguridad.",
+    "link": "https://expansion.mx/tecnologia/2026/12/31/actualizar-iphone-ios-vulnerabilidades-hackers",
+    "source": "Expansión",
+    "published": "2026-12-31T16:25:03+00:00",
+    "category": "Regulation / Governance / Risk",
+    "relevance_score": 67,
+    "language": "es",
+    "light": false
+  },
+  {
+    "title": "Bolsa mexicana cierra 2026 con una ganancia de 9.72%; supera a Wall Street",
+    "summary": "El S&P/BMV IPC cerró 2026 con una ganancia de 9.72%, en 70,557.97 puntos, pese a tres jornadas consecutivas de pérdidas. Superó por segundo año seguido a los tres principales índices de Wall Street, aunque quedó lejos del avance de 29.88% de 2025.",
+    "link": "https://www.eleconomista.com.mx/mercados/bolsa-mexicana-cierra-2026-ganancia-9-72-supera-wall-street-20261231-851476.html",
+    "source": "El Economista",
+    "published": "2026-12-31T16:23:12-06:00",
     "category": "Capital Markets & M&A",
     "relevance_score": 72,
     "language": "es",
@@ -341,6 +495,17 @@
     "light": false
   },
   {
+    "title": "SICT propone retirar el efectivo carril por carril en casetas federales a partir de julio de 2027",
+    "summary": "La SICT propuso que todas las casetas federales concesionadas acepten pagos digitales (QR, NFC y tarjetas) durante el primer semestre de 2027 y que desde el segundo retiren el efectivo carril por carril. El proyecto prohíbe cobrar cargos adicionales o exigir montos mínimos por pagar digitalmente. Aún no está vigente: falta su publicación en el DOF.",
+    "link": "https://expansion.mx/economia/2026/12/30/sict-casetas-federales-retiro-efectivo-carril-carril-2027",
+    "source": "Expansión",
+    "published": "2026-12-30T20:24:13+00:00",
+    "category": "Financial Services Mexico",
+    "relevance_score": 70,
+    "language": "es",
+    "light": false
+  },
+  {
     "title": "Hacker steals Gemini AI code, alarming security experts",
     "summary": "A hacker breached a cloud-testing environment and stole copies of code for versions of Google's Gemini 4 Hydrogen and Gemini 4 Carbon AI models. The theft has alarmed security experts.",
     "link": "https://www.bloomberg.com/news/videos/2026-12-30/hacker-steals-gemini-ai-code-alarming-security-experts-video",
@@ -382,6 +547,17 @@
     "category": "Real Estate & Foreign Buyers",
     "relevance_score": 68,
     "language": "en",
+    "light": false
+  },
+  {
+    "title": "Holman busca rentabilizar la compra de Ariza con contratos regionales y servicios para flotillas",
+    "summary": "Holman compró la participación de Corporación Zapata en Ariza, la sociedad de administración de flotillas que ambas crearon en 1995, e integrará financiamiento y servicios bajo su propia marca. La empresa estima que solo entre 13% y 15% de los vehículos en México se incorporan por arrendamiento, y apuesta por sus clientes de Estados Unidos y Canadá para crecer.",
+    "link": "https://expansion.mx/empresas/2026/12/30/holman-rentabilizar-compra-ariza-contrato-regional-flotillas",
+    "source": "Expansión",
+    "published": "2026-12-30T18:28:00+00:00",
+    "category": "Capital Markets & M&A",
+    "relevance_score": 72,
+    "language": "es",
     "light": false
   },
   {
@@ -5320,182 +5496,6 @@
     "published": "2026-12-20T23:12:35-06:00",
     "category": "Capital Markets & M&A",
     "relevance_score": 76,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "BMV cierra semana con ganancias en la semana",
-    "summary": "El S&P/BMV IPC ganó 2.40% el viernes a 69,837.42 puntos, evitando una tercera caída semanal consecutiva. Destacaron Grupo México (+5.32%) y GAP (+4.17%).",
-    "link": "https://www.eleconomista.com.mx/mercados/bmv-cierra-semana-ganancias-semana-20261220-849992.html",
-    "source": "El Economista",
-    "published": "2026-12-20T23:07:15-06:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 62,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Bond Traders Look to January Data With 2027 Fed Bets at Stake",
-    "summary": "Treasury traders are looking past the holidays to January inflation and jobs data to judge whether 10-year yields stay anchored around 5%, not far below multi-decade highs. The data will shape 2027 Fed bets.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake",
-    "source": "Bloomberg",
-    "published": "2026-12-20T20:00:00+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 65,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders",
-    "summary": "Microsoft CEO Satya Nadella called for giving cybersecurity defenders early, cheaper access to the most advanced AI capabilities. He warned AI is exposing software vulnerabilities faster than companies can fix them.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders",
-    "source": "Bloomberg",
-    "published": "2026-12-20T18:46:35+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 76,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Dime cuánto ganas, qué debes, y te diré en qué estrato social está tu familia",
-    "summary": "Según la Encuesta Nacional sobre las Finanzas de los Hogares 2023 del Inegi, unos 2.5 millones de familias concentran la mitad de la riqueza del país. Tener vivienda y auto pagados probablemente ubica a un hogar en el 10% más rico.",
-    "link": "https://www.elfinanciero.com.mx/economia/2026/12/20/dime-cuanto-ganas-que-debes-y-te-dire-en-que-estrato-social-esta-tu-familia/",
-    "source": "El Financiero",
-    "published": "2026-12-20T18:07:43+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 66,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Mezquite Apartments / VOID Studio",
-    "summary": "VOID Studio's Mezquite Apartments in a long-established neighbourhood of Chihuahua City responds to single-family houses changing hands to new families, young couples and returnees. A modern Mexican take on densifying an existing urban fabric.",
-    "link": "https://www.archdaily.com/1190607/mezquite-apartments-void-studio",
-    "source": "ArchDaily",
-    "published": "2026-12-20T16:00:00+00:00",
-    "category": "Personal Interest Watchlist",
-    "relevance_score": 68,
-    "language": "en",
-    "light": false
-  },
-  {
-    "title": "Which economy did best in 2026?",
-    "summary": "The Economist's annual ranking of the best-performing economy of 2026 weighs GDP, stock-market returns, inflation and jobs.",
-    "link": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
-    "source": "The Economist",
-    "published": "2026-12-20T15:56:00+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 60,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "PIMCO Sees Strong Outlook for Bonds in 2027",
-    "summary": "PIMCO's Tony Crescenzi expects a strong year for bonds in 2027 on slower growth, easing inflation and confidence in Fed Chair Kevin Warsh. He also expects AI infrastructure debt issuance to stay strong, though with more measured financing and greater transparency demands on data-center developers.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-20/pimco-sees-strong-outlook-for-bonds-in-2027-video",
-    "source": "Bloomberg",
-    "published": "2026-12-20T15:48:04+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 66,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "What We Learned About AI in 2026",
-    "summary": "Bloomberg reviews a turbulent 2026 for AI, marked by unprecedented spending, market volatility and bubble fears. Harvard's Jason Furman says he is nervous about the US jobs market, while MoffettNathanson's Craig Moffett describes a market 'tug of war' over AI.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-20/what-we-learned-about-ai-in-2026-video",
-    "source": "Bloomberg",
-    "published": "2026-12-20T15:04:11+00:00",
-    "category": "AI & Agents",
-    "relevance_score": 78,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "US Senate Confirms New Wall Street Regulators, CFPB Director",
-    "summary": "The US Senate confirmed a new director of the Consumer Financial Protection Bureau along with members of the SEC and CFTC. The confirmations fill vacancies at regulators that had been operating with temporary leadership.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-20/us-senate-confirms-new-wall-street-regulators-cfpb-director",
-    "source": "Bloomberg",
-    "published": "2026-12-20T14:33:51+00:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 70,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Chastened Stock Watchers Sees Rocky Path to Eventual Gains in 2027",
-    "summary": "Stock strategists, chastened after bullish calls such as Jefferies' 9,000 target for the S&P 500, see a rocky path to eventual gains in 2027.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-20/chastened-stock-watchers-sees-rocky-path-to-eventual-gains-in-2027",
-    "source": "Bloomberg",
-    "published": "2026-12-20T14:00:01+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 60,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "De Pimco a BlackRock: las mejores apuestas en los mercados emergentes para 2027",
-    "summary": "El entusiasmo por los mercados emergentes dio paso a la cautela ante un dólar fuerte y una Fed que eleva tasas. Seis grandes gestores, de Pimco a BlackRock, revelan sus apuestas y los riesgos que ven para 2027.",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-20/de-pimco-a-blackrock-las-mejores-apuestas-en-los-mercados-emergentes-para-2027-mxvvvfeu",
-    "source": "Bloomberg",
-    "published": "2026-12-20T13:30:12+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 70,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
-    "summary": "Bloomberg surveys top emerging-market trades for 2027 from firms including Pimco and BlackRock. It recalls that by end-2025 EM bonds and currencies had rallied so broadly that 'EM bears had gone extinct.'",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-20/from-pimco-to-blackrock-the-top-emerging-market-trades-for-2027",
-    "source": "Bloomberg",
-    "published": "2026-12-20T13:30:00+00:00",
-    "category": "Capital Markets & M&A",
-    "relevance_score": 64,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Miami’s Luxury Condo Boom Squeezes the Middle Class",
-    "summary": "Related Group's Jorge Pérez says Miami's luxury condo market remains resilient while rising construction costs, higher rates and falling affordability squeeze middle-income households. He calls for more government assistance and zoning reform to expand affordable housing.",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-20/miami-s-luxury-condo-boom-squeezes-the-middle-class-video",
-    "source": "Bloomberg",
-    "published": "2026-12-20T13:10:00+00:00",
-    "category": "Real Estate & Foreign Buyers",
-    "relevance_score": 68,
-    "language": "en",
-    "light": true
-  },
-  {
-    "title": "Obras de edificación impulsan la actividad industrial en octubre; crece 1.3% mensual",
-    "summary": "La actividad industrial en México creció 1.3% mensual en octubre, impulsada por las obras de edificación, su mayor ritmo desde abril. A tasa anual avanzó 3.1%, siete meses consecutivos al alza, y el indicador alcanzó su nivel más alto desde enero de 2024.",
-    "link": "https://www.eleconomista.com.mx/empresas/obras-edificacion-impulsan-actividad-industrial-octubre-crece-1-3-mensual-20261220-849909.html",
-    "source": "El Economista",
-    "published": "2026-12-20T12:30:00-06:00",
-    "category": "Real Estate & Foreign Buyers",
-    "relevance_score": 68,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "¿En qué peldaño social está usted?",
-    "summary": "El INEGI y Banxico publicaron la Encuesta Nacional sobre las Finanzas de los Hogares 2023, el retrato más completo de lo que las familias mexicanas tienen y deben. La columna propone calcular el patrimonio neto —casa, auto, ahorro y Afore menos hipoteca y tarjetas— para ubicar el peldaño social de cada hogar.",
-    "link": "https://www.elfinanciero.com.mx/opinion/enrique-quintana/2026/12/20/en-que-peldano-social-esta-usted/",
-    "source": "El Financiero",
-    "published": "2026-12-20T12:29:33+00:00",
-    "category": "Financial Services Mexico",
-    "relevance_score": 72,
-    "language": "es",
-    "light": false
-  },
-  {
-    "title": "Senado de Estados Unidos aprueba nuevas restricciones a la exportación de chips tras escándalo de Nvidia",
-    "summary": "El Senado de EU aprobó tres proyectos de ley para reforzar los controles a la exportación de chips tras el escándalo de Nvidia. La medida podría provocar una reacción de China y preocupa a aliados; la Cámara de Representantes votaría el lunes.",
-    "link": "https://www.eleconomista.com.mx/internacionales/senado-estados-unidos-aprueba-nuevas-restricciones-exportacion-chips-escandalo-nvidia-20261220-849920.html",
-    "source": "El Economista",
-    "published": "2026-12-20T11:45:04-06:00",
-    "category": "Regulation / Governance / Risk",
-    "relevance_score": 64,
     "language": "es",
     "light": false
   }
